@@ -1,0 +1,44 @@
+---
+layout: null
+permalink: /404.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include ink/head.html %}
+  <title>Not in service · {{ site.title }}</title>
+  <meta name="robots" content="noindex">
+  <style>
+    .lost{max-width:900px;margin:0 auto;padding-block:8px 70px}
+    .lost .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:28px;align-items:center;margin-top:24px}
+    .lost h1{font:800 clamp(30px,4vw,46px)/1.05 var(--grot);letter-spacing:-.03em;margin:0 0 12px}
+    .lost p{font-size:17px;color:var(--soft);margin:0 0 18px;max-width:40rem}
+    .lost ul{margin:0 0 22px}
+    @media (max-width: 700px){ .lost .grid{grid-template-columns:minmax(0,1fr)} }
+  </style>
+</head>
+<body>
+{% assign navpage = "404" %}{% include ink/nav.html %}
+<main class="lost" id="main">
+  <header class="sign"><span class="bul" aria-hidden="true">?</span><span style="font:800 22px/1 var(--grot)">Not in service</span></header>
+  <div class="grid">
+    <div>
+      <h1>This page is not in service.</h1>
+      <p>The address may have changed, or the page was taken down. The site moved from <code>/me/</code> to the root address, so older links may need updating.</p>
+    </div>
+    <canvas class="vig" data-vig="lost" role="img" aria-label="Drawing: the figure scratches his head beside a Not in service sign"></canvas>
+  </div>
+  {%- assign recent = site.essays | sort: "date" | reverse %}
+  <ul class="rows">
+  {%- for e in recent %}
+    <li><div class="data-title"><span class="t"><a href="{{ e.url | relative_url }}">{{ e.title }}</a></span></div><span class="d">{{ e.date | date: "%Y" }}</span></li>
+  {%- endfor %}
+  </ul>
+  <div class="links"><a class="key" href="{{ '/' | relative_url }}">Home</a><a href="{{ '/essays/' | relative_url }}">All notes</a><button type="button" data-search>Search</button></div>
+</main>
+{% include ink/foot.html %}
+<script src="{{ '/assets/ink.js' | relative_url }}?v=20261218" defer></script>
+<script src="{{ '/assets/site.js' | relative_url }}?v=20261218" defer></script>
+<script src="{{ '/assets/vig.js' | relative_url }}?v=20261122" defer></script>
+</body>
+</html>

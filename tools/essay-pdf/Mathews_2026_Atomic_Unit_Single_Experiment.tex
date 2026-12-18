@@ -1,0 +1,135 @@
+% The Atomic Unit of Scientific Information Is a Single Experiment
+% Copyright (c) 2026 Rick Mathews. All rights reserved.
+% Generated from _essays/atomic-unit-single-experiment.md by tools/essay-pdf/md2tex.py; edit the Markdown, not this file.
+% Build: latexmk -xelatex <this file>
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[final]{microtype}
+\usepackage[letterpaper,top=0.7in,bottom=0.75in,left=1in,right=1in]{geometry}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{hyperxmp}
+\hypersetup{
+  pdftitle={The Atomic Unit of Scientific Information Is a Single Experiment},
+  pdfauthor={Rick Mathews, PhD},
+  pdfsubject={Essay},
+  pdfkeywords={publication bias, negative results, experimental design, reproducibility, p-values, scientific publishing, essay},
+  pdfcopyright={Copyright (C) 2026 Rick Mathews. All rights reserved.},
+  pdfcontacturl={https://cortriatriatum.github.io/},
+  pdflang={en-US},
+  pdfcreator={Rick Mathews},
+  pdfproducer={LaTeX}
+}
+\definecolor{rule}{gray}{0.6}
+\definecolor{quote}{gray}{0.3}
+\pagestyle{empty}
+% Ragged right: lines run the full measure without stretched word spacing.
+\setlength{\RaggedRightParindent}{1.5em}
+\setlength{\RaggedRightRightskip}{0pt plus 2em}
+\setlength{\emergencystretch}{1.5em}
+\tolerance=1000
+\hyphenpenalty=1000 % no words split across lines
+\widowpenalty=10000 % no single lines stranded at the top or bottom of a page
+\clubpenalty=10000
+\begin{document}
+\special{pdf:docinfo << /Author (Rick Mathews, PhD) >>}% hyperxmp drops the Author field
+\RaggedRight
+\begin{center}
+  {\fontsize{21}{25.2}\selectfont\bfseries The Atomic Unit of Scientific Information Is a Single Experiment\par}
+  \vspace{9pt}
+  {\large Rick Mathews, PhD\par}
+  \vspace{3pt}
+  {\small November 17\textsuperscript{th}, 2026\par}
+\end{center}
+\vspace{2pt}
+{\color{rule}\noindent\rule{\textwidth}{0.4pt}}\par
+\vspace{-4pt}
+
+\fontsize{13.0}{18.85}\selectfont
+\setlength{\parskip}{6.5pt}
+Having recently completed my PhD, I came away from a few frustrating experiences across those years with an insight I think is worth sharing: the atomic unit of scientific information is a single experiment. As long as we do not operate on that fact, we are shooting ourselves, and the growing base of future knowledge, in the foot.
+
+Too often, I ran an experiment that did not work. By my own estimate, the experiments that failed outnumbered those that worked, or that fit my original research program, by at least an order of magnitude. Informal conversations about PhD progress told me a similar story: three years of experiments that do not work, then a final year in which everything works and is rushed to the finish. Too often I failed to replicate published experiments because of obscure protocol details left out of the methods and even the supplement. Not because of falsification, just a lack of detail, and I paid for the inefficiency in time, reagents, money, and (perhaps soon to be professionally managed) anxiety. I am not alone. When one project set out to repeat 193 experiments from high-impact cancer biology papers, not one was described in enough detail to repeat without asking the original authors\textsuperscript{\hyperlink{ref-errington2021}{1}}.
+
+I recently wrote about why \href{/essays/peer-review-scaled-and-continuous/}{peer review should be overhauled}. An even more malignant facet of the current system is the molding of papers into tidy narratives, with positive publication bias a routine part of formal peer review. Studies with strong results are 40 percentage points more likely to be published than studies with null results, mostly because the null results are never written up\textsuperscript{\hyperlink{ref-franco2014}{2}}. By favoring positive results over robust design, we have inherited a literature short on negative and inconclusive results\textsuperscript{\hyperlink{ref-dwan2008}{3}}. What goes in is rarely what comes out in publication, and not always for the better: when published trials are compared with their own protocols, 40 to 62 percent have at least one primary outcome that was changed, introduced, or omitted\textsuperscript{\hyperlink{ref-dwan2013}{4}}. Provenance, \href{https://www.biorxiv.org/}{preprints}, and \href{https://elifesciences.org/about/peer-review}{peer review logs} may be as critical as the polished output, which is why every essay on this site shows its original draft, its edits, and its sources.
+
+Science is somehow both stochastic and deterministic, investigating processes that range from strictly one or the other to every shade of gray in between. The scientific method is a light in the dark that reveals the path ahead, and hopefully we all agree that forward is the way we should be traveling.
+
+When we fail to share our failures, however, we shoot ourselves, and everyone behind us, in the foot, and doom ourselves to spirals of inefficiency that machine learning tools are now scaling. When large language models and other machine learning algorithms learn from the biased, published scientific corpus, they amplify our biases: they absorb what we choose to include and remain blind to what we leave out. My guess, from years in research labs, is that negative and inconclusive results outnumber published positive results by an order of magnitude or more, sitting unpublished and poorly collated in lab notebooks. If data today is truly as valuable as oil, we have poured a fair amount of it down the drain, and it will not be easy to retrieve.
+
+In the scientific method, every result, whether negative, inconclusive, or positive, informs the next experiment. Yet we have treated ourselves as the only ones who need to learn from our failures, when we should have been sharing every result with everyone. A negative experiment points a different way; an inconclusive one drives better design. Ultimately, it is the robustness of the design that decides how well the path is lit, not how far a p-value falls below 0.05\textsuperscript{\hyperlink{ref-asa2016}{5}}.
+
+Rewarding design already works. When journals agree to publish a study on the strength of its design, before the results are known, the share of positive results falls from 96 percent to 44 percent\textsuperscript{\hyperlink{ref-scheel2021}{6}}. The single experiment is already publishable: \href{https://www.micropublication.org/}{microPublication Biology} publishes individual, peer-reviewed findings, including results that would otherwise be left out of a paper's narrative\textsuperscript{\hyperlink{ref-raciti2018}{7}}. A null result from a weak design teaches little, which is exactly why we should reward design, not outcome.
+
+Treating the experiment as the atomic unit would also change what machines can do with the literature. There are millions of papers, and more come every day; no human can read them all. What is 8,317,406 × 2,749? You would not even attempt to calculate that by hand; you would use a calculator. What does the literature say about atherosclerosis in some very specific scenario? You would rarely attempt to read all of it; you would need intelligent aggregation. Plenty of software already summarizes papers well, but that is not the solution. \href{https://consensus.app/}{Consensus} and \href{https://elicit.com/}{Elicit} search and summarize papers; \href{https://scite.ai/}{scite} classifies whether each citation supports or contrasts the work it cites\textsuperscript{\hyperlink{ref-nicholson2021}{8}}; SemMedDB extracts subject--predicate--object statements from all of PubMed\textsuperscript{\hyperlink{ref-kilicoglu2012}{9}}; and nanopublications package single assertions, negative results included, as citable units\textsuperscript{\hyperlink{ref-schultes2022}{10}}. Most work from what papers chose to report, at the level of a paper or a claim. None that I know of is built around the experiment itself: its design, its protocol, and every result, whether positive, negative, or inconclusive.
+
+That level matters because discoveries hide in connections no single reader makes. Semaglutide, sold as Ozempic, was developed for type 2 diabetes; patients' reports of a reduced desire to smoke later prompted studies of its effect on addiction\textsuperscript{\hyperlink{ref-wang2024}{11}}. Biologically, that effect was always there; the human body does not evolve that fast. Making such connections deliberately is not a new idea. In 1986, Don Swanson linked fish oil to Raynaud's syndrome by connecting findings from separate literatures\textsuperscript{\hyperlink{ref-swanson1986}{12}}, and literature-based discovery\textsuperscript{\hyperlink{ref-henry2017}{13}} and computational drug repurposing\textsuperscript{\hyperlink{ref-pushpakom2019}{14}} have since been formalized as fields. But those methods can only mine the literature we have, which favors positive results and omits experimental detail. Working from single experiments, negative and inconclusive ones included, they might connect what no person can.
+
+Perhaps none of this architecture will matter. Language-model agents already match or exceed subject-matter experts on some literature research tasks\textsuperscript{\hyperlink{ref-skarlinski2024}{15}}, even as a leading general-purpose model fabricated most of its citations on one benchmark\textsuperscript{\hyperlink{ref-asai2026}{16}}. If large language models keep improving, or general intelligence arrives, they may synthesize the literature as it is, mess and all, better than any structured alternative. Or there may be lasting value in data built from single experiments that no model can reconstruct from narrative papers. Unfortunately, I am neither the expert nor the fortune teller to judge which. Either way, a model can only learn from the experiments we share and the database it derives from.
+
+Rewarding robust design and incentivizing experimental publication may be the antidote to publication bias and to the mangled mess that is today's published, peer-reviewed scientific corpus. As we begin to scale hypothesis generation and data analysis, we must not scale our inefficiencies along with them, or we will drift even further off course.
+
+\vspace{14pt}
+{\color{rule}\noindent\rule{0.3\textwidth}{0.4pt}}
+\vspace{4pt}
+
+{\fontsize{11.7}{16.38}\selectfont\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+{\itshape If you are working on this problem, or would like to discuss it further, please get in touch: \href{https://cortriatriatum.github.io/\#contact}{\upshape cortriatriatum.github.io}.}
+
+Rick Mathews, PhD, is an MD/PhD candidate at the Oregon Health \& Science University (OHSU), currently on leave.
+
+}
+
+\vspace{12pt}
+{\fontsize{10.5}{13.5}\selectfont\setlength{\parskip}{0pt}
+\noindent{\bfseries References}\par\vspace{4pt}
+\begin{enumerate}[leftmargin=1.8em,itemsep=5pt,topsep=0pt,label=\arabic*.]
+\item \hypertarget{ref-errington2021}{}Errington TM, Denis A, Perfito N, Iorns E, Nosek BA. Challenges for assessing replicability in preclinical cancer biology. \textit{eLife}. 2021;10:e67995. \url{https://doi.org/10.7554/eLife.67995}\\[1pt]{\color{quote}\itshape ``none of the 193 experiments were described in sufficient detail in the original paper to enable us to design protocols to repeat the experiments''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-franco2014}{}Franco A, Malhotra N, Simonovits G. Publication bias in the social sciences: unlocking the file drawer. \textit{Science}. 2014;345(6203):1502--1505. \url{https://doi.org/10.1126/science.1255484}\\[1pt]{\color{quote}\itshape ``Strong results are 40 percentage points more likely to be published than are null results''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-dwan2008}{}Dwan K, Altman DG, Arnaiz JA, et al. Systematic review of the empirical evidence of study publication bias and outcome reporting bias. \textit{PLoS ONE}. 2008;3(8):e3081. \url{https://doi.org/10.1371/journal.pone.0003081}\\[1pt]{\color{quote}\itshape ``studies that report positive or significant results are more likely to be published''}~{\color{quote}\footnotesize(Abstract, Conclusions)}
+\item \hypertarget{ref-dwan2013}{}Dwan K, Gamble C, Williamson PR, Kirkham JJ; Reporting Bias Group. Systematic review of the empirical evidence of study publication bias and outcome reporting bias: an updated review. \textit{PLoS ONE}. 2013;8(7):e66844. \url{https://doi.org/10.1371/journal.pone.0066844}\\[1pt]{\color{quote}\itshape ``In comparing trial publications to protocols, we found that 40-62\% of studies had at least one primary outcome that was changed, introduced, or omitted.''}~{\color{quote}\footnotesize(Abstract, Results)}
+\item \hypertarget{ref-asa2016}{}Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. \textit{Am Stat}. 2016;70(2):129--133. \url{https://doi.org/10.1080/00031305.2016.1154108}\\[1pt]{\color{quote}\itshape ``Scientific conclusions and business or policy decisions should not be based only on whether a p-value passes a specific threshold.''}~{\color{quote}\footnotesize(Principle 3)}
+\item \hypertarget{ref-scheel2021}{}Scheel AM, Schijen MRMJ, Lakens D. An excess of positive results: comparing the standard psychology literature with registered reports. \textit{Adv Methods Pract Psychol Sci}. 2021;4(2). \url{https://doi.org/10.1177/25152459211007467}\\[1pt]{\color{quote}\itshape ``we found 96\% positive results in standard reports but only 44\% positive results in RRs.''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-raciti2018}{}Raciti D, Yook K, Harris TW, Schedl T, Sternberg PW. Micropublication: incentivizing community curation and placing unpublished data into the public domain. \textit{Database}. 2018;2018:bay013. \url{https://doi.org/10.1093/database/bay013}\\[1pt]{\color{quote}\itshape ``results are omitted from science narratives due to publication bias where certain results are considered irrelevant for the publication.''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-nicholson2021}{}Nicholson JM, Mordaunt M, Lopez P, et al. scite: a smart citation index that displays the context of citations and classifies their intent using deep learning. \textit{Quant Sci Stud}. 2021;2(3):882--898. \url{https://doi.org/10.1162/qss_a_00146}\\[1pt]{\color{quote}\itshape ``indicates whether the statement provides supporting or contrasting evidence for a referenced work, or simply mentions it.''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-kilicoglu2012}{}Kilicoglu H, Shin D, Fiszman M, Rosemblat G, Rindflesch TC. SemMedDB: a PubMed-scale repository of biomedical semantic predications. \textit{Bioinformatics}. 2012;28(23):3158--3160. \url{https://doi.org/10.1093/bioinformatics/bts591}\\[1pt]{\color{quote}\itshape ``a repository of semantic predications (subject-predicate-object triples) extracted from the entire set of PubMed citations.''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-schultes2022}{}Schultes E, Magagna B, Hettne KM, Pergl R, Suchánek M, Kuhn T. The comparative anatomy of nanopublications and FAIR digital objects. \textit{Res Ideas Outcomes}. 2022;8:e94150. \url{https://doi.org/10.3897/rio.8.e94150}\\[1pt]{\color{quote}\itshape ``Nanopublications can be used to expose quantitative and qualitative data, as well as hypotheses, claims, negative results, and opinions that are typically unavailable as structured data or go unpublished altogether.''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-wang2024}{}Wang W, Volkow ND, Berger NA, Davis PB, Kaelber DC, Xu R. Association of semaglutide with tobacco use disorder in patients with type 2 diabetes: target trial emulation using real-world data. \textit{Ann Intern Med}. 2024;177(8):1016--1027. \url{https://doi.org/10.7326/M23-2718}\\[1pt]{\color{quote}\itshape ``Reports of reduced desire to smoke in patients treated with semaglutide \ldots{} have raised interest about its potential benefit for tobacco use disorders''}~{\color{quote}\footnotesize(Abstract, Background)}
+\item \hypertarget{ref-swanson1986}{}Swanson DR. Fish oil, Raynaud's syndrome, and undiscovered public knowledge. \textit{Perspect Biol Med}. 1986;30(1):7--18. \url{https://doi.org/10.1353/pbm.1986.0087}\\[1pt]{\color{quote}\itshape ``Fish oil, Raynaud's syndrome, and undiscovered public knowledge''}~{\color{quote}\footnotesize(Title)}
+\item \hypertarget{ref-henry2017}{}Henry S, McInnes BT. Literature based discovery: models, methods, and trends. \textit{J Biomed Inform}. 2017;74:20--32. \url{https://doi.org/10.1016/j.jbi.2017.08.011}\\[1pt]{\color{quote}\itshape ``an overview of the application areas of drug development, drug repurposing, and adverse drug event prediction''}~{\color{quote}\footnotesize(Abstract, Scope)}
+\item \hypertarget{ref-pushpakom2019}{}Pushpakom S, Iorio F, Eyers PA, et al. Drug repurposing: progress, challenges and recommendations. \textit{Nat Rev Drug Discov}. 2019;18(1):41--58. \url{https://doi.org/10.1038/nrd.2018.168}\\[1pt]{\color{quote}\itshape ``Various data-driven and experimental approaches have been suggested for the identification of repurposable drug candidates''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-skarlinski2024}{}Skarlinski MD, Cox S, Laurent JM, et al. Language agents achieve superhuman synthesis of scientific knowledge. \textit{arXiv}. 2024:2409.13740. \url{https://doi.org/10.48550/arXiv.2409.13740}\\[1pt]{\color{quote}\itshape ``PaperQA2, a frontier language model agent optimized for improved factuality, matches or exceeds subject matter expert performance on three realistic literature research tasks''}~{\color{quote}\footnotesize(Abstract)}
+\item \hypertarget{ref-asai2026}{}Asai A, He J, Shao R, et al. Synthesizing scientific literature with retrieval-augmented language models. \textit{Nature}. 2026. \url{https://doi.org/10.1038/s41586-025-10072-4}\\[1pt]{\color{quote}\itshape ``Although GPT-4o hallucinates citations 78--90\% of the time, OpenScholar achieves citation accuracy on par with human experts.''}~{\color{quote}\footnotesize(Abstract)}
+\end{enumerate}
+}
+
+\clearpage
+{\fontsize{11.7}{16.38}\selectfont\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\noindent{\bfseries How this was edited}\par
+I wrote this on November 17, 2026, and revised it the same day with editorial help from Claude, an AI model made by Anthropic. Claude critiqued the draft, found and checked the sources, and drafted edits, some on its own suggestion and some at my direction; I chose what to keep. The Markup view shows every change from my draft. Every quote in the references is copied word for word from the published source.\par
+\vspace{10pt}
+{\color{rule}\noindent\rule{\textwidth}{0.4pt}}\par
+\noindent{\bfseries Original version: \textit{The atomic unit of scientific information is a single experiment}, November 17\textsuperscript{th}, 2026.} Unedited.\par
+}
+\fontsize{13.0}{18.85}\selectfont\setlength{\parskip}{6.5pt}
+Having recently completed a phd, a few frustrating experiences across multiple years have culminated in an insight i thought was worth sharing. I believe the atomic unit of scientific information is a single experiment. And for as long as we ignore this fact and do not operate based on it, we're often shooting ourselves in the foot.
+
+Too often have i run an experiment that never worked, in my personal estimation, at least a magnitude more. In fact, informal conversations of phd progress usually relate the first 3 years of experiments not working with the last year where everything works and then is scaled. Too often have i failed to replicate failed experiments due to obscure protocol details not included in the published methods or even the supplement. Not because of falsification, just lack of detail, leading to inefficiency i had to pay for in time, reagents, money, and (perhaps soon to be professionally managed) anxiety.
+
+I've just finished writing some thoughts on why peer review should be overhauled - see link. Further malignant is the misaligned moulding of scienitifc papers and narratives, with positive publication bias being a regular practice of the formal peer review process today. What goes in submission to the peer review process is rarely what comes out in publication and not always for the better of the science itself. Perhaps provenance publication, preprints, and peer review logs are critical to the process as much as the polished output is.
+
+Science is somehow both a stochastic and deterministic process - governing processing ranging from strictly in each domain to everything gray in between. The scientific method is a torch, lamp, or light in the dark, it lights the way ahead, and hopefully we're all agreed that forward is the way we're all travelling.
+
+However, when we fail to share oru failures, we shoot ourselves and everyone behind us in the foot and doom ourselves to spirals of inefficiency which are now scaling with ai tools. When ai tools - llms, and other machine learning algos - run on the biased, published, scientific corpus, they exemplify our biases, what we choose to include, and remain blind to what we choose to leave out.
+
+In the scientific method, every result, whether negative, inconclusive, or positive informs the next experiment. We have largely treated ourselves as the only one who needs to learn from our failures when we needed to be sharing any and all results with everyone. A negative experiment points a different way, an inconclusive one drives better design. And it is the robustness and strength of the design that ultimately decides how well the path is lit, not the significant figures of a p value and its magnitude below the 0.05 threshold.
+
+Rewarding robust design and incentivizing experimental publication may be an antidote to combating the publication bias and the mangled mess that is the publuished and peer reviewed scientific corpus today. As we begin to scale hypothesis generation and data analyses, it is critical we do not scale our ineffiencies lest we go further off course in our path forward.
+
+
+\vspace{10pt}
+{\centering\footnotesize \copyright\ 2026 Rick Mathews. All rights reserved.\par}
+\end{document}

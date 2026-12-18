@@ -1,0 +1,31 @@
+    /* Check yourself (_includes/recall.html): set like the Cite block, on the paper. Web only. */
+    .recall { font-size: .86em; line-height: 1.45; margin-top: 1.8em; padding-top: .9em; border-top: .5px solid var(--rule); }
+    .recall p { text-indent: 0 !important; }
+    .rc-why { color: var(--sub); margin: 0 0 .8em !important; font-size: .95em; }
+    .rc-list { margin: 0; padding-left: 1.6em; }
+    .rc { margin-bottom: 1.1em; scroll-margin-top: 70px; }
+    .rc-q { margin: 0 0 .35em !important; font-weight: 700; }
+    .rc-lab { display: block; font-size: .92em; color: var(--sub); }
+    .rc-try, #rcField { display: block; width: 100%; box-sizing: border-box; margin: 4px 0 6px; font: inherit; font-size: 1em; color: var(--ink);
+      background: #fbfaf6; border: .5px solid var(--rule); border-radius: 4px; padding: 6px 8px; resize: vertical; }
+    .rc-try:focus, #rcField:focus { outline: 2px solid var(--cite); outline-offset: 1px; }
+    .rc-a { margin-top: 6px; padding: 8px 10px; background: #f6f5f1; border-left: 2px solid var(--cite); }
+    .rc-a p { margin: 0 0 .4em !important; }
+    .rc-src { font-style: italic; color: #333; font-size: .92em; }
+    .rc-btn { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink);
+      background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; padding: 6px 10px; min-height: 32px; cursor: pointer; }
+    .rc-btn:hover { background: #f1efe9; }
+    .rc-btn:focus-visible { outline: 2px solid var(--cite); outline-offset: 2px; }
+    .rc-btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .rc-grade, .rc-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .rc-next, .rc-status { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: var(--sub); }
+    .rc-apply { margin-top: 1.2em; }
+    .rc-apply .sec-h { font-size: 1em; }
+    .rc-due { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 10px auto 0; max-width: 920px;
+      font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: var(--ink); }
+    .rc-due a { color: var(--ink); border: 1.5px solid var(--ink); border-radius: 999px; padding: 5px 11px; text-decoration: none; background: var(--paper); }
+    .rc-due a:hover { background: var(--ink); color: var(--paper); }
+    @media print { .recall, .rc-due { display: none; } }
+.rc-thanks{margin:18px 0 0;padding:12px 14px;border:1.5px dashed var(--ink);border-radius:12px;font:16px/1.5 var(--body)}
+.rc-link{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.rc-link:focus-visible{outline:2px solid var(--pop);outline-offset:2px}

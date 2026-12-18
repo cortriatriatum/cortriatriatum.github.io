@@ -1,0 +1,370 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include ink/head.html %}
+<title>Rick Mathews, PhD</title>
+<meta content="Rick Mathews. Biomedical engineer and Physician-Scientist in training at the Oregon Health &amp; Science University." name="description"/>
+<link href="https://cortriatriatum.github.io/" rel="canonical"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://cortriatriatum.github.io/#rick", "name": "Rick Mathews", "honorificSuffix": "PhD", "jobTitle": "Physician-Scientist in Training (MD/PhD candidate)", "url": "https://cortriatriatum.github.io/", "affiliation": {"@type": "CollegeOrUniversity", "name": "Oregon Health & Science University", "url": "https://www.ohsu.edu/"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Oregon Health & Science University"}, {"@type": "CollegeOrUniversity", "name": "The City College of New York"}, {"@type": "CollegeOrUniversity", "name": "William E. Macaulay Honors College at The City College of New York"}, {"@type": "HighSchool", "name": "Sewanhaka High School"}, {"@type": "School", "name": "St. Columba's School, New Delhi"}], "homeLocation": {"@type": "Place", "name": "Portland, Oregon"}, "sameAs": ["https://orcid.org/0000-0003-2723-5646", "https://scholar.google.com/citations?user=uRJdT64AAAAJ", "https://www.linkedin.com/in/mathewsrick/", "https://www.ncbi.nlm.nih.gov/myncbi/rick.mathews.1/bibliography/public/"], "knowsAbout": ["Biomedical engineering", "Translational research", "Physician-scientist training", "Metascience", "Peer review", "Publication bias", "Research reproducibility", "Experimental design", "Biobanking", "Cardiovascular development", "Vascular biology"]}, {"@type": "WebSite", "@id": "https://cortriatriatum.github.io/#site", "name": "Rick Mathews, PhD", "url": "https://cortriatriatum.github.io/", "author": {"@id": "https://cortriatriatum.github.io/#rick"}, "inLanguage": "en"}]}</script>
+<!-- Link previews (LinkedIn, iMessage, Slack, email clients, X, Facebook). Image URLs must be absolute. -->
+<meta content="profile" property="og:type"/>
+<meta content="Rick Mathews, PhD" property="og:site_name"/>
+<meta content="Rick Mathews, PhD" property="og:title"/>
+<meta content="Physician-Scientist in Training: MD/PhD, Medical Scientist Training Program, OHSU. BE, William E. Macaulay Honors College at The City College of New York. Building the missing developmental baseline for coarctation of the aorta." property="og:description"/>
+<meta content="https://cortriatriatum.github.io/" property="og:url"/>
+<meta content="https://cortriatriatum.github.io/img/share.jpg" property="og:image"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Rick Mathews, PhD. Physician-Scientist in Training. MD/PhD, Medical Scientist Training Program, Oregon Health &amp; Science University." property="og:image:alt"/>
+<meta content="Rick" property="profile:first_name"/>
+<meta content="Mathews" property="profile:last_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Rick Mathews, PhD" name="twitter:title"/>
+<meta content="Physician-Scientist in Training: MD/PhD, Medical Scientist Training Program, OHSU. BE, William E. Macaulay Honors College at The City College of New York. Building the missing developmental baseline for coarctation of the aorta." name="twitter:description"/>
+<meta content="https://cortriatriatum.github.io/img/share.jpg" name="twitter:image"/>
+<meta content="Rick Mathews, PhD. Physician-Scientist in Training. MD/PhD, Medical Scientist Training Program, Oregon Health &amp; Science University." name="twitter:image:alt"/>
+<style>
+  /* the board: station signs in three columns, like a subway station's wall map */
+  .page{padding-block:6px 40px;max-width:1380px;display:block}
+  .rail{display:none}
+  .board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:start}
+  .col{display:grid;gap:18px;align-content:start;min-width:0}
+  .card{border:2px solid var(--ink);border-radius:10px;padding:0 16px 16px;background:var(--paper);min-width:0}
+  .card .sign{margin:0 -16px 14px;border-radius:7px 7px 0 0;padding:7px 12px;gap:10px}
+  .card .sign h2{font-size:clamp(15px,1.2vw,18px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  /* each sign's bullet is its letter's NYC subway line: B and D orange (B D F M), R N W yellow (N Q R W), A C E blue */
+  .card .sign .bul{width:27px;height:27px;font-size:14px;background:var(--line,var(--paper));color:var(--line-text,#fff);border-color:var(--line,var(--paper))}
+  #about{--line:#FF6319}#research{--line:#FCCC0A;--line-text:#111}#notes{--line:#FCCC0A;--line-text:#111}#education{--line:#0039A6}
+  #work{--line:#FCCC0A;--line-text:#111}#awards{--line:#0039A6}#dev{--line:#FF6319}#contact{--line:#0039A6}
+  .rail li:nth-child(1) .bul{background:#FF6319;color:#fff}.rail li:nth-child(2) .bul{background:#FCCC0A;color:#111}.rail li:nth-child(3) .bul{background:#FCCC0A;color:#111}.rail li:nth-child(4) .bul{background:#0039A6;color:#fff}
+  .rail li:nth-child(5) .bul{background:#FCCC0A;color:#111}.rail li:nth-child(6) .bul{background:#0039A6;color:#fff}.rail li:nth-child(7) .bul{background:#FF6319;color:#fff}.rail li:nth-child(8) .bul{background:#0039A6;color:#fff}
+  .card h3.sub{margin-top:18px}
+  .card .vig{display:block;max-width:170px;margin:0 auto 8px}
+  .board .ideas>li{grid-template-columns:30px minmax(0,1fr);gap:2px 10px;padding:14px 0}
+  .board .ideas>li::before{font-size:30px}
+  .board .ideas .data-title>a{font-size:18px;line-height:1.2}
+  .board .ideas .desc{font-size:14.5px}
+  .board .ideas .m{font-size:11.5px;gap:6px}
+  .bio .who{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;margin-bottom:10px}
+  .bio .me-photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--ink)}
+  .bio h1{font-weight:800;font-size:clamp(28px,2.5vw,36px);line-height:.95;letter-spacing:-.04em;margin:0}
+  .bio .role{margin:6px 0 0;font:500 12px/1.4 var(--mono);color:var(--soft)}
+  .bio p{line-height:1.5}
+  /* on a wide screen the whole board fits the window, and each sign scrolls inside its own card */
+  @media (min-width: 1101px) and (min-height: 620px){
+    .board{height:calc(100vh - var(--navh,84px) - 46px);height:calc(100svh - var(--navh,84px) - 46px)}
+    .col{height:100%;display:flex;flex-direction:column;gap:16px;min-height:0}
+    .card{flex:1 1 0;min-height:150px;overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+    .card .sign{position:sticky;top:0;z-index:2}
+    #about{flex:none}
+    #education{flex-grow:1.2}#awards{flex-grow:1}#notes{flex-grow:1.2}#work{flex-grow:1}#research{flex-grow:2.2}#dev{flex-grow:.9}#contact{flex-grow:.8}
+    .card .vig{float:right;max-width:116px;margin:0 0 6px 12px}
+    .board .rows.two{grid-template-columns:minmax(0,1fr)}
+    @media (max-width: 1320px){ .card .vig{max-width:84px;margin-left:8px} }.board .rows.two>li:nth-child(2){border-top:1px solid var(--rule)}
+    .card::-webkit-scrollbar{width:6px}.card::-webkit-scrollbar-thumb{background:var(--rule);border-radius:3px}
+  }
+  @media (max-width: 1100px){
+    .page{max-width:760px;display:grid}
+    .rail{display:block}
+  }
+  /* phones: the board reads like a station's list of lines. Each sign folds open when you tap it (Bio is open);
+     the page stays short enough to scan, and the end of it, with the stairs, is in reach */
+  @media (max-width: 720px){
+    .board{align-items:stretch}
+    .card[data-fold] .sign{cursor:pointer;margin-bottom:0;border-radius:7px}
+    .card[data-fold] .sign::after{content:"+";margin-left:auto;font:700 22px/1 var(--grot);color:inherit;transition:transform .2s ease}
+    .card[data-fold].open .sign{margin-bottom:14px;border-radius:7px 7px 0 0}
+    .card[data-fold].open .sign::after{transform:rotate(45deg)}
+    .card[data-fold]{padding-bottom:0}.card[data-fold].open{padding-bottom:16px}
+    .card[data-fold]:not(.open) > :not(.sign){display:none}
+    .card[data-fold] .sign:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+  }
+  /* phones: the site's line in the top bar is the one line; no second rail of sections */
+  @media (max-width: 720px){ .rail{display:none!important} .page{display:block} }
+  @media (max-width: 1100px){
+    .board{display:flex;flex-direction:column;gap:18px}
+    .col{display:contents}
+    #about{order:1}#research{order:2}#notes{order:3}#education{order:4}#work{order:5}#awards{order:6}#dev{order:7}#contact{order:8}
+  }
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .edges{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 2px 0;font:400 17px/1.2 var(--hand);color:var(--soft)}
+  html.plain .edges{display:none}
+  @media (max-width: 720px){ .edges{flex-direction:column;align-items:center;margin:18px 0 0} }
+  /* past the end of the page the paper turns into the street, and you walk into the station */
+  .walk-in{position:relative;height:150vh;height:150svh}
+  .walk-in.noink{height:auto}.walk-in.noink .stage{position:static;height:auto}.walk-in.noink .runway,.walk-in.noink .hint{display:none}
+  .walk-in .stage{position:sticky;top:0;height:100vh;height:100svh;display:grid;place-items:center;align-content:center;gap:8px;padding:40px 18px;box-sizing:border-box}
+  .walk-in canvas{width:100%;height:auto;aspect-ratio:760/300;display:block}
+  .runway{position:relative;width:min(1000px,100%)}
+  /* the library, the art gallery and the food cart on the street are real doors: each tag sits over its building */
+  .cart-tag{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-100%);font:400 18px/1 var(--hand);background:var(--ink);color:var(--paper);text-decoration:none;padding:6px 11px 7px;border-radius:14px 11px 15px 10px;box-shadow:3px 3px 0 color-mix(in srgb,var(--ink) 25%,transparent);white-space:nowrap}
+  .cart-tag::after{content:"";position:absolute;left:50%;bottom:-6px;width:11px;height:11px;background:inherit;transform:translateX(-50%) rotate(45deg);z-index:-1}
+  .cart-tag:hover,.cart-tag:focus-visible{background:var(--pop);color:#fff}
+  .cart-tag:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .cart-tag .ph{display:none}
+  @media (max-width: 600px){ .cart-tag{font-size:13.5px;padding:4px 8px 5px;top:var(--py,var(--y))}.cart-tag .wd,.cart-tag .arr{display:none}.cart-tag .ph{display:inline} }
+  @media (prefers-reduced-motion: no-preference){ .cart-tag{animation:cart-boil 1s steps(1) infinite} }
+  @keyframes cart-boil{0%{border-radius:14px 11px 15px 10px}33%{border-radius:11px 15px 10px 14px}66%{border-radius:15px 10px 13px 12px}}
+  .walk-in .hint{font:400 20px/1.2 var(--hand);color:var(--soft);margin:0;opacity:calc(1 - var(--p,0) * 1.6)}
+  /* and above the top of the page: pull past it and the Aerial Tram comes down to meet you */
+  .peek{position:fixed;left:0;right:0;top:0;height:0;overflow:hidden;z-index:60;background:var(--paper);border-bottom:2px solid var(--ink);pointer-events:none;visibility:hidden}
+  .peek canvas{position:absolute;left:50%;top:0;transform:translateX(-50%);height:calc(100% - 8px);width:auto;aspect-ratio:2/1;max-width:100vw}
+  .fadeout{position:fixed;inset:0;background:var(--paper);opacity:0;pointer-events:none;transition:opacity .45s ease;z-index:100}
+  .fadeout.on{opacity:1}
+
+</style>
+</head>
+<body>
+{% assign navpage = "home" %}{% include ink/nav.html %}
+<div class="page" id="main">
+  <nav class="rail" aria-label="Sections">
+    <p class="rail-top">Rick Mathews</p>
+    <div class="rail-track"><span class="rail-line" aria-hidden="true"></span><span class="rail-fill" aria-hidden="true"></span>
+    <ol>
+      <li><a href="#about"><span class="bul">B</span>Bio</a></li>
+      <li><a href="#research"><span class="bul">R</span>Research</a></li>
+      <li><a href="#notes"><span class="bul">N</span>Notes</a></li>
+      <li><a href="#education"><span class="bul">E</span>Education</a></li>
+      <li><a href="#work"><span class="bul">W</span>Work &amp; Service</a></li>
+      <li><a href="#awards"><span class="bul">A</span>Awards</a></li>
+      <li><a href="#dev"><span class="bul">D</span>Dev</a></li>
+      <li><a href="#contact"><span class="bul">C</span>Contact</a></li>
+    </ol></div>
+  </nav>
+  <main class="board">
+    <div class="col">
+    <section class="card bio" id="about" data-index aria-labelledby="about-h">
+      <header class="sign"><span class="bul" aria-hidden="true">B</span><h2 id="about-h">Bio</h2></header>
+      <div class="who"><img class="me-photo" src="{{ '/img/rick-1.webp' | relative_url }}" alt="Rick Mathews" width="120" height="120"><div><h1>Rick Mathews, PhD</h1><p class="role">MD/PhD candidate · Portland, Oregon</p></div></div>
+      <p>Physician-Scientist in Training at the <a href="https://www.ohsu.edu/">Oregon Health &amp; Science University</a> <a href="https://www.ohsu.edu/school-of-medicine/md-phd-program/rick-mathews-phd">Medical Scientist Training Program</a>.</p>
+      {% include ink/links.html %}
+    </section>
+
+    <section class="card" id="education" data-index aria-labelledby="education-h">
+      <header class="sign"><span class="bul" aria-hidden="true">E</span><h2 id="education-h">Education</h2></header>
+      <canvas class="vig" data-vig="study" data-still role="img" aria-label="Drawing: the figure on a stack of books labeled BE, PhD and MD"></canvas>
+      {% include ink/education.html %}
+    </section>
+
+    <section class="card" id="awards" data-index aria-labelledby="awards-h">
+      <header class="sign"><span class="bul" aria-hidden="true">A</span><h2 id="awards-h">Awards</h2></header>
+      <canvas class="vig" data-vig="ceremony" data-still role="img" aria-label="Drawing: an awards night. The figure holds up a trophy on stage while photographers, seen from behind, take pictures, someone claps and someone raises a hand with a question"></canvas>
+      {% include ink/awards.html %}
+    </section>
+    </div>
+    <div class="col">
+    <section class="card" id="notes" data-index aria-labelledby="notes-h">
+      <header class="sign"><span class="bul" aria-hidden="true">N</span><h2 id="notes-h">Notes, Scribbles &amp; Ideas in Progress</h2></header>
+      <canvas class="vig" data-vig="notebook" data-still role="img" aria-label="Drawing: the figure writing in a notebook"></canvas>
+      {% include ink/notes.html %}
+      <div class="links"><a href="{{ '/library/' | relative_url }}" class="key">Walk into the library</a><a href="#subscribe" data-open="subscribe">Subscribe</a><a href="https://cortriatriatum.github.io/essays/feed.xml">RSS</a></div>
+    </section>
+
+    <section class="card" id="work" data-index aria-labelledby="work-h">
+      <header class="sign"><span class="bul" aria-hidden="true">W</span><h2 id="work-h">Work Experience &amp; Community Service</h2></header>
+      <canvas class="vig" data-vig="coat" data-still role="img" aria-label="Drawing: the figure hanging a coat with badges on a rack"></canvas>
+      {% include ink/work.html %}
+    </section>
+    </div>
+    <div class="col">
+    <section class="card" id="research" data-index aria-labelledby="research-h">
+      <header class="sign"><span class="bul" aria-hidden="true">R</span><h2 id="research-h">Research</h2></header>
+      <canvas class="vig" data-vig="scope" data-still role="img" aria-label="Drawing: the figure at a microscope"></canvas>
+      <h3 class="sub">Current research focus</h3>
+      {% include ink/focus.html %}
+      <h3 class="sub">Manuscripts and publications</h3>
+      {% include ink/pubs.html %}
+      <h3 class="sub">Research funding</h3>
+      {% include ink/funding.html %}
+    </section>
+
+    <section class="card" id="dev" data-index aria-labelledby="dev-h">
+      <header class="sign"><span class="bul" aria-hidden="true">D</span><h2 id="dev-h">Dev</h2></header>
+      <canvas class="vig" data-vig="laptop" data-still role="img" aria-label="Drawing: the figure typing at a laptop"></canvas>
+      {% include ink/dev.html %}
+    </section>
+
+    <section class="card" id="contact" data-index aria-labelledby="contact-h">
+      <header class="sign"><span class="bul" aria-hidden="true">C</span><h2 id="contact-h">Contact</h2></header>
+      <canvas class="vig" data-vig="mail" data-still role="img" aria-label="Drawing: the figure at a mailbox"></canvas>
+      <p>In Portland or passing through? Let's grab a coffee.</p>
+      <div class="links"><button type="button" class="key" data-open="contact" data-prefill="Coffee in Portland?">Grab a coffee</button></div>
+    </section>
+    </div>
+  </main>
+  <p class="edges" aria-hidden="true"><span>↑ scroll up: ride the tram to the lab</span><span>↓ scroll down: take the stairs to the subway</span></p>
+</div>
+{% include ink/foot.html %}
+<section class="walk-in" id="walk" aria-label="Keep scrolling to walk into a drawing of Portland">
+  <div class="stage">
+    <div class="runway"><canvas id="walkCv" role="img" aria-label="Drawing: the figure walks down SW Moody Avenue and down the station stairs into the subway; past the stairs are the library, the art gallery and a food cart"></canvas>
+      <a class="cart-tag" href="{{ '/library/' | relative_url }}" style="--x:58.4%;--y:21%;--py:16%">Library<span class="arr" aria-hidden="true"> →</span></a>
+      <a class="cart-tag" href="{{ '/photos/' | relative_url }}" style="--x:75.1%;--y:32%;--py:42%"><span class="wd">Art gallery</span><span class="ph">Gallery</span><span class="arr" aria-hidden="true"> →</span></a>
+      <a class="cart-tag" href="{{ '/food/' | relative_url }}" style="--x:88.3%;--y:41%;--py:16%">Food recs<span class="arr" aria-hidden="true"> →</span></a></div>
+    <p class="hint" id="walkHint" aria-hidden="true">keep scrolling…</p>
+    <a class="sr" href="{{ '/explore/' | relative_url }}" data-pick="walk">Walk into the drawing</a>
+  </div>
+</section>
+<div class="peek" id="peek"><canvas id="peekCv" aria-hidden="true"></canvas></div>
+<div class="fadeout" id="fadeout" aria-hidden="true"></div>
+{% include citable.html %}
+<script>
+{% include cite-share.js %}
+</script>
+<script src="{{ '/assets/ink.js' | relative_url }}?v=20261218" defer></script>
+<script src="{{ '/assets/site.js' | relative_url }}?v=20261218" defer></script>
+<script src="{{ '/assets/vig.js' | relative_url }}?v=20261122" defer></script>
+<script>
+/* phones: fold the signs (all but Bio); a tap or Enter opens one; a link to a section (or a search hit) opens it */
+(function(){
+  var mq = matchMedia('(max-width: 720px)');
+  var cards = [].slice.call(document.querySelectorAll('.board .card')).filter(function(c){ return c.id !== 'about'; });
+  cards.forEach(function(c){ c.setAttribute('data-fold', ''); var sg = c.querySelector('.sign'); if (!sg) return;
+    sg.setAttribute('role', 'button'); sg.tabIndex = 0; sg.setAttribute('aria-expanded', 'false');
+    function toggle(){ if (!mq.matches) return; var on = !c.classList.contains('open'); c.classList.toggle('open', on); sg.setAttribute('aria-expanded', String(on)); if (on) setTimeout(function(){ c.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 30); }
+    sg.addEventListener('click', toggle); sg.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); } }); });
+  function openFor(id){ var el = id && document.getElementById(id); var c = el && el.closest('.card[data-fold]'); if (c && !c.classList.contains('open')){ c.classList.add('open'); var sg = c.querySelector('.sign'); if (sg) sg.setAttribute('aria-expanded', 'true'); } }
+  openFor((location.hash || '').slice(1)); addEventListener('hashchange', function(){ openFor(location.hash.slice(1)); });
+  window.openFold = openFor;
+})();
+/* Simple is the default. Choosing the walk is remembered, and then the drawings here move too. */
+(function(){
+  var KEY = 'mode', walk = false;
+  try { walk = localStorage.getItem(KEY) === 'walk'; } catch (e) {}
+  if (walk) document.querySelectorAll('canvas.vig[data-still]').forEach(function(c){ c.removeAttribute('data-still'); });
+})();
+</script>
+<script>
+/* The page's two edges lead into the walk at /explore/, which loops forever.
+   Down: past the footer the paper turns into the street; scrolling on walks the figure into the station, then in.
+   Up: at the very top, keep scrolling up (or pull down on a phone) and the Aerial Tram comes down to meet you;
+   keep going and you ride it into the walk. Let go and it slides back. Either edge turns the drawings on if they
+   were off. With reduced motion neither happens; the walk is in the nav and the line map. */
+(function(){
+  var sec = document.getElementById('walk'), cv = document.getElementById('walkCv'), fade = document.getElementById('fadeout'), hint = document.getElementById('walkHint');
+  var peek = document.getElementById('peek'), pcv = document.getElementById('peekCv');
+  if (!sec || !cv) return;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, gone = false, held = 0, armed = false;
+  var WALK = sec.querySelector('[data-pick]').href.replace(/#.*$/, '');   /* the walk at /explore/ */
+  function off(){ return reduce || !window.Ink; }
+  function drawingsOn(){ if (window.Ink && window.Ink.plain()){ var t = document.getElementById('plainToggle'); if (t) t.click(); else { document.documentElement.classList.remove('plain'); try { localStorage.setItem('plain', '0'); } catch (e) {} } } }
+  /* a card that is scrolling up inside itself is not the page's top edge */
+  function innerUp(t){ for (var el = t; el && el !== document.body && el.nodeType === 1; el = el.parentElement){ if (el.scrollHeight > el.clientHeight + 2 && /auto|scroll/.test(getComputedStyle(el).overflowY) && el.scrollTop > 0) return true; } return false; }
+  function go(hash){ if (gone) return; gone = true; try { localStorage.setItem('mode', 'walk'); } catch (e) {} fade.classList.add('on'); setTimeout(function(){ location.href = WALK + hash; }, 450);
+    /* if the next page has not taken over in a few seconds, give this one back rather than leave it blank and stuck */
+    setTimeout(function(){ if (gone) reset(); }, 3500); }
+  function reset(){ gone = false; held = 0; topHeld = 0; pull = pullT = 0; fade.classList.remove('on'); if (peek){ peek.style.visibility = 'hidden'; peek.style.height = '0px'; } document.documentElement.style.paddingTop = ''; }
+  /* the bottom of the page is the end of the street, whatever rounding (svh vs innerHeight, zoom) leaves over */
+  function prog(){ var r = sec.getBoundingClientRect(), span = r.height - innerHeight, de = document.documentElement;
+    if (span > 0 && -r.top > 0 && scrollY >= de.scrollHeight - innerHeight - 4) return 1;
+    return span > 0 ? Math.max(0, Math.min(1, -r.top / (span - 4))) : 0; }
+  /* the street at the bottom, then down the station stairs (seen in cutaway) into the subway. Past the stairs are the
+     library, the art gallery and a food cart: each a door, by the tag over it. */
+  function street(p){
+    var I = window.Ink, W = 760; if (!I || !I.fit(cv, cv.getContext('2d'), W, 300)) return;
+    var ctx = cv.getContext('2d'); I.use(ctx); I.tick(performance.now());
+    var S = I.S, R = I.R, TX = I.TX, Ln = I.Ln, COL = I.COL, GL = 190, A = 210, B = A + 140, P = COL.paper, mono = '"JetBrains Mono",monospace';
+    /* the ground, and below it the stairwell: five steps down from the entrance */
+    S([[0, GL], [A, GL]], 2.4); S([[B, GL], [W, GL]], 2.4); I.H(0, GL + 4, A, 40, 12, .12); I.H(B, GL + 4, W - B, 40, 12, .12);
+    ctx.fillStyle = COL.ink; ctx.globalAlpha = .06; ctx.fillRect(A, GL, 140, 110); ctx.globalAlpha = 1;
+    var steps = [[A, GL]]; for (var k = 0; k < 5; k++){ steps.push([A + 12 + k * 24, GL + k * 20]); steps.push([A + 12 + k * 24, GL + (k + 1) * 20]); } steps.push([B, GL + 100]); S(steps, 2.2);
+    S([[A, GL], [A, GL + 110]], 1.6, .5); S([[B, GL], [B, GL + 110]], 1.6, .5);
+    /* the entrance above the stairs, and the street sign before it */
+    R(A, 92, 140, 22, 2, P); TX('STATION', A + 70, 109, 15); S([[A - 8, GL], [A - 8, 114], [B + 8, 114], [B + 8, GL]], 2.2);
+    I.O(A + 4, 98, 8, 1.8, COL.leaf); I.O(B - 4, 98, 8, 1.8, COL.leaf); TX('↓ subway', A + 70, 84, 15);
+    Ln(150, 66, 150, GL, 2.2); R(88, 48, 124, 18, 1.8, COL.leaf); ctx.fillStyle = '#fff'; ctx.font = '700 10.5px ' + mono; ctx.textAlign = 'center'; ctx.fillText('SW MOODY AVE', 150, 61);
+    /* past the stairs: the library, the art gallery (Doodle in its window) and the food cart */
+    ctx.save(); ctx.translate(360, 0);
+    ctx.fillStyle = P; ctx.beginPath(); ctx.moveTo(20, 96); ctx.lineTo(84, 70); ctx.lineTo(148, 96); ctx.closePath(); ctx.fill(); S([[20, 96], [84, 70], [148, 96], [20, 96]], 2);
+    R(26, 96, 116, 14, 1.8, P); TX('LIBRARY', 84, 107, 9, 'center', mono); ctx.fillStyle = P; ctx.fillRect(30, 110, 108, GL - 122);
+    for (var cc = 0; cc < 4; cc++) R(38 + cc * 28, 110, 8, GL - 124, 1.4, P); R(76, 146, 16, 32, 1.4, null);
+    S([[22, GL - 12], [146, GL - 12]], 1.6); S([[16, GL - 6], [152, GL - 6]], 1.6);
+    R(162, 104, 98, GL - 104, 2, P); S([[158, 104], [264, 104]], 2.6); R(170, 110, 82, 13, 1.4, P); TX('ART GALLERY', 211, 120, 7.5, 'center', mono);
+    R(172, 130, 54, 40, 1.6, null); R(180, 137, 38, 26, 1.1, P); S([[182, 160], [192, 148], [198, 154], [206, 144], [216, 160]], 1, .8); R(234, 150, 18, GL - 150, 1.4, P);
+    I.CAT({ x: 214, y: 170, face: -1, s: .42, pose: 'sit', seed: 6 });
+    R(270, 136, 82, 50, 2, P); R(280, 146, 40, 22, 1.4, null); for (var aw = 0; aw < 5; aw++){ var ax = 264 + aw * 18.8; S([[ax, 130], [ax + 9.4, 138], [ax + 18.8, 130]], 1.4); }
+    I.WASH(311, 133, 44, 6, COL.sun, .55, 21); S([[262, 130], [358, 130]], 1.6); TX('FOOD RECS', 311, 182, 8, 'center', mono); I.O(287, GL - 3, 6, 1.6, P); I.O(335, GL - 3, 6, 1.6, P);
+    ctx.restore();
+    /* the figure: walks to the top step, then down one step at a time */
+    var walk = Math.min(1, p / .6), dn = Math.max(0, (p - .6) / .4), x, y, f;
+    if (dn <= 0){ x = 30 + walk * (A + 4 - 30); y = GL; }
+    else { var st = dn * 5, k2 = Math.min(4, Math.floor(st)), fr = st - k2; x = A + 12 + k2 * 24 + I.ease(fr) * 24; y = GL + k2 * 20 + (fr > .55 ? 20 : 0); }
+    f = { x: x, y: y, mode: p > .01 && p < .99 ? 'walk' : 'stand', ph: x * .07, face: 1, smile: true, outfit: 'rick', alpha: 1 - Math.max(0, dn - .8) * 4, look: p < .01 ? { x: 440, y: 60 } : { x: A + 90, y: y + 40 } };
+    I.FIG(f);
+  }
+  /* the tram at the top: he is in the cabin, and it climbs the cable up toward OHSU as you pull */
+  function tram(k){
+    var I = window.Ink; if (!I || !pcv) return;
+    var ph = Math.round(k * Math.min(innerHeight * .62, 460)); peek.style.visibility = k > .01 ? 'visible' : 'hidden'; peek.style.height = ph + 'px'; document.documentElement.style.paddingTop = ph ? ph + 'px' : '';
+    if (k <= .01 || !I.fit(pcv, pcv.getContext('2d'), 600, 300)) return;
+    var ctx = pcv.getContext('2d'); I.use(ctx); I.tick(performance.now());
+    var S = I.S, R = I.R, TX = I.TX, Ln = I.Ln, O = I.O, COL = I.COL, mono = '"JetBrains Mono",monospace';
+    /* the cables from the street (lower right) up to OHSU on the hill (upper left) */
+    Ln(-10, 40, 610, 250, 1.6, .9); Ln(-10, 50, 610, 260, 1.6, .9);
+    R(20, 8, 90, 34, 2, COL.paper); TX('OHSU ↑', 65, 31, 14, 'center', mono);
+    S([[-10, 300], [60, 210], [160, 150], [260, 120]], 1.8, .5);
+    var t = I.ease(Math.min(1, k)), cx = 500 - t * 330, cy = 40 + (cx + 10) * 210 / 620 + 8;
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(-.06);
+    Ln(0, -30, 0, -6, 2); O(0, -32, 5, 1.6, COL.paper);
+    ctx.fillStyle = COL.paper; ctx.fillRect(-52, -6, 104, 66); S([[-46, -6], [46, -6], [52, 2], [52, 60], [-52, 60], [-52, 2], [-46, -6]], 2.4);
+    R(-42, 4, 84, 34, 1.8, COL.sky);
+    /* him, inside, looking out at the view */
+    ctx.save(); ctx.beginPath(); ctx.rect(-42, 4, 84, 34); ctx.clip(); ctx.translate(-6, 80); ctx.scale(.55, .55); I.pen(1 / .55);
+    I.FIG({ x: 0, y: 0, mode: 'stand', face: -1, smile: true, outfit: 'rick', look: { x: -200, y: -200 } });
+    I.FIG({ x: 40, y: 0, mode: 'stand', face: -1, hair: 'friend', outfit: 'nurse', mug: true, togo: true }); I.pen(1); ctx.restore();
+    TX('TRAM', 0, 54, 11, 'center', mono);
+    ctx.restore();
+    TX(k >= 1 ? 'up to the lab' : 'keep going…', 300, 290, 20);
+  }
+  var pull = 0, pullT = 0;
+  var WASH;
+  function atTop(){ return scrollY < 2; }
+  var lastPull = 0, onPeek = false; if (peek){ peek.addEventListener('pointerenter', function(){ onPeek = true; }); peek.addEventListener('pointerleave', function(){ onPeek = false; }); peek.addEventListener('focusin', function(){ onPeek = true; }); peek.addEventListener('focusout', function(){ onPeek = false; }); }
+  function pushUp(d){ if (off() || gone || !atTop()) return; drawingsOn(); lastPull = performance.now(); pullT = Math.min(1.25, pullT + d); }
+  /* a fresh visit starts at the top of the CV, not wherever the browser last was */
+  try { if (!location.hash) history.scrollRestoration = 'manual'; } catch (e) {}
+  addEventListener('wheel', function(e){ if (e.deltaY < 0){ if (!innerUp(e.target)) pushUp(-e.deltaY / 600); } else if (pullT > 0){ pullT = Math.max(0, pullT - e.deltaY / 400); } }, { passive: true });
+  var ty = null; addEventListener('touchstart', function(e){ ty = atTop() && !innerUp(e.target) ? e.touches[0].clientY : null; }, { passive: true });
+  addEventListener('touchmove', function(e){ if (ty === null) return; var d = e.touches[0].clientY - ty; ty = e.touches[0].clientY; if (d > 0) pushUp(d / 300); else pullT = Math.max(0, pullT + d / 260); }, { passive: true });
+  addEventListener('touchend', function(){ ty = null; }, { passive: true });
+  addEventListener('keydown', function(e){ if ((e.key === 'ArrowUp' || e.key === 'PageUp' || e.key === 'Home') && !/input|textarea/i.test(e.target.tagName || '')) pushUp(.22); });
+  /* The drawings play at their own pace, however fast you scroll: the walk and the stairs take about a second and
+     a half, the tram ride about a second. Only when one has played to the end does the page move on, so a quick
+     flick still shows him going down the stairs or up on the tram. */
+  var pd = 0, last = 0;
+  /* the ending is ready to take you in from the start of every visit. It holds back only when you have just come
+     back out of the walk (the Back button, or walking back up the stairs to #walk); scrolling up re-arms it. */
+  armed = location.hash !== '#walk';
+  addEventListener('scroll', function(){ if (prog() < .9) armed = true; }, { passive: true });
+  function tick(now){
+    requestAnimationFrame(tick);   /* first, so one bad frame can never stop the drawings or the scroll edges */
+    try { frame(now); } catch (e) { if (!tick.err){ tick.err = true; console.error(e); } }
+  }
+  function frame(now){
+    var dt = Math.min(250, (now - last) || 16) / 16.7; last = now;   /* by real time, so slow frames do not slow the walk */
+    var p = prog(); sec.style.setProperty('--p', p); if (p > .02 && !off()) drawingsOn();
+    pd += Math.max(-.05 * dt, Math.min(.012 * dt, p - pd)); if (reduce) pd = p;
+    street(pd);
+    /* the bottom: once you have scrolled into the ending and the walk down the stairs has played, it takes you in */
+    if (!off() && !gone){ if (p < .9) armed = true; if (p >= .999 && pd >= .999 && armed){ if (++held > 12) go('#subway'); } else held = 0; }
+    /* the top: the pull eases back when you stop; when the ride has played to the top, it takes you in */
+    if (pullT > 0 && !gone && !onPeek && now - lastPull > 1800) pullT = Math.max(0, pullT - .012 * dt);
+    pull += Math.max(-.06 * dt, Math.min(.016 * dt, pullT - pull)); tram(Math.min(1, pull));
+    if (pull >= 1 && !gone){ if (++topHeld > 14) go('#tramup'); } else topHeld = 0;
+  }
+  var topHeld = 0;
+  addEventListener('pageshow', function(e){ if (e.persisted){ reset(); armed = false; pd = prog(); } });
+  /* coming back up the stairs (/#walk) lands on the street, at once, not wherever smooth scrolling gives up */
+  addEventListener('load', function(){ if (location.hash === '#walk'){ var y = sec.getBoundingClientRect().top + scrollY; try { scrollTo({ top: y, behavior: 'instant' }); } catch (e) { scrollTo(0, y); } pd = prog(); } });
+  /* if the drawing kit never arrives, the street is just its directory: no blank canvas to scroll through */
+  addEventListener('load', function(){ if (!window.Ink) sec.classList.add('noink'); });
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

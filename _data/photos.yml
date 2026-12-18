@@ -1,0 +1,27 @@
+# Written by tools/photo-review/export.py. Edit decisions.py, then re-run.
+groups:
+photos:
+  - {id: img-6862, group: Abruzzo, place: "Abruzzo", w: 1600, h: 1200, bwonly: false, date: "2025-10", o: 21}
+  - {id: img-6761, group: Abruzzo, place: "Abruzzo", w: 1600, h: 1200, bwonly: false, date: "2025-10", o: 28}
+  - {id: img-6787, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-10", o: 27}
+  - {id: img-6747, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-10", o: 29}
+  - {id: img-6731, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-10", o: 30}
+  - {id: img-6653, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-10", o: 31}
+  - {id: img-6405, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-10", o: 48}
+  - {id: img-6339, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-10", o: 50}
+  - {id: img-6902, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 20}
+  - {id: img-6994, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 19}
+  - {id: img-7014, group: Abruzzo, place: "Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 18}
+  - {id: img-7076, group: Abruzzo, place: "Vasto, Abruzzo", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 17}
+  - {id: img-7177, group: Sorrento, place: "Sorrento", w: 1600, h: 1200, bwonly: false, date: "2025-11", o: 13}
+  - {id: img-7305, group: Florence, place: "Florence", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 9}
+  - {id: img-7451, group: Siena, place: "Siena", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 5}
+  - {id: img-7445, group: Siena, place: "Siena", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 6}
+  - {id: img-7543, group: Bologna, place: "Bologna", w: 1200, h: 1600, bwonly: false, date: "2025-11", o: 2}
+  - {id: img-e5151, group: Portland, place: "Portland", w: 1200, h: 1600, bwonly: false, date: "2025-03", o: 64}
+  - {id: img-e1339, group: Portland, place: "Portland", w: 1200, h: 1600, bwonly: false, date: "2021-04", o: 77}
+  - {id: img-3788, group: Oregon, place: "Oregon Coast", w: 1200, h: 1600, bwonly: false, date: "2023-09", o: 66}
+  - {id: oytf2732, group: Oregon, place: "Oregon Coast", w: 1200, h: 1600, bwonly: false, date: "", o: 81}
+  - {id: img-6064, group: Maryhill, place: "Maryhill, Washington", w: 1600, h: 1200, bwonly: false, date: "2025-09", o: 61}
+  - {id: img-e1873, group: Seattle, place: "Seattle", w: 1200, h: 1600, bwonly: false, date: "2021-09", o: 74}
+  - {id: img-1945, group: Denver, place: "Denver", w: 1200, h: 1600, bwonly: false, date: "2021-10", o: 69}

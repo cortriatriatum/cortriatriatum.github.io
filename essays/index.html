@@ -1,0 +1,99 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include ink/head.html %}
+  <title>Notes · {{ site.title }}</title>
+  <meta name="description" content="Essays by Rick Mathews, PhD, on how science and medicine discover questions, evaluate evidence, and share results.">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Notes · {{ site.title }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/img/share.jpg' | absolute_url }}">
+  {%- assign listed = site.essays | sort: "date" | reverse %}
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Essays by Rick Mathews, PhD",
+   "url": {{ page.url | absolute_url | jsonify }}, "author": {"@id": {{ '/#rick' | absolute_url | jsonify }}},
+   "mainEntity": {"@type": "ItemList", "itemListElement": [{% for e in listed %}{"@type": "ListItem", "position": {{ forloop.index }}, "url": {{ e.url | absolute_url | jsonify }}, "name": {{ e.title | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}]}}
+  </script>
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/essays/feed.xml' | relative_url }}">
+  <style>
+    /* Notes as a board of station cards, like the CV: one card per essay, its line's bullet on top. */
+    .notes-page{max-width:1180px;margin:0 auto;padding-block:8px 70px}
+    .notes-page>.sign{margin-bottom:22px}
+    .intro{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:12px 36px;align-items:center;margin:0 0 30px}
+    .intro p{font-size:18px;line-height:1.55;margin:0;max-width:44rem}
+    .intro .vig{max-width:260px;margin:0}
+    .intro .links{margin-top:14px}
+    .notes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .note{border:2px solid var(--ink);border-radius:12px;padding:0;display:flex;flex-direction:column;min-width:0;background:var(--paper);scroll-margin-top:120px}
+    .note-top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1.5px solid var(--rule)}
+    .rb{display:inline-grid;place-items:center;border-radius:50%;font:800 16px/1 var(--grot);flex:none}
+    .note-top .rb{width:40px;height:40px;font-size:19px;flex:none}
+    .note-top .when{font:500 12px/1.45 var(--mono);color:var(--soft);min-width:0}
+    .note-top .wip{margin-left:auto;flex:none}
+    .note-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+    .note-title{font:800 clamp(21px,2vw,26px)/1.15 var(--grot);letter-spacing:-.02em;color:var(--ink);text-decoration:none;text-wrap:balance}
+    .note-title:hover,.note-title:focus-visible{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+    .note-sub{font-size:16px;line-height:1.5;color:var(--soft);margin:0}
+    .note-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font:500 12px/1.4 var(--mono);color:var(--soft)}
+    .note-xfer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:500 12px/1.4 var(--mono);color:var(--soft)}
+    .note-xfer a{display:inline-flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font:600 13px/1.25 var(--grot)}
+    .note-xfer a:hover span.t{text-decoration:underline}
+    .note-xfer .rb{width:22px;height:22px;font-size:11px}
+    .note-act{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:6px}
+    .note-act .links{margin:0}
+    .note:target{box-shadow:0 0 0 4px color-mix(in srgb,var(--sun) 70%,transparent)}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    @media (max-width: 860px){ .notes{grid-template-columns:minmax(0,1fr)} .intro{grid-template-columns:minmax(0,1fr)} .intro .vig{max-width:220px} }
+  </style>
+</head>
+<body>
+{% assign navpage = "essays" %}{% include ink/nav.html %}
+<main class="notes-page" id="main">
+  <header class="sign"><span class="bul" aria-hidden="true">N</span><h1 style="margin:0;font-weight:800;font-size:clamp(24px,3vw,36px);line-height:1.05;letter-spacing:-.02em;color:var(--paper)">Notes, Scribbles &amp; Ideas in Progress</h1></header>
+  <div class="intro">
+    <div>
+      <p>Essays on how science and medicine discover questions, evaluate evidence, and share results. Each one is a work in progress: I revise it as I learn, and each shows its original draft, every edit, and the exact words of its sources.</p>
+      <div class="links"><a class="key" href="{{ '/library/' | relative_url }}">Walk into the library</a><a href="{{ '/library/consumption-list/' | relative_url }}">Consumption list</a><a href="#subscribe" data-open="subscribe">Subscribe</a><a href="{{ '/essays/feed.xml' | relative_url }}">RSS</a></div>
+    </div>
+    <canvas class="vig" data-vig="toss" role="img" aria-label="Drawing: the figure crumples a draft and tosses it into a bin labeled drafts"></canvas>
+  </div>
+  <ol class="notes">
+  {%- for e in listed %}
+    {%- assign words = e.content | number_of_words %}
+    {%- assign minutes = words | divided_by: 230 | plus: 1 %}
+    {%- assign slug = e.url | split: "/" | last %}
+    <li class="note" id="{{ slug }}" data-cite-id="essay:{{ slug }}">
+      <div class="note-top">
+        {%- if e.route %}<span class="rb" style="background:{{ e.route_color }};color:{{ e.route_text }}" aria-hidden="true">{{ e.route }}</span>{% endif %}
+        <span class="when"><time datetime="{{ e.date | date_to_xml_schema }}">{{ e.date | date: "%B %-d, %Y" }}</time>{% if e.updated %}<br>revised <time datetime="{{ e.updated | date_to_xml_schema }}">{{ e.updated | date: "%B %-d, %Y" }}</time>{% endif %}</span>
+        {%- if e.status and e.status != "" %}<span class="wip">{{ e.status | downcase }}</span>{% endif %}
+      </div>
+      <div class="note-body">
+        <a class="note-title" href="{{ e.url | relative_url }}">{{ e.title }}</a>
+        {%- if e.description %}<p class="note-sub">{{ e.description }}</p>{% endif %}
+        <div class="note-meta"><span>{{ minutes }} min read</span>{% if e.references %}<span>{{ e.references | size }} sources</span>{% endif %}<span>every edit shown</span></div>
+        {%- if e.transfers and e.transfers.size > 0 %}
+        <div class="note-xfer"><span>Transfers to</span>{%- for t in e.transfers %}{% for other in site.essays %}{% if other.url contains t %}<a href="{{ other.url | relative_url }}"><span class="rb" style="background:{{ other.route_color }};color:{{ other.route_text }}" aria-hidden="true">{{ other.route }}</span><span class="t">{{ other.title }}</span></a>{% endif %}{% endfor %}{% endfor %}</div>
+        {%- endif %}
+        <div class="note-act"><div class="links"><a class="key" href="{{ e.url | relative_url }}">Read</a>{% if e.pdf %}<a href="{{ e.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</div><div class="cs-slot"></div></div>
+      </div>
+    </li>
+  {%- endfor %}
+  </ol>
+</main>
+{% include ink/foot.html %}
+{% include citable.html %}
+<script>
+{% include cite-share.js %}
+</script>
+
+<script src="{{ '/assets/ink.js' | relative_url }}?v=20261218" defer></script>
+<script src="{{ '/assets/site.js' | relative_url }}?v=20261218" defer></script>
+<script src="{{ '/assets/vig.js' | relative_url }}?v=20261122" defer></script>
+</body>
+</html>

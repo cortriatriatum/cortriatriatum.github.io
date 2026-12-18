@@ -1,0 +1,44 @@
+{%- comment -%}
+  Check yourself: retrieval practice, spaced review, and an "apply it" prompt under each essay.
+  Prompts live in the essay's front matter (prompts:). Each needs id, q, and either a (an answer, with a
+  source copied word for word from the essay so tools/check_site.py can confirm the essay says it) or
+  kind: apply (a reflection with no answer). Nothing leaves the reader's browser.
+{%- endcomment -%}
+{%- if page.prompts %}
+    <section class="recall" id="recall" aria-labelledby="recall-h" data-essay="{{ _slug }}">
+      <h2 id="recall-h" class="sec-h">Check yourself</h2>
+      <p class="rc-why">Try each answer before you reveal it, then come back in a few days. Recalling an idea and returning to it later keeps it far better than rereading. What you type stays in this browser.</p>
+      <ol class="rc-list">
+      {%- for q in page.prompts %}
+        <li class="rc" data-id="{{ _slug }}:{{ q.id }}"{% if q.kind == "apply" %} data-kind="apply"{% endif %}>
+          <p class="rc-q">{{ q.q }}</p>
+          <label class="rc-lab"><span class="sr">Your answer</span><textarea class="rc-try" rows="2" placeholder="{% if q.kind == 'apply' %}Your own case (stays on this device){% else %}Your answer first (optional; stays on this device){% endif %}"></textarea></label>
+          {%- if q.kind != "apply" %}
+          <button type="button" class="rc-btn rc-show" aria-expanded="false">Show answer</button>
+          <div class="rc-a" hidden>
+            <p>{{ q.a }}</p>
+            <p class="rc-src">The essay: “{{ q.source }}”</p>
+            <div class="rc-grade" role="group" aria-label="How did you do?">
+              <button type="button" class="rc-btn" data-grade="1">I had it</button>
+              <button type="button" class="rc-btn" data-grade="0">Not yet</button>
+              <span class="rc-next" aria-live="polite"></span>
+            </div>
+          </div>
+          {%- endif %}
+        </li>
+      {%- endfor %}
+      </ol>
+      <div class="rc-acts">
+        <button type="button" class="rc-btn" id="rcRemind">Remind me to review (calendar file)</button>
+        <button type="button" class="rc-btn" id="rcAnki">Take these to Anki</button>
+        <span class="rc-status" aria-live="polite"></span>
+      </div>
+      <div class="rc-apply">
+        <h3 class="sec-h">Test it against your own work</h3>
+        <label class="rc-lab">Your field or problem
+          <input type="text" id="rcField" placeholder="e.g. cardiology trials, ML benchmarks, materials chemistry" maxlength="200"></label>
+        <button type="button" class="rc-btn" id="rcCopy">Copy a prompt for your own AI</button>
+        <p class="rc-why">This only copies text to your clipboard. Paste it into any AI you use; this site sends nothing.</p>
+      </div>
+    </section>
+{%- endif %}

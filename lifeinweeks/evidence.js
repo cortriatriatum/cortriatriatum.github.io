@@ -1,0 +1,55 @@
+/* Life in Weeks: the evidence behind every number. © 2026 Rick Mathews. All rights reserved.
+   One record per source. quote: words copied exactly from the source's abstract (or page), kept short.
+   why: what it adds. how: exactly what the model does with it. where: the term in model.js it feeds.
+   Checked against the abstract text returned by OpenAlex for each DOI on 2026-12-14 (PubMed's own pages were
+   not reachable from the build machine); see SOURCES.md for the checklist. */
+(function (root) {
+  const E = [
+    { id: "wpp", factor: "Baseline", title: "World Population Prospects 2024", who: "United Nations, Department of Economic and Social Affairs, Population Division",
+      where: "h_UN(age, year): every forecast starts here", year: 2024, url: "https://population.un.org/wpp/", doi: null, design: "Official estimates and medium-variant projections, 237 countries and areas, 1950–2100",
+      quote: null,
+      why: "The best available death rates for every country, by single year of age and sex, including the UN's projection of how fast those rates keep falling.",
+      how: "Single-age death rates m(x) for 2025–2100 every 5 years, interpolated log-linearly between years and read along your birth cohort (age a+t in year Y+t). Survival is conditional on being alive today. Check: period life expectancy recomputed from the stored rates matches the UN's published figure for all 711 country–sex pairs (mean error 0.004 years, max 0.06)." },
+    { id: "li", factor: "Habits", title: "Impact of healthy lifestyle factors on life expectancies in the US population", who: "Li Y, Pan A, Wang DD, et al.",
+      journal: "Circulation", year: 2018, cite: "2018;138(4):345–355", doi: "10.1161/CIRCULATIONAHA.117.032047", pmid: "29712712", design: "Nurses' Health Study + Health Professionals Follow-up Study; 123,219 adults; 42,167 deaths over up to 34 years",
+      quote: "0.26 (95% confidence interval [CI], 0.22-0.31) for all-cause mortality",
+      why: "One model, estimated jointly, for five habits at once (never smoking, BMI 18.5–24.9, ≥30 min/day moderate-to-vigorous activity, moderate alcohol, a diet in the top 40%). Using the joint score avoids stacking five separate studies that each partly measure the same healthy person.",
+      how: "Your number of low-risk habits (0–5) picks the hazard ratio from Table 2: 1, 0.79, 0.61, 0.47, 0.35, 0.26. Habits you skip are averaged over (each assumed 40% likely). Re-centred so the average person scores 1: the abstract's population-attributable risk (60.7%) and HR₅ (0.26) imply an average HR of 0.26 / (1 − 0.607) = 0.66 versus zero habits; the Monte Carlo varies this from 0.61 to 0.70." },
+    { id: "jha", factor: "Smoking", title: "21st-century hazards of smoking and benefits of cessation in the United States", who: "Jha P, Ramasundarahettige C, Landsman V, et al.",
+      journal: "N Engl J Med", year: 2013, cite: "2013;368(4):341–350", doi: "10.1056/NEJMsa1211128", pmid: "23343063", design: "US National Health Interview Survey; 202,248 adults; 15,715 deaths",
+      quote: "Smokers lose at least one decade of life expectancy",
+      why: "The habit score counts every habit equally, so on its own it says smoking now costs under 3 years. That is far too little: this nationally representative study, adjusted for weight, alcohol and education, puts current smokers at about 3 times the death rate of never-smokers.",
+      how: "For current and former smokers we add only the gap between Jha's hazard ratio (2.9; women 3.0, men 2.8) and the one step the habit score already charged (0.35/0.26 = 1.35), so smoking is not counted twice. Former smokers keep 10% of the excess if they quit before 40 (abstract) and 25–55% if later (our reading of the 10 vs 6 years gained). Check: the model gives survival from 25 to 79 of 73% vs 41% (women) and 61% vs 26% (men) for never vs current smokers; the paper reports 70% vs 38% and 61% vs 26%.",
+      where: "β_smoke, added to the habit score's β" },
+    { id: "erfc", factor: "Conditions", title: "Association of cardiometabolic multimorbidity with mortality", who: "Emerging Risk Factors Collaboration; Di Angelantonio E, Kaptoge S, Wormser D, et al.",
+      journal: "JAMA", year: 2015, cite: "2015" /* volume/pages not yet verified */, doi: "10.1001/jama.2015.7008", pmid: "26151266", design: "Individual data from 91 cohorts, 689,300 adults, 128,843 deaths; replicated in UK Biobank (499,808)",
+      quote: "any combination of these conditions was associated with multiplicative mortality risk",
+      why: "The largest pooled estimate for the three conditions most people know they have (diabetes, heart attack, stroke), with every combination measured directly. The abstract also reports the HRs were little changed after adjusting for lifestyle, so they can sit on top of the habit score.",
+      how: "HR vs none of the three: diabetes 1.9, stroke 2.1, heart attack 2.0, two of them 3.5–3.8, all three 6.9 (95% CIs from the abstract feed the Monte Carlo). Re-centred on an assumed adult prevalence (diabetes 11%, heart attack 4%, stroke 3%)." },
+    { id: "mand", factor: "Fitness", title: "Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing", who: "Mandsager K, Harb S, Cremer P, Phelan D, Nissen SE, Jaber W.",
+      journal: "JAMA Netw Open", year: 2018, cite: "2018;1(6):e183605", doi: "10.1001/jamanetworkopen.2018.3605", pmid: "30646252", design: "122,007 treadmill tests at one center, 1991–2014; 13,637 deaths; risk-adjusted for smoking, diabetes, coronary disease and more",
+      quote: "elite vs low: adjusted hazard ratio [HR], 0.20; 95% CI, 0.16-0.24",
+      why: "Measured fitness (VO₂max or treadmill METs) is a stronger, harder-to-fake signal than self-reported activity.",
+      how: "Your percentile for age and sex is placed on a curve through all three published contrasts: low vs elite 5.04, elite vs high 0.77, below vs above average 1.41. Re-centred on the population mix of the five groups. If you also answered the activity habit, fitness counts at 25–75% (it measures overlapping things). Caveat: a referred clinical population, so the gradient may be steeper than in the general public." },
+    { id: "west", factor: "Grip and walking speed", title: "Predictive value of sarcopenia components for all-cause mortality: findings from population-based cohorts", who: "Westbury LD, Harvey NC, Beaudart C, et al.",
+      journal: "Aging Clin Exp Res", year: 2024, cite: "2024" /* volume/pages not yet verified */, doi: "10.1007/s40520-024-02783-x", pmid: null, design: "Health ABC, MrOS and Hertfordshire cohorts; 8,362 adults, mean age 74; 5,231 deaths",
+      quote: "Grip strength (hazard ratio (95% CI) per SD decrease: 1.14 (1.10,1.19))",
+      why: "Both were adjusted for smoking, activity, BMI, alcohol, comorbidities and self-rated health, so what is left is information the other answers do not already carry. The same paper warns the extra information is modest.",
+      how: "Your percentile becomes a z-score; ln HR = −z × ln(1.14) for grip and −z × ln(1.21) for gait, minus β²/2 so the population average is exactly 1. If you also gave fitness, these count at 25–75%. Evidence is from adults around 70+." },
+    { id: "thal", factor: "Parents", title: "Consequences of heterogeneity in aging: parental age at death predicts midlife all-cause mortality and hospitalization in a Swedish national birth cohort", who: "Thalén A, Ledberg A.",
+      journal: "BMC Geriatr", year: 2024, cite: "2024;24:207", doi: "10.1186/s12877-024-04786-9", pmid: null, design: "Swedish national birth cohort born 1953; 89,688 people followed from 39 to 66",
+      quote: "decade of parental survival decreased the risk of offspring all-cause mortality by 22%",
+      why: "Insurers ask about family history for a reason: how long your parents lived carries inherited and shared-environment information the other answers miss.",
+      how: "Average of your parents' attained ages (age at death, or current age if alive), as in the paper; limited to 55–108. ln HR = ln(0.78) × (average − 82) / 10, centred on the paper's median. The paper gives no confidence interval, so the range shown reflects only our overlap weight (50–100%, since family habits overlap your own)." },
+    { id: "ins1", factor: "Insurance view", title: "Debits, credits and flats (AAIM 2023 presentation)", who: "Fulks M.",
+      journal: "American Academy of Insurance Medicine", year: 2023, where: "Display only: does not change the forecast", url: "https://aaimedicine.org/wp-content/uploads/2024/12/MFulks-Debits-Credits-and-Flats.pdf", doi: null, design: "Teaching slides on the numerical rating system",
+      quote: "Mortality = multiples of expected.",
+      why: "Underwriters already describe a person the way this model does: as a multiple of expected mortality.",
+      how: "Your total hazard multiple is shown as a percentage of the average (100%) and as debits (+100 debits = 200%). Note: an insurer's 'expected' is insured standard lives, not the whole population, so this is a translation, not a quote." },
+    { id: "ins2", factor: "Insurance view", title: "What is a table rating in life insurance?", who: "Insurance.com", year: 2026, where: "Display only: does not change the forecast", url: "https://insurance.com/life-insurance/life-insurance-basics/table-ratings.html", doi: null, design: "Consumer explainer citing insurer table-rating programs",
+      quote: "Rates typically go up by 25% at each table level.",
+      why: "Gives the common table scale (A = +25% … P = +400%).",
+      how: "A multiple above 125% is shown as the nearest table: round((multiple − 100%) / 25%)." },
+  ];
+  if (typeof module !== "undefined") module.exports = E; else root.EVIDENCE = E;
+})(this);

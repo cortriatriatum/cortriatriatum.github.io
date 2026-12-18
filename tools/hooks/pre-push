@@ -1,0 +1,15 @@
+#!/bin/sh
+# Runs the same gate as GitHub's "Check site" before anything is pushed, plus the Life in Weeks validation.
+# Turn on once per clone:  git config core.hooksPath tools/hooks      Skip once:  git push --no-verify
+set -e
+cd "$(git rev-parse --show-toplevel)"
+echo "pre-push: building the local preview and running the site check…"
+if python3 -c "import liquid, markdown, yaml" 2>/dev/null; then
+  python3 tools/preview.py >/dev/null
+  python3 tools/check_site.py _preview || { echo "pre-push: site check failed (same check GitHub runs). Fix, or push with --no-verify."; exit 1; }
+else
+  echo "pre-push: skipped the site check: run  pip3 install 'python-liquid>=3' markdown pyyaml  once to enable it."
+fi
+if command -v node >/dev/null 2>&1 && git diff --name-only @{push}.. 2>/dev/null | grep -q '^lifeinweeks/\|^tools/lifeinweeks/'; then
+  node tools/lifeinweeks/validate.js | tail -3
+fi
