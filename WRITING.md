@@ -76,7 +76,9 @@ hear next. One data file feeds it:
   Only the number, format, size, title and creator go in; the descriptions in the text list stay private.
   Keep the text list itself out of this repository.
 
-To take a piece off once it is done, delete it from the text list and re-run the import.
+To take a piece off once it is done, delete it from the text list and re-run the import. Then run `python3 tools/consumption/build_links.py` to rebuild each piece's links, Free flag and anchor (see `tools/consumption/LINKS.md`).
+
+The star map at `/library/consumption-list/map/` is a standalone page (no layout) that reads `data.json` and `sky.json` beside it. Its fields, keystones and chains were drafted on 2026-12-20 and do not update on their own when the list changes; regenerate `data.json` after big edits to the list.
 
 ## Seasons and holidays
 
