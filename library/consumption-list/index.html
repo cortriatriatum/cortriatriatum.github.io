@@ -10,6 +10,7 @@ title: The consumption list
   {%- assign _queue = _all | where: "group", "queue" %}
   {%- assign _feeds = _all | where: "group", "feeds" %}
   {%- assign _shelf = _all | where: "group", "shelf" %}
+  {%- assign _links = site.data.consumption_links %}
   <title>The consumption list · {{ site.title }}</title>
   <meta name="description" content="Rick Mathews's consumption list (once a reading list): {{ _all | size }} essays, papers, books, films, music, talks and reports, in the order he means to work through them. Send him yours.">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -20,7 +21,8 @@ title: The consumption list
   <meta property="og:image" content="{{ '/img/share.jpg' | absolute_url }}">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "CollectionPage", "name": "The consumption list of Rick Mathews, PhD",
-   "url": {{ page.url | absolute_url | jsonify }}, "isPartOf": {"@type": "CollectionPage", "name": "The library", "url": {{ '/library/' | absolute_url | jsonify }}}, "author": {"@id": {{ '/#rick' | absolute_url | jsonify }}}, "numberOfItems": {{ _all | size }}}
+   "url": {{ page.url | absolute_url | jsonify }}, "isPartOf": {"@type": "CollectionPage", "name": "The library", "url": {{ '/library/' | absolute_url | jsonify }}}, "author": {"@id": {{ '/#rick' | absolute_url | jsonify }}}, "numberOfItems": {{ _all | size }},
+   "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderAscending", "numberOfItems": {{ _all | size }}, "itemListElement": [{% for i in _all %}{% assign _k = i.title | append: " | " | append: i.creator %}{% assign L = _links[_k] %}{% case i.type %}{% when "Book", "Graphic novel" %}{% assign _st = "Book" %}{% when "Paper" %}{% assign _st = "ScholarlyArticle" %}{% when "Film", "Documentary" %}{% assign _st = "Movie" %}{% when "TV" %}{% assign _st = "TVSeries" %}{% when "Podcast" %}{% assign _st = "PodcastSeries" %}{% when "Game" %}{% assign _st = "VideoGame" %}{% when "Essay", "Blog post", "Story" %}{% assign _st = "Article" %}{% when "Report", "Filing", "Testimony", "Memo" %}{% assign _st = "Report" %}{% when "Video", "Clip", "Talk", "Lectures", "Lecture" %}{% assign _st = "VideoObject" %}{% else %}{% assign _st = "CreativeWork" %}{% endcase %}{"@type": "ListItem", "position": {{ forloop.index }}, "url": {{ page.url | append: "#" | append: L.id | absolute_url | jsonify }}, "item": {"@type": {{ _st | jsonify }}, "name": {{ i.title | remove: '"' | jsonify }}{% if i.creator != "" and i.creator %}, "creator": {{ i.creator | jsonify }}{% endif %}{% if L.canonical %}, "sameAs": {{ L.canonical | jsonify }}{% endif %}{% if L.free %}, "isAccessibleForFree": true{% endif %}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}}
   </script>
   <style>
     .cl { max-width: 1000px; margin: 0 auto; padding: 8px 20px 60px; }
@@ -63,6 +65,14 @@ title: The consumption list
     .cl-toast p { margin: 0 0 10px; }
     .cl-toast .row { display: flex; gap: 8px; }
     @media (max-width: 760px) { .cl-head { grid-template-columns: 1fr; } .cl-head .vig { display: none; } .cl-it { grid-template-columns: 34px minmax(0, 1fr); } .cl-tag { grid-column: 2; } .cl-t, .cl-by { grid-column: 2; } .cl-tell { grid-column: 2; justify-self: start; color: var(--ink); border-color: var(--rule); } }
+      .cl-it { scroll-margin-top: 84px; }
+    .cl-it:target { background: color-mix(in srgb, var(--sun) 35%, var(--paper)); }
+    a.cl-n { color: var(--soft); text-decoration: none; } a.cl-n:hover, a.cl-n:focus-visible { color: var(--pop); text-decoration: underline; }
+    .cl-links { display: block; margin-top: 3px; font: 600 12px/1.6 var(--grot); }
+    .cl-links a { color: var(--link); margin-right: 10px; white-space: nowrap; }
+    .cl-links .paid { font-weight: 400; color: var(--soft); }
+    .cl-free { font: 700 10px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 3px 6px; border-radius: 999px; background: color-mix(in srgb, var(--sun) 55%, var(--paper)); color: var(--ink); margin-left: 6px; vertical-align: 2px; }
+    .cl-note { font: 14px/1.5 var(--body); color: var(--soft); max-width: 42rem; }
   </style>
 </head>
 <body>
@@ -75,6 +85,7 @@ title: The consumption list
       <div class="cl-def">
         <p>I realized that whether I was reading, watching, listening, or experiencing with some other combination of senses, I was looking to engage with experiences in a way that I hoped would help me introspect, travel, grow, and all the other wonderful things books, movies, podcasts, music, and all the other forms of art and literature can transform within us. I knew this even before I read Andy Matuschak&rsquo;s essay <a href="https://andymatuschak.org/books/">&ldquo;Why Books Don&rsquo;t Work.&rdquo;</a> It wasn&rsquo;t just books I was looking for, but a curation of information and experiences.</p>
         <p>So I&rsquo;ve expanded the reading list to a consumption list, closer to a bucket list: a jumble of essays, comment sections, clips, movies, podcasts, information in any form I can consume that helps my mind contort into all sorts of shapes and hopefully both contract and expand its imaginative muscle. Hope you enjoy, and please share yours with me if you&rsquo;re so inspired.</p>
+        <p class="cl-note">Each piece links to a free, legal copy where one exists (marked <span class="cl-free">Free</span>), otherwise to a library catalogue, PubMed, IMDb or where to stream it.{% if _links["_meta"].paid > 0 %} <b>Some book links are paid links:</b> if you buy through Bookshop.org, I earn a small commission at no cost to you, and part of every Bookshop.org sale goes to independent bookstores.{% endif %}</p>
       </div>
     </div>
     <canvas class="vig" data-vig="study" role="img" aria-label="Drawing: the figure on a stack of books"></canvas>
@@ -97,7 +108,8 @@ title: The consumption list
   <p class="cl-sub">In the order I am working through it, mixing topic, format and length. Size, roughly: S under an hour, M one to four, L four to twelve, XL more.</p>
   <ol id="clQueue">
   {%- for i in _queue %}
-    <li class="cl-it" data-type="{{ i.type }}" data-size="{{ i.size }}" data-text="{{ i.title | append: ' ' | append: i.creator | downcase | escape }}"><span class="cl-n">{{ i.n }}</span><span class="cl-tag">{{ i.type }} · {{ i.size }}</span><span><span class="cl-t">{{ i.title }}</span> <span class="cl-by">{{ i.creator }}</span></span><button type="button" class="cl-tell" data-title="{{ i.title | escape }}">Read it? Tell me</button></li>
+    {%- assign _k = i.title | append: " | " | append: i.creator %}{%- assign L = _links[_k] %}
+    <li class="cl-it" id="{{ L.id }}" data-free="{% if L.free %}1{% endif %}" data-type="{{ i.type }}" data-size="{{ i.size }}" data-text="{{ i.title | append: ' ' | append: i.creator | downcase | escape }}"><a class="cl-n" href="#{{ L.id }}" title="Link to this piece">{{ i.n }}</a><span class="cl-tag">{{ i.type }} · {{ i.size }}</span><span><span class="cl-t">{{ i.title }}</span> <span class="cl-by">{{ i.creator }}</span>{% if L.free %}<span class="cl-free">Free</span>{% endif %}{% if L.links %}<span class="cl-links">{% for l in L.links %}<a href="{{ l.url }}" target="_blank" rel="{% if l.rel == "paid" %}sponsored {% endif %}noopener">{{ l.label }}</a>{% if l.rel == "paid" %}<span class="paid">(paid link)</span> {% endif %}{% endfor %}</span>{% endif %}</span><button type="button" class="cl-tell" data-title="{{ i.title | escape }}">Read it? Tell me</button></li>
   {%- endfor %}
   </ol>
 
@@ -105,7 +117,8 @@ title: The consumption list
   <p class="cl-sub">Sampled, not finished: one or two a week.</p>
   <ul>
   {%- for i in _feeds %}
-    <li class="cl-it" data-type="{{ i.type }}" data-size="{{ i.size }}" data-text="{{ i.title | append: ' ' | append: i.creator | downcase | escape }}"><span class="cl-n"></span><span class="cl-tag">{{ i.type }}</span><span><span class="cl-t">{{ i.title }}</span> <span class="cl-by">{{ i.creator }}</span></span><button type="button" class="cl-tell" data-title="{{ i.title | escape }}">Follow it? Tell me</button></li>
+    {%- assign _k = i.title | append: " | " | append: i.creator %}{%- assign L = _links[_k] %}
+    <li class="cl-it" id="{{ L.id }}" data-free="{% if L.free %}1{% endif %}" data-type="{{ i.type }}" data-size="{{ i.size }}" data-text="{{ i.title | append: ' ' | append: i.creator | downcase | escape }}"><a class="cl-n" href="#{{ L.id }}" title="Link to this piece">#</a><span class="cl-tag">{{ i.type }}</span><span><span class="cl-t">{{ i.title }}</span> <span class="cl-by">{{ i.creator }}</span>{% if L.free %}<span class="cl-free">Free</span>{% endif %}{% if L.links %}<span class="cl-links">{% for l in L.links %}<a href="{{ l.url }}" target="_blank" rel="{% if l.rel == "paid" %}sponsored {% endif %}noopener">{{ l.label }}</a>{% if l.rel == "paid" %}<span class="paid">(paid link)</span> {% endif %}{% endfor %}</span>{% endif %}</span><button type="button" class="cl-tell" data-title="{{ i.title | escape }}">Follow it? Tell me</button></li>
   {%- endfor %}
   </ul>
 
@@ -113,7 +126,8 @@ title: The consumption list
   <p class="cl-sub">Study texts. A chapter when a question calls for it.</p>
   <ul>
   {%- for i in _shelf %}
-    <li class="cl-it" data-type="{{ i.type }}" data-size="{{ i.size }}" data-text="{{ i.title | append: ' ' | append: i.creator | downcase | escape }}"><span class="cl-n"></span><span class="cl-tag">{{ i.type }}</span><span><span class="cl-t">{{ i.title }}</span> <span class="cl-by">{{ i.creator }}</span></span><button type="button" class="cl-tell" data-title="{{ i.title | escape }}">Use it? Tell me</button></li>
+    {%- assign _k = i.title | append: " | " | append: i.creator %}{%- assign L = _links[_k] %}
+    <li class="cl-it" id="{{ L.id }}" data-free="{% if L.free %}1{% endif %}" data-type="{{ i.type }}" data-size="{{ i.size }}" data-text="{{ i.title | append: ' ' | append: i.creator | downcase | escape }}"><a class="cl-n" href="#{{ L.id }}" title="Link to this piece">#</a><span class="cl-tag">{{ i.type }}</span><span><span class="cl-t">{{ i.title }}</span> <span class="cl-by">{{ i.creator }}</span>{% if L.free %}<span class="cl-free">Free</span>{% endif %}{% if L.links %}<span class="cl-links">{% for l in L.links %}<a href="{{ l.url }}" target="_blank" rel="{% if l.rel == "paid" %}sponsored {% endif %}noopener">{{ l.label }}</a>{% if l.rel == "paid" %}<span class="paid">(paid link)</span> {% endif %}{% endfor %}</span>{% endif %}</span><button type="button" class="cl-tell" data-title="{{ i.title | escape }}">Use it? Tell me</button></li>
   {%- endfor %}
   </ul>
 
@@ -127,7 +141,7 @@ title: The consumption list
 /* Filters, "tell me" for any item, and one gentle invitation to trade lists, once, after some scrolling. */
 (function () {
   var items = [].slice.call(document.querySelectorAll('.cl-it')), q = document.getElementById('clQ'), count = document.getElementById('clCount');
-  var state = { type: '', size: '', q: '' };
+  var state = { type: '', size: '', q: '', free: false };
   function chips(id, values, key, label) {
     var box = document.getElementById(id);
     values.forEach(function (v) { var b = document.createElement('button'); b.type = 'button'; b.className = 'cl-chip'; b.textContent = v.label; b.setAttribute('aria-pressed', 'false');
@@ -138,10 +152,14 @@ title: The consumption list
   var top = Object.keys(tc).sort(function (a, b) { return tc[b] - tc[a]; }).slice(0, 6);
   chips('clTypes', top.map(function (t) { return { v: t, label: t + ' ' + tc[t] }; }), 'type');
   chips('clSizes', ['S', 'M', 'L', 'XL'].map(function (s) { return { v: s, label: s }; }), 'size');
+  var nFree = items.filter(function (li) { return li.dataset.free === '1'; }).length;
+  if (nFree) { var fb = document.createElement('button'); fb.type = 'button'; fb.className = 'cl-chip'; fb.textContent = 'Free ' + nFree; fb.setAttribute('aria-pressed', 'false');
+    fb.addEventListener('click', function () { state.free = !state.free; fb.setAttribute('aria-pressed', String(state.free)); apply(); });
+    count.parentNode.insertBefore(fb, count); }
   q.addEventListener('input', function () { state.q = q.value.trim().toLowerCase(); apply(); });
   function apply() {
     var n = 0, total = items.length;
-    items.forEach(function (li) { var ok = (!state.type || li.dataset.type === state.type) && (!state.size || li.dataset.size === state.size) && (!state.q || li.dataset.text.indexOf(state.q) >= 0);
+    items.forEach(function (li) { var ok = (!state.type || li.dataset.type === state.type) && (!state.size || li.dataset.size === state.size) && (!state.q || li.dataset.text.indexOf(state.q) >= 0) && (!state.free || li.dataset.free === '1');
       li.hidden = !ok; if (ok) n++; });
     count.textContent = n + ' of ' + total;
   }
