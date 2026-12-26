@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Consumption map</title>
 <meta name="claude:search" content="A rotatable 3D head made of the real night sky in deep navy with amber, orange and burnt-orange stars, with the naked-eye stars and constellations bent into the shape of a head, mapping a personal reading, watching and listening list: each work is a star placed in the brain region of its field, keystone works shine brightest, and lines show what came before, what followed and what challenged each work. Drag to turn the head, trace a path between two works, or switch to a sortable, filterable list. Also known as a knowledge graph, star map or constellation of ideas.">
+<meta name="description" content="Rick Mathews's consumption list as a rotatable star map: every book, paper, film and essay a star in the shape of a mind, with the keystones to go deep on and the lines between works.">
+<link rel="canonical" href="https://cortriatriatum.github.io/library/consumption-list/map/">
+<link rel="icon" href="https://cortriatriatum.github.io/favicon.ico" sizes="32x32">
+<meta property="og:title" content="Consumption map · Rick Mathews, PhD">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cortriatriatum.github.io/library/consumption-list/map/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -28,6 +34,10 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var
 .hud{position:fixed;left:0;right:0;top:0;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-start;justify-content:space-between;padding:16px max(16px,2vw);pointer-events:none;z-index:5}
 body.listing .hud{background:linear-gradient(#02040c 75%,rgba(2,4,12,0));padding-bottom:28px}body.listing .brand p,body.listing #q,body.listing .ctrl>*:not(.seg):not(#about){display:none}
 .hud>*{pointer-events:auto}
+.crumbs{font-size:13px;color:var(--soft);margin:0 0 6px;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.crumbs a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule);padding:6px 0}.crumbs a:hover{border-color:var(--acc);color:var(--acc)}
+.crumbs span[aria-hidden]{opacity:.6}
+noscript p{position:fixed;inset:auto 16px 16px;z-index:9;background:var(--glass);border:1px solid var(--rule);border-radius:12px;padding:12px 16px}
 .brand h1{font:700 clamp(26px,3.4vw,42px)/1.05 "Space Grotesk",sans-serif;letter-spacing:-.03em;margin:0}
 .brand p{margin:4px 0 10px;color:var(--soft);font-size:15px;max-width:36ch}
 #q{font-size:16px;padding:9px 16px;border:1px solid var(--rule);border-radius:999px;background:var(--glass);width:min(300px,100%);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
@@ -45,9 +55,11 @@ body.listing .hud{background:linear-gradient(#02040c 75%,rgba(2,4,12,0));padding
 .trace button{min-height:34px;padding:4px 12px}
 @media(max-width:700px){.brand p{display:none}.ctrl{max-width:none;justify-content:flex-start}.ctrl .wide{display:none}#q{width:100%}}
 </style>
+<noscript><p>This map needs JavaScript. The same list is on <a href="https://cortriatriatum.github.io/library/consumption-list/">the consumption list page</a>.</p></noscript>
 <canvas id="cv" role="img" aria-label="A rotatable 3D head made of stars. Each star is a work on the list, placed in the brain region of its field. Use the List view for an accessible, sortable version."></canvas>
 <div class="hud">
   <div class="brand">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://cortriatriatum.github.io/">Rick Mathews</a><span aria-hidden="true">›</span><a href="https://cortriatriatum.github.io/library/">Library</a><span aria-hidden="true">›</span><a href="https://cortriatriatum.github.io/library/consumption-list/">Consumption list</a><span aria-hidden="true">›</span><span aria-current="page">Map</span></nav>
     <h1>Consumption map</h1>
     <p>Every work is a star inside a mind. Brightest stars are keystones; lines show how works answer, extend and challenge one another.</p>
     <input type="search" id="q" placeholder="Find a work or author" aria-label="Find a work or author">
@@ -66,7 +78,7 @@ body.listing .hud{background:linear-gradient(#02040c 75%,rgba(2,4,12,0));padding
 <div class="fields" id="fields"></div>
 
 <style>
-#list{position:fixed;inset:0;z-index:4;background:rgba(2,6,20,.95);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);overflow-y:auto;padding:110px max(16px,3vw) 40px}
+#list{position:fixed;inset:0;z-index:4;background:rgba(2,6,20,.95);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);overflow-y:auto;padding:140px max(16px,3vw) 40px}
 #list[hidden]{display:none}
 .lbar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;max-width:1240px;margin:0 auto 14px}
 .lbar label{font-size:13px;color:var(--soft);display:flex;gap:6px;align-items:center}
@@ -84,7 +96,7 @@ td small{display:block;color:var(--soft);font-size:13px}
 td i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px}
 .k{font:700 11px "Space Grotesk",sans-serif;border:1px solid var(--ink);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 .free{font:700 11px "Space Grotesk",sans-serif;background:var(--gold);color:#1a1300;border-radius:999px;padding:2px 8px;vertical-align:2px}
-@media(max-width:700px){#list{padding-top:120px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7.5em;text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
+@media(max-width:700px){#list{padding-top:175px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7.5em;text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
 </style>
 <section id="list" hidden aria-label="List view">
   <div class="lbar">
