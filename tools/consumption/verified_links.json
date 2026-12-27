@@ -979,5 +979,75 @@
    "https://99percentinvisible.org/episode/lessons-from-las-vegas/",
    true
   ]
+ ],
+ "\"How to Disagree\" | Paul Graham (2008)": [
+  [
+   "Read free",
+   "https://paulgraham.com/disagree.html",
+   true
+  ]
+ ],
+ "Hacker Laws | Dave Kerr and contributors (a page on GitHub)": [
+  [
+   "Read free",
+   "https://github.com/dwmkerr/hacker-laws",
+   true
+  ]
+ ],
+ "\"Paint the Earth\" | Randall Munroe (What If?)": [
+  [
+   "Read free",
+   "https://what-if.xkcd.com/84/",
+   true
+  ]
+ ],
+ "\"Rational Decision-Making Under Uncertainty: Observed Betting Patterns on a Biased Coin\" | Victor Haghani & Richard Dewey (2016)": [
+  [
+   "Read free (arXiv)",
+   "https://arxiv.org/abs/1701.01427",
+   true
+  ]
+ ],
+ "Parable of the Polygons | Vi Hart & Nicky Case (2014)": [
+  [
+   "Play free",
+   "https://ncase.me/polygons/",
+   true
+  ]
+ ],
+ "The Case of the 500-Mile Email | Trey Harris (a post to a mailing list, 2002)": [
+  [
+   "Read free",
+   "https://ibiblio.org/harris/500milemail.html",
+   true
+  ]
+ ],
+ "\"My Friend Just Died. I Don't Know What to Do.\" | GSnow (a comment on Reddit, 2011)": [
+  [
+   "Read free",
+   "https://www.reddit.com/r/Assistance/comments/hax0t/my_friend_just_died_i_dont_know_what_to_do/c1u0rx2",
+   true
+  ]
+ ],
+ "The Wisdom and/or Madness of Crowds | Nicky Case (2018)": [
+  [
+   "Play free",
+   "https://ncase.me/crowds/",
+   true
+  ]
+ ],
+ "\"What's a Mathematician to Do?\" | William Thurston (an answer on MathOverflow, 2010)": [
+  [
+   "Read free",
+   "https://mathoverflow.net/questions/43690/whats-a-mathematician-to-do/44213#44213",
+   true
+  ]
+ ],
+ "\"What Is It Like to Understand Advanced Mathematics?\" | anonymous (an answer on Quora, 2011)": [
+  [
+   "Read free",
+   "https://marktomforde.com/academic/gradstudents/images/understanding-math.pdf",
+   true
+  ]
  ]
 }
