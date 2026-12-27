@@ -727,5 +727,54 @@
    "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
    true
   ]
+ ],
+ "\"Creative Thinking\"": [
+  [
+   "Transcript, free",
+   "https://jamesclear.com/great-speeches/creative-thinking-by-claude-shannon",
+   true
+  ]
+ ],
+ "\"Managing Oneself\"": [
+  [
+   "Harvard Business Review",
+   "https://hbr.org/2005/01/managing-oneself",
+   false
+  ]
+ ],
+ "\"The Care of the Patient\"": [
+  [
+   "Free at Gutenberg",
+   "https://www.gutenberg.org/ebooks/78813",
+   true
+  ]
+ ],
+ "\"The Value of Science\"": [
+  [
+   "Read free (Caltech)",
+   "https://calteches.library.caltech.edu/1575/",
+   true
+  ]
+ ],
+ "\"Principles of Research\"": [
+  [
+   "Read free (Einstein Papers)",
+   "https://einsteinpapers.press.princeton.edu/vol7-trans/58",
+   true
+  ]
+ ],
+ "\"Birds and Frogs\"": [
+  [
+   "Publisher (DOI)",
+   "https://doi.org/10.3367/ufne.0180.201008f.0859",
+   false
+  ]
+ ],
+ "\"Ten Lessons I Wish I Had Been Taught\"": [
+  [
+   "Read free (University of Washington)",
+   "https://sites.math.washington.edu/~bviray/links/comm-rota.pdf",
+   true
+  ]
  ]
 }

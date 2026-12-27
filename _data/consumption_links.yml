@@ -261,6 +261,14 @@ Superforecasting | Philip E. Tetlock & Dan Gardner:
   - label: Open Library
     url: https://openlibrary.org/search?q=Superforecasting&author=Philip+E.+Tetlock+
     free: false
+'"Managing Oneself" | Peter F. Drucker (Harvard Business Review, 1999)':
+  id: managing-oneself-peter-f-drucker
+  free: false
+  canonical: https://hbr.org/2005/01/managing-oneself
+  links:
+  - label: Harvard Business Review
+    url: https://hbr.org/2005/01/managing-oneself
+    free: false
 ? '"Statistical Tests, P Values, Confidence Intervals, and Power: A Guide to Misinterpretations" | Sander Greenland et al. (2016)'
 : id: statistical-tests-p-values-confidence-intervals-and-power-a-guide-to-m
   free: true
@@ -324,6 +332,14 @@ The Mom Test | Rob Fitzpatrick:
   - label: DOI
     url: https://doi.org/10.1016/j.molcel.2009.09.013
     free: false
+'"Creative Thinking" | Claude Shannon (Bell Labs, 1952)':
+  id: creative-thinking-claude-shannon
+  free: true
+  canonical: https://jamesclear.com/great-speeches/creative-thinking-by-claude-shannon
+  links:
+  - label: Transcript, free
+    url: https://jamesclear.com/great-speeches/creative-thinking-by-claude-shannon
+    free: true
 '"Strong Inference" | John R. Platt (Science, 1964)':
   id: strong-inference-john-r-platt
   free: false
@@ -533,6 +549,17 @@ How Doctors Think | Jerome Groopman:
   - label: Open Library
     url: https://openlibrary.org/search?q=How+Doctors+Think&author=Jerome+Groopman
     free: false
+'"The Care of the Patient" | Francis W. Peabody (JAMA, 1927)':
+  id: the-care-of-the-patient-francis-w-peabody
+  free: true
+  canonical: https://www.gutenberg.org/ebooks/78813
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/78813
+    free: true
+  - label: DOI
+    url: https://doi.org/10.1001/jama.1927.02680380001001
+    free: false
 The Field Guide to Understanding 'Human Error' | Sidney Dekker:
   id: the-field-guide-to-understanding-human-error-sidney-dekker
   free: false
@@ -736,6 +763,38 @@ Born Standing Up | Steve Martin:
   - label: DOI
     url: https://doi.org/10.1109/PROC.1975.9939
     free: false
+'"The Value of Science" | Richard P. Feynman (1955)':
+  id: the-value-of-science-richard-p-feynman
+  free: true
+  canonical: https://calteches.library.caltech.edu/1575/
+  links:
+  - label: Read free (Caltech)
+    url: https://calteches.library.caltech.edu/1575/
+    free: true
+'"Principles of Research" | Albert Einstein (1918)':
+  id: principles-of-research-albert-einstein
+  free: true
+  canonical: https://einsteinpapers.press.princeton.edu/vol7-trans/58
+  links:
+  - label: Read free (Einstein Papers)
+    url: https://einsteinpapers.press.princeton.edu/vol7-trans/58
+    free: true
+'"Birds and Frogs" | Freeman Dyson (2008)':
+  id: birds-and-frogs-freeman-dyson
+  free: false
+  canonical: https://doi.org/10.3367/ufne.0180.201008f.0859
+  links:
+  - label: Publisher (DOI)
+    url: https://doi.org/10.3367/ufne.0180.201008f.0859
+    free: false
+'"Ten Lessons I Wish I Had Been Taught" | Gian-Carlo Rota (1996)':
+  id: ten-lessons-i-wish-i-had-been-taught-gian-carlo-rota
+  free: true
+  canonical: https://sites.math.washington.edu/~bviray/links/comm-rota.pdf
+  links:
+  - label: Read free (University of Washington)
+    url: https://sites.math.washington.edu/~bviray/links/comm-rota.pdf
+    free: true
 '"Of the Standard of Taste" | David Hume (1757)':
   id: of-the-standard-of-taste-david-hume
   free: true
@@ -826,6 +885,52 @@ The Tragedy of Great Power Politics | John J. Mearsheimer:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Tragedy+of+Great+Power+Politics&author=John+J.+Mearsheimer
+    free: false
+Essays | Michel de Montaigne:
+  id: essays-michel-de-montaigne
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=Essays+Michel+de+Montaigne
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Essays&author=Michel+de+Montaigne
+    free: false
+The Autobiography of Benjamin Franklin | Benjamin Franklin:
+  id: the-autobiography-of-benjamin-franklin-benjamin-franklin
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=The+Autobiography+of+Benjamin+Franklin+Benjamin+Franklin
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Autobiography+of+Benjamin+Franklin&author=Benjamin+Franklin
+    free: false
+The Innovator's Dilemma | Clayton M. Christensen:
+  id: the-innovator-s-dilemma-clayton-m-christensen
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Innovator%27s+Dilemma&author=Clayton+M.+Christensen
+    free: false
+'"The Disruption Machine" | Jill Lepore (The New Yorker, 2014)':
+  id: the-disruption-machine-jill-lepore
+  free: false
+  canonical: null
+  links:
+  - label: Search
+    url: https://duckduckgo.com/?q=The+Disruption+Machine+Jill+Lepore
+    free: false
+The Effective Executive | Peter F. Drucker:
+  id: the-effective-executive-peter-f-drucker
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Effective+Executive&author=Peter+F.+Drucker
     free: false
 A City on Mars | Kelly & Zach Weinersmith:
   id: a-city-on-mars-kelly
@@ -1318,6 +1423,22 @@ A Random Walk Down Wall Street | Burton G. Malkiel:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=A+Random+Walk+Down+Wall+Street&author=Burton+G.+Malkiel
+    free: false
+Business Adventures | John Brooks:
+  id: business-adventures-john-brooks
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Business+Adventures&author=John+Brooks
+    free: false
+Common Stocks and Uncommon Profits | Philip A. Fisher:
+  id: common-stocks-and-uncommon-profits-philip-a-fisher
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Common+Stocks+and+Uncommon+Profits&author=Philip+A.+Fisher
     free: false
 1984 | George Orwell:
   id: 1984-george-orwell
@@ -2066,6 +2187,17 @@ The Enchiridion | Epictetus:
   - label: Watch free
     url: https://www.youtube.com/results?search_query=The+Most+Misunderstood+Concept+in+Physics+Veritasium
     free: true
+Science and Hypothesis | Henri Poincaré:
+  id: science-and-hypothesis-henri-poincare
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=Science+and+Hypothesis+Henri+Poincar%C3%A9
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Science+and+Hypothesis&author=Henri+Poincar%C3%A9
+    free: false
 The Structure of Scientific Revolutions | Thomas S. Kuhn:
   id: the-structure-of-scientific-revolutions-thomas-s-kuhn
   free: false
@@ -3417,6 +3549,17 @@ Science Business | Gary P. Pisano:
   - label: DOI
     url: https://doi.org/10.1371/journal.pcbi.1005268
     free: false
+Parallel Lives | Plutarch:
+  id: parallel-lives-plutarch
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=Parallel+Lives+Plutarch
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Parallel+Lives&author=Plutarch
+    free: false
 The Prince | Niccolò Machiavelli:
   id: the-prince-niccolo-machiavelli
   free: true
@@ -3564,22 +3707,6 @@ Justice | Michael J. Sandel:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Justice&author=Michael+J.+Sandel
-    free: false
-The Innovator's Dilemma | Clayton M. Christensen:
-  id: the-innovator-s-dilemma-clayton-m-christensen
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Innovator%27s+Dilemma&author=Clayton+M.+Christensen
-    free: false
-'"The Disruption Machine" | Jill Lepore (The New Yorker, 2014)':
-  id: the-disruption-machine-jill-lepore
-  free: false
-  canonical: null
-  links:
-  - label: Search
-    url: https://duckduckgo.com/?q=The+Disruption+Machine+Jill+Lepore
     free: false
 Macbeth | William Shakespeare:
   id: macbeth-william-shakespeare
@@ -6408,17 +6535,6 @@ Sandworm | Andy Greenberg:
   - label: Read free (Gutenberg)
     url: https://www.gutenberg.org/ebooks/2373
     free: true
-The Autobiography of Benjamin Franklin | Benjamin Franklin:
-  id: the-autobiography-of-benjamin-franklin-benjamin-franklin
-  free: true
-  canonical: null
-  links:
-  - label: Free at Gutenberg
-    url: https://www.gutenberg.org/ebooks/search/?query=The+Autobiography+of+Benjamin+Franklin+Benjamin+Franklin
-    free: true
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Autobiography+of+Benjamin+Franklin&author=Benjamin+Franklin
-    free: false
 The Dispossessed | Ursula K. Le Guin:
   id: the-dispossessed-ursula-k-le-guin
   free: false

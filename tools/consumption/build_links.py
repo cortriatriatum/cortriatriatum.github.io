@@ -28,6 +28,7 @@ isbns = load('isbns.json', {})
 
 # Books whose text is public domain in the US and which Project Gutenberg carries (title as on the list).
 PUBLIC_DOMAIN = {
+    "Essays", "Parallel Lives", "Science and Hypothesis",
     "The Strange Case of Dr. Jekyll and Mr. Hyde", "The Death of Ivan Ilyich", "Meditations", "Hamlet", "Middlemarch",
     "Meditations on First Philosophy", "An Enquiry Concerning Human Understanding", "Groundwork of the Metaphysics of Morals",
     "The Hound of the Baskervilles", "The Count of Monte Cristo", "Flatland", "Relativity: The Special and the General Theory",
