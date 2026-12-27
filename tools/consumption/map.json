@@ -806,16 +806,6 @@
    "with"
   ],
   [
-   "Ways of Seeing | John Berger",
-   "Camera Lucida | Roland Barthes",
-   "with"
-  ],
-  [
-   "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity | Martin Jinek et al. (Science, 2012)",
-   "The Code Breaker | Walter Isaacson",
-   "after"
-  ],
-  [
    "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
    "Prospect Theory: An Analysis of Decision under Risk | Daniel Kahneman & Amos Tversky (Econometrica, 1979)",
    "after"
@@ -845,12 +835,6 @@
    "It's the Prices, Stupid | Gerard F. Anderson et al. (Health Affairs, 2003)",
    "Health Care Spending in the United States and Other High-Income Countries | Irene Papanicolas et al. (JAMA, 2018)",
    "after"
-  ],
-  [
-   "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations | Ziad Obermeyer et al. (Science, 2019)",
-   "Weapons of Math Destruction | Cathy O'Neil",
-   "bridge",
-   "Harm done by a reasonable-looking score"
   ],
   [
    "Unexpected Increased Mortality After Implementation of a Commercially Sold Computerized Physician Order Entry System | Yong Y. Han et al. (Pediatrics, 2005)",
@@ -1008,12 +992,6 @@
    "Both from the casebooks of Oliver Sacks"
   ],
   [
-   "Thirty Two Short Films About Glenn Gould (1993) | ",
-   "The Well-Tempered Clavier | Johann Sebastian Bach",
-   "bridge",
-   "Glenn Gould, on film and in Bach"
-  ],
-  [
    "The Great Dictator (1940) | ",
    "The Coming of the Third Reich | Richard J. Evans",
    "bridge",
@@ -1056,22 +1034,10 @@
    "Going to the Moon, told from inside and on film"
   ],
   [
-   "The Right Stuff | Tom Wolfe",
-   "Skunk Works | Ben R. Rich & Leo Janos",
-   "bridge",
-   "The pilots, and the people who built their aircraft"
-  ],
-  [
    "The Mystery of Capital | Hernando de Soto",
    "Why Nations Fail | Daron Acemoglu & James A. Robinson",
    "bridge",
    "Property rights as the difference between rich and poor countries"
-  ],
-  [
-   "The Power of Myth | Joseph Campbell & Bill Moyers",
-   "The Odyssey | Homer, Emily Wilson trans.",
-   "bridge",
-   "The hero's journey, and one of its sources"
   ],
   [
    "The Unreasonable Effectiveness of Mathematics in the Natural Sciences | Eugene P. Wigner (1960)",
@@ -1132,12 +1098,6 @@
    "Into Thin Air | Jon Krakauer",
    "with",
    "What survivors do differently, and a day it went wrong"
-  ],
-  [
-   "For Blood and Money | Nathan Vardi",
-   "The Billion-Dollar Molecule | Barry Werth",
-   "bridge",
-   "Biotech's race to a drug, a generation apart"
   ],
   [
    "Persepolis | Marjane Satrapi",

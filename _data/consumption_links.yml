@@ -159,6 +159,14 @@ The Psychology of Money | Morgan Housel:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Psychology+of+Money&author=Morgan+Housel
     free: false
+Salt Fat Acid Heat | Samin Nosrat:
+  id: salt-fat-acid-heat-samin-nosrat
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Salt+Fat+Acid+Heat&author=Samin+Nosrat
+    free: false
 '"Conditions for Intuitive Expertise: A Failure to Disagree" | Daniel Kahneman & Gary Klein (American Psychologist, 2009)':
   id: conditions-for-intuitive-expertise-a-failure-to-disagree-daniel-kahnem
   free: false
@@ -177,6 +185,14 @@ Sources of Power | Gary Klein:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Sources+of+Power&author=Gary+Klein
+    free: false
+Vision and Art | Margaret Livingstone:
+  id: vision-and-art-margaret-livingstone
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Vision+and+Art&author=Margaret+Livingstone
     free: false
 '"Runnin'' Down a Dream" | Bill Gurley (University of Texas, 2018)':
   id: runnin-down-a-dream-bill-gurley
@@ -204,6 +220,14 @@ Difficult Conversations | Douglas Stone, Bruce Patton & Sheila Heen:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Difficult+Conversations&author=Douglas+Stone
+    free: false
+The Flavor Equation | Nik Sharma:
+  id: the-flavor-equation-nik-sharma
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Flavor+Equation&author=Nik+Sharma
     free: false
 Superforecasting | Philip E. Tetlock & Dan Gardner:
   id: superforecasting-philip-e-tetlock
@@ -605,6 +629,113 @@ Born Standing Up | Steve Martin:
   - label: Read free (Princeton)
     url: https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks
     free: true
+'"Of the Standard of Taste" | David Hume (1757)':
+  id: of-the-standard-of-taste-david-hume
+  free: true
+  canonical: https://www.econlib.org/library/LFBooks/Hume/hmMPL.html?chapter_num=28
+  links:
+  - label: Read free (Econlib)
+    url: https://www.econlib.org/library/LFBooks/Hume/hmMPL.html?chapter_num=28
+    free: true
+? '"Hyper-Palatable Foods: Development of a Quantitative Definition and Application to the US Food System Database" | Tera L. Fazzino et al. (Obesity, 2019)'
+: id: hyper-palatable-foods-development-of-a-quantitative-definition-and-app
+  free: false
+  canonical: https://doi.org/10.1002/oby.22639
+  links:
+  - label: DOI
+    url: https://doi.org/10.1002/oby.22639
+    free: false
+? '"Indifference to Dissonance in Native Amazonians Reveals Cultural Variation in Music Perception" | Josh H. McDermott et al. (Nature, 2016)'
+: id: indifference-to-dissonance-in-native-amazonians-reveals-cultural-varia
+  free: false
+  canonical: https://pubmed.ncbi.nlm.nih.gov/27409816/
+  links:
+  - label: PubMed
+    url: https://pubmed.ncbi.nlm.nih.gov/27409816/
+    free: false
+  - label: DOI
+    url: https://doi.org/10.1038/nature18635
+    free: false
+'"Baby-Sitting the Economy" | Paul Krugman (Slate, 1998)':
+  id: baby-sitting-the-economy-paul-krugman
+  free: true
+  canonical: https://slate.com/business/1998/08/baby-sitting-the-economy.html
+  links:
+  - label: Read (Slate)
+    url: https://slate.com/business/1998/08/baby-sitting-the-economy.html
+    free: true
+'"Weaponized Interdependence" | Henry Farrell & Abraham L. Newman (International Security, 2019)':
+  id: weaponized-interdependence-henry-farrell
+  free: false
+  canonical: https://doi.org/10.1162/isec_a_00351
+  links:
+  - label: DOI
+    url: https://doi.org/10.1162/isec_a_00351
+    free: false
+The Long Telegram | George F. Kennan (1946):
+  id: the-long-telegram-george-f-kennan
+  free: true
+  canonical: https://nsarchive.gwu.edu/document/21043-long-telegram-transcript
+  links:
+  - label: Read free (National Security Archive)
+    url: https://nsarchive.gwu.edu/document/21043-long-telegram-transcript
+    free: true
+'"The Tyranny (and Power) of Rocket Travel" | Don Pettit (Air & Space)':
+  id: the-tyranny-and-power-of-rocket-travel-don-pettit
+  free: true
+  canonical: https://www.smithsonianmag.com/air-space-magazine/the-tyranny-and-power-of-rocket-travel-78586310/
+  links:
+  - label: Read free (Smithsonian)
+    url: https://www.smithsonianmag.com/air-space-magazine/the-tyranny-and-power-of-rocket-travel-78586310/
+    free: true
+The Tragedy of Great Power Politics | John J. Mearsheimer:
+  id: the-tragedy-of-great-power-politics-john-j-mearsheimer
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Tragedy+of+Great+Power+Politics&author=John+J.+Mearsheimer
+    free: false
+A City on Mars | Kelly & Zach Weinersmith:
+  id: a-city-on-mars-kelly
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=A+City+on+Mars&author=Kelly+
+    free: false
+The Nature and Art of Workmanship | David Pye:
+  id: the-nature-and-art-of-workmanship-david-pye
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Nature+and+Art+of+Workmanship&author=David+Pye
+    free: false
+Mouthfeel | Ole G. Mouritsen & Klavs Styrbæk:
+  id: mouthfeel-ole-g-mouritsen
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Mouthfeel&author=Ole+G.+Mouritsen+
+    free: false
+Gastrophysics | Charles Spence:
+  id: gastrophysics-charles-spence
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Gastrophysics&author=Charles+Spence
+    free: false
+Interaction of Color | Josef Albers:
+  id: interaction-of-color-josef-albers
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Interaction+of+Color&author=Josef+Albers
+    free: false
 The Iliad | Homer, Emily Wilson trans.:
   id: the-iliad-homer
   free: false
@@ -655,20 +786,6 @@ The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Strange+Case+of+Dr.+Jekyll+and+Mr.+Hyde&author=Robert+Louis+Stevenson
-    free: false
-'Thirty Two Short Films About Glenn Gould (1993) | ':
-  id: thirty-two-short-films-about-glenn-gould
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Thirty+Two+Short+Films+About+Glenn+Gould+1993
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Thirty+Two+Short+Films+About+Glenn+Gould
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Thirty+Two+Short+Films+About+Glenn+Gould+1993+trailer
     free: false
 '"The Hedgehog and the Fox" | Isaiah Berlin (1953)':
   id: the-hedgehog-and-the-fox-isaiah-berlin
@@ -1071,14 +1188,6 @@ A Random Walk Down Wall Street | Burton G. Malkiel:
   - label: Open Library
     url: https://openlibrary.org/search?q=A+Random+Walk+Down+Wall+Street&author=Burton+G.+Malkiel
     free: false
-Camera Lucida | Roland Barthes:
-  id: camera-lucida-roland-barthes
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Camera+Lucida&author=Roland+Barthes
-    free: false
 1984 | George Orwell:
   id: 1984-george-orwell
   free: false
@@ -1270,14 +1379,6 @@ When Genius Failed | Roger Lowenstein:
   - label: Open Library
     url: https://openlibrary.org/search?q=When+Genius+Failed&author=Roger+Lowenstein
     free: false
-Touching the Void | Joe Simpson:
-  id: touching-the-void-joe-simpson
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Touching+the+Void&author=Joe+Simpson
-    free: false
 '"The Last Question" | Isaac Asimov (1956)':
   id: the-last-question-isaac-asimov
   free: false
@@ -1328,20 +1429,6 @@ Bad Blood | John Carreyrou:
     free: false
   - label: DOI
     url: https://doi.org/10.1056/NEJMoa1800389
-    free: false
-'Dead Poets Society (1989) | ':
-  id: dead-poets-society
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Dead+Poets+Society+1989
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Dead+Poets+Society
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Dead+Poets+Society+1989+trailer
     free: false
 The Outsiders | William N. Thorndike Jr.:
   id: the-outsiders-william-n-thorndike-jr
@@ -1580,14 +1667,6 @@ The Principles of Product Development Flow | Donald G. Reinertsen:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Principles+of+Product+Development+Flow&author=Donald+G.+Reinertsen
     free: false
-Attached | Amir Levine & Rachel Heller:
-  id: attached-amir-levine
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Attached&author=Amir+Levine+
-    free: false
 '"Preventable Anesthesia Mishaps: A Study of Human Factors" | Jeffrey B. Cooper et al. (Anesthesiology, 1978)':
   id: preventable-anesthesia-mishaps-a-study-of-human-factors-jeffrey-b-coop
   free: false
@@ -1617,22 +1696,6 @@ Meditations on First Philosophy | René Descartes:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=Meditations+on+First+Philosophy&author=Ren%C3%A9+Descartes
-    free: false
-Extreme Ownership | Jocko Willink & Leif Babin:
-  id: extreme-ownership-jocko-willink
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Extreme+Ownership&author=Jocko+Willink+
-    free: false
-Midnight's Children | Salman Rushdie:
-  id: midnight-s-children-salman-rushdie
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Midnight%27s+Children&author=Salman+Rushdie
     free: false
 'The Gene: An Intimate History | Siddhartha Mukherjee':
   id: the-gene-an-intimate-history-siddhartha-mukherjee
@@ -1730,14 +1793,6 @@ Behave | Robert M. Sapolsky:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Behave&author=Robert+M.+Sapolsky
-    free: false
-Being Wrong | Kathryn Schulz:
-  id: being-wrong-kathryn-schulz
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Being+Wrong&author=Kathryn+Schulz
     free: false
 Kind of Blue | Miles Davis (1959):
   id: kind-of-blue-miles-davis
@@ -2098,14 +2153,6 @@ Expert Political Judgment | Philip E. Tetlock:
   - label: Open Library
     url: https://openlibrary.org/search?q=Expert+Political+Judgment&author=Philip+E.+Tetlock
     free: false
-What I Talk About When I Talk About Running | Haruki Murakami:
-  id: what-i-talk-about-when-i-talk-about-running-haruki-murakami
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=What+I+Talk+About+When+I+Talk+About+Running&author=Haruki+Murakami
-    free: false
 'Spotlight (2015) | ':
   id: spotlight
   free: false
@@ -2139,14 +2186,6 @@ The Discovery of Global Warming | Spencer R. Weart:
   - label: Read free
     url: http://johnsalvatier.org/blog/2017/reality-has-a-surprising-amount-of-detail
     free: true
-Decisive | Chip Heath & Dan Heath:
-  id: decisive-chip-heath
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Decisive&author=Chip+Heath+
-    free: false
 'The Years of Lyndon Johnson: The Path to Power | Robert A. Caro':
   id: the-years-of-lyndon-johnson-the-path-to-power-robert-a-caro
   free: false
@@ -2232,14 +2271,6 @@ A Fine Balance | Rohinton Mistry:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=A+Fine+Balance&author=Rohinton+Mistry
-    free: false
-The E-Myth Revisited | Michael E. Gerber:
-  id: the-e-myth-revisited-michael-e-gerber
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+E-Myth+Revisited&author=Michael+E.+Gerber
     free: false
 Command and Control | Eric Schlosser:
   id: command-and-control-eric-schlosser
@@ -2922,14 +2953,6 @@ Bad Pharma | Ben Goldacre:
     free: false
   - label: DOI
     url: https://doi.org/10.1136/bmj.2.4682.739
-    free: false
-The Right Stuff | Tom Wolfe:
-  id: the-right-stuff-tom-wolfe
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Right+Stuff&author=Tom+Wolfe
     free: false
 'Relativity: The Special and the General Theory | Albert Einstein':
   id: relativity-the-special-and-the-general-theory-albert-einstein
@@ -4039,14 +4062,6 @@ The Origins of Totalitarianism | Hannah Arendt:
   - label: DOI
     url: https://doi.org/10.1257/aer.20161574
     free: false
-Wind, Sand and Stars | Antoine de Saint-Exupéry:
-  id: wind-sand-and-stars-antoine-de-saint-exupery
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Wind%2C+Sand+and+Stars&author=Antoine+de+Saint-Exup%C3%A9ry
-    free: false
 Scale | Geoffrey West:
   id: scale-geoffrey-west
   free: false
@@ -4130,14 +4145,6 @@ The Histories | Herodotus:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Histories&author=Herodotus
     free: false
-Fermat's Enigma | Simon Singh:
-  id: fermat-s-enigma-simon-singh
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Fermat%27s+Enigma&author=Simon+Singh
-    free: false
 The Chip | T.R. Reid:
   id: the-chip-t-r-reid
   free: false
@@ -4161,14 +4168,6 @@ The Chip | T.R. Reid:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Calculated+Risks+%28UK%3A+Reckoning+with+Risk%29&author=Gerd+Gigerenzer
-    free: false
-For Blood and Money | Nathan Vardi:
-  id: for-blood-and-money-nathan-vardi
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=For+Blood+and+Money&author=Nathan+Vardi
     free: false
 ? '"Helping Doctors and Patients Make Sense of Health Statistics" | Gigerenzer et al. (Psych. Sci. in the Public Interest, 2007)'
 : id: helping-doctors-and-patients-make-sense-of-health-statistics-gigerenze
@@ -4933,14 +4932,6 @@ The Gulag Archipelago (abridged) | Aleksandr Solzhenitsyn:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Gulag+Archipelago+%28abridged%29&author=Aleksandr+Solzhenitsyn
     free: false
-Journey Through Genius | William Dunham:
-  id: journey-through-genius-william-dunham
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Journey+Through+Genius&author=William+Dunham
-    free: false
 '"A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee" | J. Bruce Moseley et al. (NEJM, 2002)':
   id: a-controlled-trial-of-arthroscopic-surgery-for-osteoarthritis-of-the-k
   free: false
@@ -5325,14 +5316,6 @@ His Master's Voice | Stanisław Lem:
   - label: Open Library
     url: https://openlibrary.org/search?q=His+Master%27s+Voice&author=Stanis%C5%82aw+Lem
     free: false
-The Song of the Dodo | David Quammen:
-  id: the-song-of-the-dodo-david-quammen
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Song+of+the+Dodo&author=David+Quammen
-    free: false
 Perfectly Reasonable Deviations from the Beaten Track | Richard P. Feynman:
   id: perfectly-reasonable-deviations-from-the-beaten-track-richard-p-feynma
   free: false
@@ -5348,14 +5331,6 @@ Redefining Health Care | Michael E. Porter & Elizabeth Olmsted Teisberg:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Redefining+Health+Care&author=Michael+E.+Porter+
-    free: false
-The Code Breaker | Walter Isaacson:
-  id: the-code-breaker-walter-isaacson
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Code+Breaker&author=Walter+Isaacson
     free: false
 Entangled Life | Merlin Sheldrake:
   id: entangled-life-merlin-sheldrake
@@ -5394,14 +5369,6 @@ Dark Remedy | Trent Stephens & Rock Brynner:
     free: false
   - label: Trailer
     url: https://www.youtube.com/results?search_query=Jiro+Dreams+of+Sushi+2011+trailer
-    free: false
-Salt Fat Acid Heat | Samin Nosrat:
-  id: salt-fat-acid-heat-samin-nosrat
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Salt+Fat+Acid+Heat&author=Samin+Nosrat
     free: false
 Stoner | John Williams:
   id: stoner-john-williams
@@ -5601,14 +5568,6 @@ On the Mode of Communication of Cholera, 2nd ed. | John Snow (1855):
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Ones+Who+Walk+Away+from+Omelas&author=Ursula+K.+Le+Guin
     free: false
-At the Existentialist Café | Sarah Bakewell:
-  id: at-the-existentialist-cafe-sarah-bakewell
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=At+the+Existentialist+Caf%C3%A9&author=Sarah+Bakewell
-    free: false
 The Etiology, Concept, and Prophylaxis of Childbed Fever | Ignaz Semmelweis (1861):
   id: the-etiology-concept-and-prophylaxis-of-childbed-fever-ignaz-semmelwei
   free: false
@@ -5662,14 +5621,6 @@ The Smartest Guys in the Room | Bethany McLean & Peter Elkind:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Smartest+Guys+in+the+Room&author=Bethany+McLean+
-    free: false
-Weapons of Math Destruction | Cathy O'Neil:
-  id: weapons-of-math-destruction-cathy-o-neil
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Weapons+of+Math+Destruction&author=Cathy+O%27Neil
     free: false
 'Paths of Glory (1957) | ':
   id: paths-of-glory
@@ -5976,17 +5927,6 @@ Farewell Address | Dwight D. Eisenhower (1961):
   - label: Read free (Avalon)
     url: https://avalon.law.yale.edu/20th_century/eisenhower001.asp
     free: true
-Siddhartha | Hermann Hesse:
-  id: siddhartha-hermann-hesse
-  free: true
-  canonical: null
-  links:
-  - label: Free at Gutenberg
-    url: https://www.gutenberg.org/ebooks/search/?query=Siddhartha+Hermann+Hesse
-    free: true
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Siddhartha&author=Hermann+Hesse
-    free: false
 Investigation of Failure of the SEC to Uncover Bernie Madoff's Ponzi Scheme | SEC Office of Inspector General (2009):
   id: investigation-of-failure-of-the-sec-to-uncover-bernie-madoff-s-ponzi-s
   free: true
@@ -6149,14 +6089,6 @@ Poverty and Famines | Amartya Sen:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Poverty+and+Famines&author=Amartya+Sen
-    free: false
-The Drunkard's Walk | Leonard Mlodinow:
-  id: the-drunkard-s-walk-leonard-mlodinow
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Drunkard%27s+Walk&author=Leonard+Mlodinow
     free: false
 '2001: A Space Odyssey (1968) | ':
   id: 2001-a-space-odyssey
@@ -6326,14 +6258,6 @@ Ghost Wars | Steve Coll:
   - label: DOI
     url: https://doi.org/10.1056/nejmp048286
     free: false
-I Contain Multitudes | Ed Yong:
-  id: i-contain-multitudes-ed-yong
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=I+Contain+Multitudes&author=Ed+Yong
-    free: false
 Black Hawk Down | Mark Bowden:
   id: black-hawk-down-mark-bowden
   free: false
@@ -6349,14 +6273,6 @@ Collapse | Jared Diamond:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Collapse&author=Jared+Diamond
-    free: false
-The Power of Myth | Joseph Campbell & Bill Moyers:
-  id: the-power-of-myth-joseph-campbell
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Power+of+Myth&author=Joseph+Campbell+
     free: false
 '"Role of Computerized Physician Order Entry Systems in Facilitating Medication Errors" | Ross Koppel et al. (JAMA, 2005)':
   id: role-of-computerized-physician-order-entry-systems-in-facilitating-med
@@ -6384,20 +6300,6 @@ The Cuckoo's Egg | Clifford Stoll:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Cuckoo%27s+Egg&author=Clifford+Stoll
-    free: false
-'Free Solo (2018) | ':
-  id: free-solo
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Free+Solo+2018
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Free+Solo
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Free+Solo+2018+trailer
     free: false
 Sandworm | Andy Greenberg:
   id: sandworm-andy-greenberg
@@ -6549,6 +6451,22 @@ The Gallic War | Julius Caesar:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Gallic+War&author=Julius+Caesar
+    free: false
+The Dark Forest | Cixin Liu:
+  id: the-dark-forest-cixin-liu
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Dark+Forest&author=Cixin+Liu
+    free: false
+Blindsight | Peter Watts:
+  id: blindsight-peter-watts
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Blindsight&author=Peter+Watts
     free: false
 What If? | Randall Munroe:
   id: what-if-randall-munroe
@@ -6728,14 +6646,6 @@ And Then There Were None | Agatha Christie:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=And+Then+There+Were+None&author=Agatha+Christie
-    free: false
-The Dark Forest | Cixin Liu:
-  id: the-dark-forest-cixin-liu
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Dark+Forest&author=Cixin+Liu
     free: false
 The Friends of Eddie Coyle | George V. Higgins:
   id: the-friends-of-eddie-coyle-george-v-higgins
@@ -6972,14 +6882,6 @@ Hyperion | Dan Simmons:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Hyperion&author=Dan+Simmons
-    free: false
-Blindsight | Peter Watts:
-  id: blindsight-peter-watts
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Blindsight&author=Peter+Watts
     free: false
 The Changing World Order | Ray Dalio:
   id: the-changing-world-order-ray-dalio
