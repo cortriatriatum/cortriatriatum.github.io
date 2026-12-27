@@ -223,7 +223,7 @@ references:
   - id: arbabian2018
     cite: "Arbabian A. Nyquist-rate healthcare: silicon systems to close the sub-sampling gap in health monitoring [colloquium talk]. University of Washington, Department of Electrical Engineering; 2018 Feb 20."
     url: https://www.ece.uw.edu/colloquia/winter-2018-february-20/
-    quote: "enable continuous “Nyquist rate” imaging and screening tools to enable preventive/predictive care"
+    quote: "Preventive screening through continuous monitoring has the potential to fundamentally revamp our understanding of disease as well as targeted therapy. Today, the human body is monitored infrequently, perhaps on an annual basis and with a low “resolution”. This is in contrast with advanced electronic systems (many of which our community designs and ships), which are frequently monitored and calibrated."
     where: "Talk abstract"
   - id: malasinghe2019
     cite: "Malasinghe LP, Ramzan N, Dahal K. Remote patient monitoring: a comprehensive study. <i>J Ambient Intell Humaniz Comput</i>. 2019;10(1):57–76."
@@ -243,13 +243,13 @@ references:
   - id: staplin2023
     cite: "Staplin N, de la Sierra A, Ruilope LM, et al. Relationship between clinic and ambulatory blood pressure and mortality: an observational cohort study in 59 124 patients. <i>Lancet</i>. 2023;401(10393):2041–2050."
     url: https://doi.org/10.1016/S0140-6736(23)00733-X
-    quote: "24-h systolic blood pressure was more strongly associated with all-cause death"
-    where: "Abstract, Findings (hazard ratio for death: masked hypertension 1.24, sustained hypertension 1.24)"
+    quote: "Ambulatory blood pressure, particularly night-time blood pressure, was more informative about the risk of all-cause death and cardiovascular death than clinic blood pressure."
+    where: "Abstract, Interpretation (hazard ratio for death, from Findings: masked hypertension 1.24, sustained hypertension 1.24)"
   - id: yang2019
     cite: "Yang WY, Melgarejo JD, Thijs L, et al. Association of office and ambulatory blood pressure with mortality and cardiovascular outcomes. <i>JAMA</i>. 2019;322(5):409–420."
     url: https://doi.org/10.1001/jama.2019.9811
-    quote: "statistically, model improvement compared with other blood pressure indexes was small"
-    where: "Abstract, Conclusions"
+    quote: "In this population-based cohort study, higher 24-hour and higher nighttime BP, compared with other BP indexes, were associated with greater risk of all-cause mortality and a composite cardiovascular outcome. These associations remained significant after adjusting for conventional and automated office BP and after adjusting for the daytime BP and dipping ratio or status. These findings were also largely consistent for secondary outcomes and in sensitivity analyses performed to evaluate the influence of antihypertensive drug treatment at baseline, the use of fixed clock-time intervals vs the diary method to define day and night, and the weight of different cohorts in the overall pooled results."
+    where: "Discussion"
   - id: perez2019
     cite: "Perez MV, Mahaffey KW, Hedlin H, et al. Large-scale assessment of a smartwatch to identify atrial fibrillation. <i>N Engl J Med</i>. 2019;381(20):1909–1917."
     url: https://doi.org/10.1056/NEJMoa1901183
