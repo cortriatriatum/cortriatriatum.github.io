@@ -131,7 +131,7 @@
   {
    "id": "experiences",
    "name": "Fiction & poetry",
-   "why": "Other lives, from more of the world. Not a field to master."
+   "why": "Rehearsals for hard choices, inside other minds."
   },
   {
    "id": "film",
@@ -140,8 +140,8 @@
   },
   {
    "id": "comedy",
-   "name": "Comedy & joy",
-   "why": "Timing, reading people, and saying hard things lightly."
+   "name": "Satire & comedy",
+   "why": "Comedies that teach: practice, incentives, power and nerve."
   }
  ],
  "keystones": {
@@ -726,11 +726,6 @@
    "before"
   ],
   [
-   "Improving Students' Learning With Effective Learning Techniques | John Dunlosky et al. (Psych. Sci. in the Public Interest, 2013)",
-   "Make It Stick | Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel",
-   "after"
-  ],
-  [
    "Politics and the English Language | George Orwell (1946)",
    "On Writing Well | William Zinsser",
    "with"
@@ -1155,6 +1150,30 @@
    "Heart of Darkness | Joseph Conrad",
    "bridge",
    "The Congo that Conrad saw"
+  ],
+  [
+   "Poor Charlie's Almanack | Charles T. Munger",
+   "The Psychology of Human Misjudgment | Charles T. Munger (1995, revised 2005)",
+   "bridge",
+   "Munger's best-known talk, and the book that collects them"
+  ],
+  [
+   "Born Standing Up | Steve Martin",
+   "Peak | Anders Ericsson & Robert Pool",
+   "bridge",
+   "Ten years of practice, lived and measured"
+  ],
+  [
+   "Groundhog Day (1993) | ",
+   "Nicomachean Ethics | Aristotle",
+   "bridge",
+   "Character by repetition"
+  ],
+  [
+   "The Remains of the Day | Kazuo Ishiguro",
+   "The Death of Ivan Ilyich | Leo Tolstoy",
+   "bridge",
+   "Two men who followed the rules and missed the point"
   ]
  ]
 }
