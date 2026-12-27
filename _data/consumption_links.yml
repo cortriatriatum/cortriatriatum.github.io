@@ -73,6 +73,14 @@ Getting to Yes | Roger Fisher, William Ury & Bruce Patton:
   - label: Open Library
     url: https://openlibrary.org/search?q=Getting+to+Yes&author=Roger+Fisher
     free: false
+2015 Letter to Shareholders | Jeff Bezos, Amazon:
+  id: 2015-letter-to-shareholders-jeff-bezos
+  free: true
+  canonical: https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm
+  links:
+  - label: Read free (SEC filing)
+    url: https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm
+    free: true
 '"Social Relationships and Mortality Risk: A Meta-analytic Review" | Julianne Holt-Lunstad et al. (PLOS Medicine, 2010)':
   id: social-relationships-and-mortality-risk-a-meta-analytic-review-juliann
   free: true
@@ -126,6 +134,14 @@ Thinking in Systems | Donella Meadows:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Thinking+in+Systems&author=Donella+Meadows
+    free: false
+'"Ironies of Automation" | Lisanne Bainbridge (Automatica, 1983)':
+  id: ironies-of-automation-lisanne-bainbridge
+  free: false
+  canonical: https://doi.org/10.1016/0005-1098(83)90046-8
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/0005-1098(83)90046-8
     free: false
 Calling Bullshit | Carl T. Bergstrom & Jevin D. West:
   id: calling-bullshit-carl-t-bergstrom
@@ -202,6 +218,14 @@ Vision and Art | Margaret Livingstone:
   - label: Transcript, free
     url: https://jamesclear.com/great-speeches/runnin-down-a-dream-by-bill-gurley
     free: true
+'"The Strength of Weak Ties" | Mark S. Granovetter (American Journal of Sociology, 1973)':
+  id: the-strength-of-weak-ties-mark-s-granovetter
+  free: false
+  canonical: https://doi.org/10.1086/225469
+  links:
+  - label: DOI
+    url: https://doi.org/10.1086/225469
+    free: false
 Meditations | Marcus Aurelius:
   id: meditations-marcus-aurelius
   free: true
@@ -281,6 +305,17 @@ The Mom Test | Rob Fitzpatrick:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Mom+Test&author=Rob+Fitzpatrick
     free: false
+'"Economic Welfare and the Allocation of Resources for Invention" | Kenneth J. Arrow (1962)':
+  id: economic-welfare-and-the-allocation-of-resources-for-invention-kenneth
+  free: true
+  canonical: https://www.nber.org/system/files/chapters/c2144/c2144.pdf
+  links:
+  - label: Read free (NBER)
+    url: https://www.nber.org/system/files/chapters/c2144/c2144.pdf
+    free: true
+  - label: DOI
+    url: https://doi.org/10.1515/9781400879762-024
+    free: false
 '"How to Choose a Good Scientific Problem" | Uri Alon (Molecular Cell, 2009)':
   id: how-to-choose-a-good-scientific-problem-uri-alon
   free: false
@@ -304,6 +339,14 @@ Influence | Robert B. Cialdini:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Influence&author=Robert+B.+Cialdini
+    free: false
+'"The Market for ''Lemons''" | George A. Akerlof (QJE, 1970)':
+  id: the-market-for-lemons-george-a-akerlof
+  free: false
+  canonical: https://doi.org/10.2307/1879431
+  links:
+  - label: DOI
+    url: https://doi.org/10.2307/1879431
     free: false
 Peak | Anders Ericsson & Robert Pool:
   id: peak-anders-ericsson
@@ -388,6 +431,14 @@ High Output Management | Andrew S. Grove:
   - label: Open Library
     url: https://openlibrary.org/search?q=High+Output+Management&author=Andrew+S.+Grove
     free: false
+'"The Use of Knowledge in Society" | F.A. Hayek (AER, 1945)':
+  id: the-use-of-knowledge-in-society-f-a-hayek
+  free: true
+  canonical: https://www.econlib.org/library/Essays/hykKnw.html
+  links:
+  - label: Read free (Econlib)
+    url: https://www.econlib.org/library/Essays/hykKnw.html
+    free: true
 The Goal | Eliyahu M. Goldratt:
   id: the-goal-eliyahu-m-goldratt
   free: false
@@ -629,6 +680,62 @@ Born Standing Up | Steve Martin:
   - label: Read free (Princeton)
     url: https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks
     free: true
+'"Meditations on Moloch" | Scott Alexander (2014)':
+  id: meditations-on-moloch-scott-alexander
+  free: true
+  canonical: https://slatestarcodex.com/2014/07/30/meditations-on-moloch/
+  links:
+  - label: Read free
+    url: https://slatestarcodex.com/2014/07/30/meditations-on-moloch/
+    free: true
+'"Cooperation under the Security Dilemma" | Robert Jervis (World Politics, 1978)':
+  id: cooperation-under-the-security-dilemma-robert-jervis
+  free: false
+  canonical: https://doi.org/10.2307/2009958
+  links:
+  - label: DOI
+    url: https://doi.org/10.2307/2009958
+    free: false
+'"Some Moral and Technical Consequences of Automation" | Norbert Wiener (Science, 1960)':
+  id: some-moral-and-technical-consequences-of-automation-norbert-wiener
+  free: false
+  canonical: https://doi.org/10.1126/science.131.3410.1355
+  links:
+  - label: DOI
+    url: https://doi.org/10.1126/science.131.3410.1355
+    free: false
+'"Economic Possibilities for our Grandchildren" | John Maynard Keynes (1930)':
+  id: economic-possibilities-for-our-grandchildren-john-maynard-keynes
+  free: true
+  canonical: https://economicsnetwork.ac.uk/archive/keynes_persuasion/Economic_Possibilities_for_our_Grandchildren.htm
+  links:
+  - label: Read free (The Economics Network)
+    url: https://economicsnetwork.ac.uk/archive/keynes_persuasion/Economic_Possibilities_for_our_Grandchildren.htm
+    free: true
+? '"Why Are There Still So Many Jobs? The History and Future of Workplace Automation" | David H. Autor (Journal of Economic Perspectives, 2015)'
+: id: why-are-there-still-so-many-jobs-the-history-and-future-of-workplace-a
+  free: false
+  canonical: https://doi.org/10.1257/jep.29.3.3
+  links:
+  - label: DOI
+    url: https://doi.org/10.1257/jep.29.3.3
+    free: false
+'"I Beg to Differ" | Howard Marks (Oaktree, 2022)':
+  id: i-beg-to-differ-howard-marks
+  free: true
+  canonical: https://www.oaktreecapital.com/insights/memo/i-beg-to-differ
+  links:
+  - label: Read free (Oaktree)
+    url: https://www.oaktreecapital.com/insights/memo/i-beg-to-differ
+    free: true
+? '"The Protection of Information in Computer Systems" | Jerome H. Saltzer & Michael D. Schroeder (Proceedings of the IEEE, 1975)'
+: id: the-protection-of-information-in-computer-systems-jerome-h-saltzer
+  free: false
+  canonical: https://doi.org/10.1109/PROC.1975.9939
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/PROC.1975.9939
+    free: false
 '"Of the Standard of Taste" | David Hume (1757)':
   id: of-the-standard-of-taste-david-hume
   free: true
@@ -688,6 +795,30 @@ The Long Telegram | George F. Kennan (1946):
   - label: Read free (Smithsonian)
     url: https://www.smithsonianmag.com/air-space-magazine/the-tyranny-and-power-of-rocket-travel-78586310/
     free: true
+Essence of Decision | Graham Allison:
+  id: essence-of-decision-graham-allison
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Essence+of+Decision&author=Graham+Allison
+    free: false
+The Spy Who Came in from the Cold | John le Carré:
+  id: the-spy-who-came-in-from-the-cold-john-le-carre
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Spy+Who+Came+in+from+the+Cold&author=John+le+Carr%C3%A9
+    free: false
+Human Compatible | Stuart Russell:
+  id: human-compatible-stuart-russell
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Human+Compatible&author=Stuart+Russell
+    free: false
 The Tragedy of Great Power Politics | John J. Mearsheimer:
   id: the-tragedy-of-great-power-politics-john-j-mearsheimer
   free: false
@@ -2430,14 +2561,6 @@ The Beginning of Infinity | David Deutsch:
   - label: DOI
     url: https://doi.org/10.1038/323533a0
     free: false
-'"Meditations on Moloch" | Scott Alexander (2014)':
-  id: meditations-on-moloch-scott-alexander
-  free: true
-  canonical: https://slatestarcodex.com/2014/07/30/meditations-on-moloch/
-  links:
-  - label: Read free
-    url: https://slatestarcodex.com/2014/07/30/meditations-on-moloch/
-    free: true
 The Myth of Sisyphus | Albert Camus:
   id: the-myth-of-sisyphus-albert-camus
   free: false
@@ -3675,14 +3798,6 @@ The Trial | Franz Kafka:
   - label: Read free
     url: https://sites.stat.columbia.edu/gelman/research/unpublished/p_hacking.pdf
     free: true
-'"The Strength of Weak Ties" | Mark S. Granovetter (American Journal of Sociology, 1973)':
-  id: the-strength-of-weak-ties-mark-s-granovetter
-  free: false
-  canonical: https://doi.org/10.1086/225469
-  links:
-  - label: DOI
-    url: https://doi.org/10.1086/225469
-    free: false
 The Master and Margarita | Mikhail Bulgakov:
   id: the-master-and-margarita-mikhail-bulgakov
   free: false
@@ -4526,14 +4641,6 @@ The Immortal Life of Henrietta Lacks | Rebecca Skloot:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Immortal+Life+of+Henrietta+Lacks&author=Rebecca+Skloot
     free: false
-'"The Market for ''Lemons''" | George A. Akerlof (QJE, 1970)':
-  id: the-market-for-lemons-george-a-akerlof
-  free: false
-  canonical: https://doi.org/10.2307/1879431
-  links:
-  - label: DOI
-    url: https://doi.org/10.2307/1879431
-    free: false
 Madame Bovary | Gustave Flaubert:
   id: madame-bovary-gustave-flaubert
   free: true
@@ -4597,14 +4704,6 @@ The Demon Under the Microscope | Thomas Hager:
   - label: Trailer
     url: https://www.youtube.com/results?search_query=Pather+Panchali+1955+trailer
     free: false
-'"The Use of Knowledge in Society" | F.A. Hayek (AER, 1945)':
-  id: the-use-of-knowledge-in-society-f-a-hayek
-  free: true
-  canonical: https://www.econlib.org/library/Essays/hykKnw.html
-  links:
-  - label: Read free (Econlib)
-    url: https://www.econlib.org/library/Essays/hykKnw.html
-    free: true
 The Theory of Moral Sentiments | Adam Smith:
   id: the-theory-of-moral-sentiments-adam-smith
   free: true
@@ -5736,14 +5835,6 @@ Frankenstein | Mary Shelley:
   - label: Open Library
     url: https://openlibrary.org/search?q=Frankenstein&author=Mary+Shelley
     free: false
-Essence of Decision | Graham Allison:
-  id: essence-of-decision-graham-allison
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Essence+of+Decision&author=Graham+Allison
-    free: false
 Requiem in D Minor | Wolfgang Amadeus Mozart:
   id: requiem-in-d-minor-wolfgang-amadeus-mozart
   free: true
@@ -6571,14 +6662,6 @@ Tinker Tailor Soldier Spy | John le Carré:
     free: false
   - label: Trailer
     url: https://www.youtube.com/results?search_query=Tinker+Tailor+Soldier+Spy+2011+trailer
-    free: false
-The Spy Who Came in from the Cold | John le Carré:
-  id: the-spy-who-came-in-from-the-cold-john-le-carre
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Spy+Who+Came+in+from+the+Cold&author=John+le+Carr%C3%A9
     free: false
 Our Man in Havana | Graham Greene:
   id: our-man-in-havana-graham-greene
