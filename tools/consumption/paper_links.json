@@ -64,7 +64,7 @@
   "pmid": "727541",
   "pmcid": null
  },
- "\"The Surgical Treatment of Malformations of the Heart\u2026\"": {
+ "\"The Surgical Treatment of Malformations of the Heart…\"": {
   "doi": "10.1001/jama.1945.02860200029009",
   "pmid": null,
   "pmcid": null
@@ -212,7 +212,7 @@
   "pmid": "16574968",
   "pmcid": "PMC1420798"
  },
- "\"What Errors Do Peer Reviewers Detect\u2026?\"": {
+ "\"What Errors Do Peer Reviewers Detect…?\"": {
   "doi": "10.1258/jrsm.2008.080062",
   "pmid": "18840867",
   "pmcid": "PMC2586872"
@@ -279,7 +279,7 @@
   "pmid": "26161749",
   "pmcid": null
  },
- "\"The Importance of Cognitive Errors in Diagnosis\u2026\"": {
+ "\"The Importance of Cognitive Errors in Diagnosis…\"": {
   "doi": "10.1097/00001888-200308000-00003",
   "pmid": "12915363",
   "pmcid": null
@@ -364,7 +364,7 @@
   "pmid": "12117397",
   "pmcid": null
  },
- "\"Failing the Public Health \u2014 Rofecoxib, Merck, and the FDA\"": {
+ "\"Failing the Public Health — Rofecoxib, Merck, and the FDA\"": {
   "doi": "10.1056/nejmp048286",
   "pmid": "15470193",
   "pmcid": null
@@ -386,5 +386,119 @@
  "CAST": {
   "doi": null,
   "pmid": "2473403"
+ },
+ "\"The Arithmetic of Active Management\"": {
+  "doi": "10.2469/faj.v47.n1.7"
+ },
+ "\"Social Relationships and Mortality Risk: A Meta-analytic Review\"": {
+  "doi": "10.1371/journal.pmed.1000316",
+  "pmid": "20668659",
+  "pmcid": "PMC2910600"
+ },
+ "\"Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain\"": {
+  "doi": "10.1016/j.cmet.2019.05.008",
+  "pmid": "31105044",
+  "pmcid": "PMC7946062"
+ },
+ "\"Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts\"": {
+  "doi": "10.1056/NEJMoa1800389",
+  "pmid": "29897866"
+ },
+ "\"Test-Enhanced Learning\"": {
+  "doi": "10.1111/j.1467-9280.2006.01693.x"
+ },
+ "\"Improving Students' Learning With Effective Learning Techniques\"": {
+  "doi": "10.1177/1529100612453266"
+ },
+ "\"The Strength of Weak Ties\"": {
+  "doi": "10.1086/225469"
+ },
+ "\"On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground\"": {
+  "doi": "10.1080/14786449608620846"
+ },
+ "\"Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity\"": {
+  "doi": "10.1175/1520-0469(1967)024<0241:TEOTAW>2.0.CO;2"
+ },
+ "\"The Unreasonable Effectiveness of Mathematics in the Natural Sciences\"": {
+  "doi": "10.1002/cpa.3160130102"
+ },
+ "\"On Proof and Progress in Mathematics\"": {
+  "doi": "10.1090/S0273-0979-1994-00502-6"
+ },
+ "\"Health Care Spending in the United States and Other High-Income Countries\"": {
+  "doi": "10.1001/jama.2018.1150",
+  "pmid": "29536101"
+ },
+ "\"Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition\"": {
+  "doi": "10.1001/jama.2023.23147",
+  "pmid": "38147093",
+  "pmcid": "PMC10751598"
+ },
+ "\"Platelets in Atherothrombosis\"": {
+  "doi": "10.1038/nm1102-1227",
+  "pmid": "12411949"
+ },
+ "\"Reconstituting Organ-Level Lung Functions on a Chip\"": {
+  "doi": "10.1126/science.1188302",
+  "pmid": "20576885",
+  "pmcid": "PMC8335790"
+ },
+ "\"A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity\"": {
+  "doi": "10.1126/science.1225829",
+  "pmid": "22745249",
+  "pmcid": "PMC6286148"
+ },
+ "\"Highly Accurate Protein Structure Prediction with AlphaFold\"": {
+  "doi": "10.1038/s41586-021-03819-2",
+  "pmid": "34265844",
+  "pmcid": "PMC8371605"
+ },
+ "\"Mechanisms of Thrombus Formation\"": {
+  "doi": "10.1056/NEJMra0801082",
+  "pmid": "18753650"
+ },
+ "\"A Shear Gradient–Dependent Platelet Aggregation Mechanism Drives Thrombus Formation\"": {
+  "doi": "10.1038/nm.1955",
+  "pmid": "19465929"
+ },
+ "\"Microfluidics: Fluid Physics at the Nanoliter Scale\"": {
+  "doi": "10.1103/RevModPhys.77.977"
+ },
+ "\"The Origins and the Future of Microfluidics\"": {
+  "doi": "10.1038/nature05058",
+  "pmid": "16871203"
+ },
+ "\"Intensive versus Conventional Glucose Control in Critically Ill Patients\"": {
+  "doi": "10.1056/NEJMoa0810625",
+  "pmid": "19318384"
+ },
+ "\"Dexamethasone in Hospitalized Patients with Covid-19\"": {
+  "doi": "10.1056/NEJMoa2021436",
+  "pmid": "32678530",
+  "pmcid": "PMC7383595"
+ },
+ "\"Mastering the Game of Go with Deep Neural Networks and Tree Search\"": {
+  "doi": "10.1038/nature16961"
+ },
+ "\"Mastering the Game of Go without Human Knowledge\"": {
+  "doi": "10.1038/nature24270"
+ },
+ "\"Learning Representations by Back-propagating Errors\"": {
+  "doi": "10.1038/323533a0"
+ },
+ "\"ImageNet Classification with Deep Convolutional Neural Networks\"": {
+  "doi": "10.1145/3065386"
+ },
+ "\"On the Dangers of Stochastic Parrots\"": {
+  "doi": "10.1145/3442188.3445922"
+ },
+ "\"Reflections on Trusting Trust\"": {
+  "doi": "10.1145/358198.358210"
+ },
+ "\"Prospect Theory: An Analysis of Decision under Risk\"": {
+  "doi": "10.2307/1914185"
+ },
+ "\"Behavioral Study of Obedience\"": {
+  "doi": "10.1037/h0040525"
  }
 }

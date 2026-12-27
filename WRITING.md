@@ -71,14 +71,17 @@ Preview without Ruby: `pip install "python-liquid>=3" markdown pyyaml`, then
 The list lives in the library at `/library/consumption-list/`. It looks forward only: what I mean to read, watch and
 hear next. One data file feeds it:
 
-- `_data/consumption.yml`: every piece, in order. Re-make it from the plain-text list with
-  `python3 tools/consumption/import.py path/to/list.txt > _data/consumption.yml`.
-  Only the number, format, size, title and creator go in; the descriptions in the text list stay private.
-  Keep the text list itself out of this repository.
+- `_data/consumption.yml`: every piece, in order, with its field. This file is the list; edit it by hand.
+  Only the number, format, size, title, creator and field go in; private notes stay out of this repository.
+  (It began as an import from a private text list. Do not re-run `import.py`: it would drop everything added since.)
 
-To take a piece off once it is done, delete it from the text list and re-run the import. Then run `python3 tools/consumption/build_links.py` to rebuild each piece's links, Free flag and anchor (see `tools/consumption/LINKS.md`).
+To take a piece off once it is done, delete its line. To add one, copy a line and change it; `added:` is the date it
+joined. Then run `python3 tools/consumption/update.py`, which renumbers the queue and rebuilds each piece's links, Free
+flag and anchor (see `tools/consumption/LINKS.md`) and the star map.
 
-The star map at `/library/consumption-list/map/` is a standalone page (no layout) that reads `data.json` and `sky.json` beside it. Its fields, keystones and chains were drafted on 2026-12-20 and do not update on their own when the list changes; regenerate `data.json` after big edits to the list.
+The star map at `/library/consumption-list/map/` is a standalone page (no layout) that reads `data.json` and `sky.json`
+beside it. `update.py` writes `data.json` from the list plus `tools/consumption/map.json`, which holds the field names,
+the keystones and the links between works. A new field also needs a place in the head: add it to `GEO` in the map page.
 
 ## Seasons and holidays
 

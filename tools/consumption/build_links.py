@@ -3,7 +3,7 @@
 
     python3 tools/consumption/build_links.py
 
-Run it after import.py. It reads _data/consumption.yml and two hand-checked files beside this script:
+Run by update.py after any edit to the list. It reads _data/consumption.yml and two hand-checked files beside this script:
   verified_links.json  direct links checked by fetching each page (title matched), with a free flag
   paper_links.json     DOI / PMID / PMCID for each paper, matched in Crossref and PubMed and checked by hand
 Everything else gets a search link built from the title (Open Library, IMDb, JustWatch, YouTube, Steam),
@@ -38,6 +38,8 @@ PUBLIC_DOMAIN = {
     "The Histories", "History of the Peloponnesian War", "The Gallic War", "The Autobiography of Benjamin Franklin",
     "Personal Memoirs of U.S. Grant", "King Lear", "Letters from a Stoic", "Nicomachean Ethics", "On the Genealogy of Morals",
     "Ward No. 6 and Other Stories", "On War (abridged)", "The Murder of Roger Ackroyd", "We", "The Analects",
+    "The Varieties of Religious Experience", "Confessions", "The Worst Journey in the World", "Three Men in a Boat", "Right Ho, Jeeves",
+    "Pride and Prejudice", "Mrs Dalloway", "Siddhartha", "Leaves of Grass", "The Enchiridion",
 }
 BOOKISH = {'Book', 'Graphic novel'}
 # Copyrighted stories and essays that live in books: point to the book, not to unlicensed copies.

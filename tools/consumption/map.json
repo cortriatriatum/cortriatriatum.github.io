@@ -1,0 +1,1160 @@
+{
+ "_note": "Fields, keystones and links for the star map. Keys are \"title | creator\" exactly as in _data/consumption.yml, without the outer quotes. Links are [from, to, relation, reason]. Drafted by Claude, 2026-12-20 and 2026-12-27; edit freely.",
+ "questions": [
+  "What makes this a powerful result? What would a weaker version have looked like?",
+  "Which norms and standards of the field does it show (evidence, rigor, what counts as done)?",
+  "What questions does it teach you to ask?",
+  "Which techniques does it put together, and how?",
+  "What made it a breakthrough, where does it fall short, and how did it grow out of earlier work?"
+ ],
+ "fields": [
+  {
+   "id": "think",
+   "name": "Critical thinking & argument",
+   "why": "How to weigh a claim, spot a bad one and make a good one."
+  },
+  {
+   "id": "own",
+   "name": "Money, ownership & getting things done",
+   "why": "Owning assets, owning outcomes and owning your time."
+  },
+  {
+   "id": "people",
+   "name": "People: love, family & negotiation",
+   "why": "How to listen, ask, disagree and stay close."
+  },
+  {
+   "id": "body",
+   "name": "Body, sleep, food & sport",
+   "why": "What keeps a body well, how sure we are, and what it can do."
+  },
+  {
+   "id": "words",
+   "name": "Learning, writing & language",
+   "why": "How to learn so it stays, and how to say it so it lands."
+  },
+  {
+   "id": "mind",
+   "name": "Judgment, decisions & behavior",
+   "why": "Where expert judgment is good, where it fails, and why people do what they do."
+  },
+  {
+   "id": "evidence",
+   "name": "Evidence & metascience",
+   "why": "How much of what is published holds up, and how to tell."
+  },
+  {
+   "id": "science",
+   "name": "How science works",
+   "why": "How discovery actually happens, and how to choose and attack problems."
+  },
+  {
+   "id": "math",
+   "name": "Mathematics",
+   "why": "Proof, chance and why any of it works on the real world."
+  },
+  {
+   "id": "clinical",
+   "name": "Medicine & clinical evidence",
+   "why": "What a decisive trial looks like, and how often medicine reverses itself."
+  },
+  {
+   "id": "healthsys",
+   "name": "Health systems & economics",
+   "why": "Why health care markets behave as they do, and what the data and the algorithms really do."
+  },
+  {
+   "id": "life",
+   "name": "Biology, physiology, fluids & thrombosis",
+   "why": "Home turf: clotting, flow and the physics of living things."
+  },
+  {
+   "id": "safety",
+   "name": "Safety, failure & reliability",
+   "why": "How complex systems fail, and what the best investigations show about why."
+  },
+  {
+   "id": "computing",
+   "name": "Computing, information & AI",
+   "why": "The founding papers of information and computation, and the breakthroughs since."
+  },
+  {
+   "id": "physical",
+   "name": "Physics, engineering & energy",
+   "why": "The physical world, and how things are built and powered."
+  },
+  {
+   "id": "earth",
+   "name": "Earth, climate & other animals",
+   "why": "The planet, its history and the other minds on it."
+  },
+  {
+   "id": "building",
+   "name": "Building things: innovation, operations & companies",
+   "why": "How things get made: production systems, research labs and companies."
+  },
+  {
+   "id": "money",
+   "name": "Economics, markets & financial history",
+   "why": "Markets, information and the history of financial crises."
+  },
+  {
+   "id": "power",
+   "name": "Strategy, war, history & politics",
+   "why": "Decisions under pressure, wars and the history of states."
+  },
+  {
+   "id": "society",
+   "name": "Law, cities & society",
+   "why": "How people live together, and who the rules work for."
+  },
+  {
+   "id": "ideas",
+   "name": "Philosophy & ethics",
+   "why": "What is worth wanting, and what we owe each other."
+  },
+  {
+   "id": "faith",
+   "name": "Religion, myth & scripture",
+   "why": "The oldest texts, and what people have found in them."
+  },
+  {
+   "id": "explore",
+   "name": "Exploration & survival",
+   "why": "People at the edge of the map, and how they got back."
+  },
+  {
+   "id": "arts",
+   "name": "Art, music, photography & architecture",
+   "why": "Learning to look and to listen."
+  },
+  {
+   "id": "experiences",
+   "name": "Fiction & poetry",
+   "why": "Other lives, from more of the world. Not a field to master."
+  },
+  {
+   "id": "film",
+   "name": "Film, television & games",
+   "why": "Stories told in pictures and rules."
+  },
+  {
+   "id": "comedy",
+   "name": "Comedy & joy",
+   "why": "Timing, reading people, and saying hard things lightly."
+  }
+ ],
+ "keystones": {
+  "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F | Richard P. Feynman (Rogers Commission, 1986)": "A physicist's dissent: what a decisive technical argument against an institution looks like.",
+  "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population | Alex B. Haynes et al. (NEJM, 2009)": "The landmark checklist result, and a test case for how big effects shrink outside the trial.",
+  "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)": "The argument that set the replication agenda.",
+  "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)": "A trial that killed patients by treating a surrogate: the template for medical reversal.",
+  "Smoking and Carcinoma of the Lung | Richard Doll & A. Bradford Hill (BMJ, 1950)": "What careful observational evidence can establish, and the criteria that came after it.",
+  "Diagnostic Error in Internal Medicine | Mark L. Graber et al. (Arch Intern Med, 2005)": "A taxonomy of how diagnosis goes wrong, from 100 real cases.",
+  "Uncertainty and the Welfare Economics of Medical Care | Kenneth J. Arrow (AER, 1963)": "The paper that explains why health care is not an ordinary market.",
+  "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations | Ziad Obermeyer et al. (Science, 2019)": "How a reasonable proxy becomes a harmful one inside a clinical algorithm.",
+  "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)": "The founding paper of heuristics and biases.",
+  "Nudge | Richard H. Thaler & Cass R. Sunstein": "A whole policy movement, and the meta-analysis that questions its effect.",
+  "Expert Political Judgment | Philip E. Tetlock": "Twenty years of scored forecasts, and what made some experts better.",
+  "Strong Inference | John R. Platt (Science, 1964)": "A short, opinionated method for fast progress, built on an 1890 idea.",
+  "Science, the Endless Frontier | Vannevar Bush (1945)": "The blueprint for postwar science funding, and the evidence on how it has aged.",
+  "You and Your Research | Richard W. Hamming (1986)": "How to choose important problems, from someone who did.",
+  "An Enzyme Cascade in the Blood Clotting Mechanism | R.G. Macfarlane (1964)": "The cascade model of clotting, and how it was later rebuilt around cells and flow.",
+  "Life at Low Reynolds Number | E.M. Purcell (1977)": "Physical intuition for biology where viscosity rules.",
+  "A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve | A.L. Hodgkin & A.F. Huxley (1952)": "What a complete, predictive quantitative model in biology looks like.",
+  "More Is Different | P.W. Anderson (1972)": "Why each level of complexity needs its own science.",
+  "Energy and Civilization | Vaclav Smil": "History told as energy flows.",
+  "A Mathematical Theory of Communication | Claude E. Shannon (1948)": "The paper that created information theory in one go.",
+  "Mastering the Game of Go with Deep Neural Networks and Tree Search | David Silver et al. (Nature, 2016)": "Nielsen's own example: the result that showed what deep learning plus search could do.",
+  "On Computable Numbers, with an Application to the Entscheidungsproblem | Alan Turing (1936)": "The definition of computation itself.",
+  "No Silver Bullet | Frederick P. Brooks Jr. (1986)": "Why software stays hard: essential versus accidental complexity.",
+  "The Market for 'Lemons' | George A. Akerlof (QJE, 1970)": "How hidden information breaks markets.",
+  "A New Interpretation of Information Rate | John L. Kelly Jr. (1956)": "The Kelly criterion: information theory applied to betting and investing.",
+  "This Time Is Different | Carmen M. Reinhart & Kenneth S. Rogoff": "Eight centuries of financial crises as data.",
+  "The Use of Knowledge in Society | F.A. Hayek (AER, 1945)": "Prices as a way of using knowledge no one person holds.",
+  "Toyota Production System | Taiichi Ohno": "The production system everyone copies, from its architect.",
+  "The Innovator's Dilemma | Clayton M. Christensen": "A theory of disruption, and the critique of its evidence.",
+  "Skunk Works | Ben R. Rich & Leo Janos": "How a small team built the U-2 and SR-71.",
+  "Essence of Decision | Graham Allison": "One crisis seen through three models of how governments decide.",
+  "The Guns of August | Barbara W. Tuchman": "How a war no one fully chose began.",
+  "The Power Broker | Robert A. Caro": "How power actually works in a city.",
+  "An Enquiry Concerning Human Understanding | David Hume": "The problem of induction, still unsolved.",
+  "Meditations | Marcus Aurelius": "Stoic practice from the inside.",
+  "Normal Accidents | Charles Perrow": "The claim that in tightly coupled, complex systems some accidents are built in.",
+  "How to Read a Book | Mortimer J. Adler & Charles Van Doren": "The method the rest of this list relies on: question a book until it answers.",
+  "Calling Bullshit | Carl T. Bergstrom & Jevin D. West": "A working scientist's field guide to misleading numbers, built from a university course.",
+  "The Arithmetic of Active Management | William F. Sharpe (Financial Analysts Journal, 1991)": "A few pages of arithmetic: before costs the average active dollar must match the market, so after costs it must lose.",
+  "The Mystery of Capital | Hernando de Soto": "What it means to own something: why a house with a clear title can become capital and one without cannot.",
+  "Getting to Yes | Roger Fisher, William Ury & Bruce Patton": "Negotiate over interests, not positions: the method most later books answer to.",
+  "Social Relationships and Mortality Risk: A Meta-analytic Review | Julianne Holt-Lunstad et al. (PLOS Medicine, 2010)": "148 studies pooled: people with stronger relationships were likelier to still be alive at follow-up.",
+  "Why We Sleep | Matthew Walker": "The popular case for sleep, and a line-by-line challenge to its numbers. Read both and decide.",
+  "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain | Kevin D. Hall et al. (Cell Metabolism, 2019)": "A rare tightly controlled feeding trial: same nutrients on offer, very different amounts eaten.",
+  "Improving Students' Learning With Effective Learning Techniques | John Dunlosky et al. (Psych. Sci. in the Public Interest, 2013)": "Ten study techniques graded on the evidence. The popular ones, rereading and highlighting, do badly.",
+  "Politics and the English Language | George Orwell (1946)": "Vague words hide vague thinking, and sometimes worse.",
+  "Attention Is All You Need | Ashish Vaswani et al. (2017)": "The transformer paper: the architecture behind today's language models.",
+  "The Death and Life of Great American Cities | Jane Jacobs": "A resident with a notebook takes apart the city planning of her time.",
+  "The Strength of Weak Ties | Mark S. Granovetter (American Journal of Sociology, 1973)": "Why acquaintances, more than close friends, carry new information such as jobs.",
+  "The Varieties of Religious Experience | William James": "A psychologist takes religious experience seriously as evidence about people.",
+  "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground | Svante Arrhenius (Philosophical Magazine, 1896)": "The greenhouse effect of carbon dioxide, calculated by hand in 1896.",
+  "The Unreasonable Effectiveness of Mathematics in the Natural Sciences | Eugene P. Wigner (1960)": "Why should mathematics invented for its own sake describe the physical world so well?",
+  "How to Solve It | George Pólya": "What to do when you do not know what to do: a method for problems.",
+  "The Worst Journey in the World | Apsley Cherry-Garrard": "A survivor of Scott's expedition asks what it was for.",
+  "Ways of Seeing | John Berger": "Short, combative and still the quickest way to look at pictures differently.",
+  "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity | Martin Jinek et al. (Science, 2012)": "The paper that turned a bacterial defence into a tool for cutting DNA at will."
+ },
+ "links": [
+  [
+   "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F | Richard P. Feynman (Rogers Commission, 1986)",
+   "Columbia Accident Investigation Board Report, Vol. 1 (2003) | ",
+   "after"
+  ],
+  [
+   "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F | Richard P. Feynman (Rogers Commission, 1986)",
+   "The Challenger Launch Decision | Diane Vaughan",
+   "challenged"
+  ],
+  [
+   "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F | Richard P. Feynman (Rogers Commission, 1986)",
+   "Normalization of deviance | Dan Luu (danluu.com)",
+   "challenged"
+  ],
+  [
+   "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F | Richard P. Feynman (Rogers Commission, 1986)",
+   "Feynman's O-ring ice-water demonstration | Rogers Commission hearing (Feb 1986)",
+   "with"
+  ],
+  [
+   "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population | Alex B. Haynes et al. (NEJM, 2009)",
+   "An Intervention to Decrease Catheter-Related Bloodstream Infections in the ICU | Peter Pronovost et al. (NEJM, 2006)",
+   "before"
+  ],
+  [
+   "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population | Alex B. Haynes et al. (NEJM, 2009)",
+   "Introduction of Surgical Safety Checklists in Ontario, Canada | David R. Urbach et al. (NEJM, 2014)",
+   "challenged"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "Theoretical Risks and Tabular Asterisks | Paul E. Meehl (1978)",
+   "before"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "Power Failure | Katherine S. Button et al. (Nature Reviews Neuroscience, 2013)",
+   "after"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "False-Positive Psychology | Simmons, Nelson & Simonsohn (Psychological Science, 2011)",
+   "after"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "The Garden of Forking Paths | Andrew Gelman & Eric Loken (2013)",
+   "after"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "Estimating the Reproducibility of Psychological Science | Open Science Collaboration (Science, 2015)",
+   "tested"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "Raise Standards for Preclinical Cancer Research | C. Glenn Begley & Lee M. Ellis (Nature, 2012)",
+   "tested"
+  ],
+  [
+   "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)",
+   "ISIS-2 | ISIS-2 Collaborative Group (Lancet, 1988)",
+   "before"
+  ],
+  [
+   "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)",
+   "Women's Health Initiative | Writing Group for the WHI Investigators (JAMA, 2002)",
+   "after"
+  ],
+  [
+   "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)",
+   "A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee | J. Bruce Moseley et al. (NEJM, 2002)",
+   "after"
+  ],
+  [
+   "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)",
+   "ORBITA | Rasha Al-Lamee et al. (Lancet, 2018)",
+   "after"
+  ],
+  [
+   "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)",
+   "Ending Medical Reversal | Vinayak Prasad & Adam Cifu",
+   "synthesis"
+  ],
+  [
+   "Smoking and Carcinoma of the Lung | Richard Doll & A. Bradford Hill (BMJ, 1950)",
+   "The Environment and Disease: Association or Causation? | Austin Bradford Hill (1965)",
+   "after"
+  ],
+  [
+   "Smoking and Carcinoma of the Lung | Richard Doll & A. Bradford Hill (BMJ, 1950)",
+   "Women's Health Initiative | Writing Group for the WHI Investigators (JAMA, 2002)",
+   "challenged"
+  ],
+  [
+   "Diagnostic Error in Internal Medicine | Mark L. Graber et al. (Arch Intern Med, 2005)",
+   "How Doctors Think | Jerome Groopman",
+   "before"
+  ],
+  [
+   "Diagnostic Error in Internal Medicine | Mark L. Graber et al. (Arch Intern Med, 2005)",
+   "The Importance of Cognitive Errors in Diagnosis… | Pat Croskerry (Academic Medicine, 2003)",
+   "with"
+  ],
+  [
+   "Uncertainty and the Welfare Economics of Medical Care | Kenneth J. Arrow (AER, 1963)",
+   "It's the Prices, Stupid | Gerard F. Anderson et al. (Health Affairs, 2003)",
+   "after"
+  ],
+  [
+   "Uncertainty and the Welfare Economics of Medical Care | Kenneth J. Arrow (AER, 1963)",
+   "The Price Ain't Right? Hospital Prices and Health Spending on the Privately Insured | Zack Cooper et al. (QJE, 2019)",
+   "after"
+  ],
+  [
+   "Uncertainty and the Welfare Economics of Medical Care | Kenneth J. Arrow (AER, 1963)",
+   "The Implications of Regional Variations in Medicare Spending | Elliott S. Fisher et al. (Annals, 2003)",
+   "after"
+  ],
+  [
+   "Uncertainty and the Welfare Economics of Medical Care | Kenneth J. Arrow (AER, 1963)",
+   "Oregon Health Insurance Experiment | Finkelstein et al. (QJE, 2012); Baicker et al. (NEJM, 2013)",
+   "tested"
+  ],
+  [
+   "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations | Ziad Obermeyer et al. (Science, 2019)",
+   "Unexpected Increased Mortality After Implementation of a Commercially Sold Computerized Physician Order Entry System | Yong Y. Han et al. (Pediatrics, 2005)",
+   "before"
+  ],
+  [
+   "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations | Ziad Obermeyer et al. (Science, 2019)",
+   "Role of Computerized Physician Order Entry Systems in Facilitating Medication Errors | Ross Koppel et al. (JAMA, 2005)",
+   "before"
+  ],
+  [
+   "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations | Ziad Obermeyer et al. (Science, 2019)",
+   "External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients | Andrew Wong et al. (JAMA Internal Medicine, 2021)",
+   "with"
+  ],
+  [
+   "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
+   "Noise | Kahneman, Sibony & Sunstein",
+   "after"
+  ],
+  [
+   "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
+   "Calculated Risks (UK: Reckoning with Risk) | Gerd Gigerenzer",
+   "challenged"
+  ],
+  [
+   "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
+   "Sources of Power | Gary Klein",
+   "challenged"
+  ],
+  [
+   "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
+   "Conditions for Intuitive Expertise: A Failure to Disagree | Daniel Kahneman & Gary Klein (American Psychologist, 2009)",
+   "synthesis"
+  ],
+  [
+   "Nudge | Richard H. Thaler & Cass R. Sunstein",
+   "No Evidence for Nudging After Adjusting for Publication Bias | Maximilian Maier et al. (PNAS, 2022)",
+   "challenged"
+  ],
+  [
+   "Expert Political Judgment | Philip E. Tetlock",
+   "Superforecasting | Philip E. Tetlock & Dan Gardner",
+   "after"
+  ],
+  [
+   "Strong Inference | John R. Platt (Science, 1964)",
+   "The Method of Multiple Working Hypotheses | T.C. Chamberlin (1890)",
+   "before"
+  ],
+  [
+   "Strong Inference | John R. Platt (Science, 1964)",
+   "Conjectures and Refutations | Karl Popper",
+   "before"
+  ],
+  [
+   "Strong Inference | John R. Platt (Science, 1964)",
+   "The Structure of Scientific Revolutions | Thomas S. Kuhn",
+   "challenged"
+  ],
+  [
+   "Strong Inference | John R. Platt (Science, 1964)",
+   "Falsification and the Methodology of Scientific Research Programmes | Imre Lakatos (1970)",
+   "challenged"
+  ],
+  [
+   "Strong Inference | John R. Platt (Science, 1964)",
+   "Against Method | Paul Feyerabend",
+   "challenged"
+  ],
+  [
+   "Science, the Endless Frontier | Vannevar Bush (1945)",
+   "A Vision of Metascience | Michael Nielsen & Kanjun Qiu",
+   "after"
+  ],
+  [
+   "Science, the Endless Frontier | Vannevar Bush (1945)",
+   "Are Ideas Getting Harder to Find? | Bloom, Jones, Van Reenen & Webb (AER, 2020)",
+   "challenged"
+  ],
+  [
+   "Science, the Endless Frontier | Vannevar Bush (1945)",
+   "Does Science Advance One Funeral at a Time? | Azoulay, Fons-Rosen & Graff Zivin (AER, 2019)",
+   "challenged"
+  ],
+  [
+   "You and Your Research | Richard W. Hamming (1986)",
+   "The Art of Doing Science and Engineering | Richard W. Hamming",
+   "after"
+  ],
+  [
+   "An Enzyme Cascade in the Blood Clotting Mechanism | R.G. Macfarlane (1964)",
+   "Cellular Pathology / Gesammelte Abhandlungen (thrombosis sections) | Rudolf Virchow (1856–1858)",
+   "before"
+  ],
+  [
+   "An Enzyme Cascade in the Blood Clotting Mechanism | R.G. Macfarlane (1964)",
+   "A Cell-Based Model of Hemostasis | Maureane Hoffman & Dougald M. Monroe (2001)",
+   "after"
+  ],
+  [
+   "An Enzyme Cascade in the Blood Clotting Mechanism | R.G. Macfarlane (1964)",
+   "Mechanisms of Thrombus Formation | Bruce Furie & Barbara C. Furie (NEJM, 2008)",
+   "after"
+  ],
+  [
+   "An Enzyme Cascade in the Blood Clotting Mechanism | R.G. Macfarlane (1964)",
+   "A Shear Gradient–Dependent Platelet Aggregation Mechanism Drives Thrombus Formation | Warwick S. Nesbitt et al. (Nature Medicine, 2009)",
+   "challenged"
+  ],
+  [
+   "Life at Low Reynolds Number | E.M. Purcell (1977)",
+   "Flow-Mediated Endothelial Mechanotransduction | Peter F. Davies (Physiological Reviews, 1995)",
+   "after"
+  ],
+  [
+   "Life at Low Reynolds Number | E.M. Purcell (1977)",
+   "Microfluidics: Fluid Physics at the Nanoliter Scale | Todd M. Squires & Stephen R. Quake (Rev. Mod. Phys., 2005)",
+   "after"
+  ],
+  [
+   "Life at Low Reynolds Number | E.M. Purcell (1977)",
+   "The Origins and the Future of Microfluidics | George M. Whitesides (Nature, 2006)",
+   "after"
+  ],
+  [
+   "Life at Low Reynolds Number | E.M. Purcell (1977)",
+   "Life in Moving Fluids | Steven Vogel",
+   "with"
+  ],
+  [
+   "Energy and Civilization | Vaclav Smil",
+   "How the World Really Works | Vaclav Smil",
+   "after"
+  ],
+  [
+   "A Mathematical Theory of Communication | Claude E. Shannon (1948)",
+   "The Information | James Gleick",
+   "after"
+  ],
+  [
+   "Mastering the Game of Go with Deep Neural Networks and Tree Search | David Silver et al. (Nature, 2016)",
+   "Mastering the Game of Go without Human Knowledge | David Silver et al. (Nature, 2017)",
+   "after"
+  ],
+  [
+   "Mastering the Game of Go with Deep Neural Networks and Tree Search | David Silver et al. (Nature, 2016)",
+   "The Bitter Lesson | Richard Sutton (2019)",
+   "after"
+  ],
+  [
+   "Mastering the Game of Go with Deep Neural Networks and Tree Search | David Silver et al. (Nature, 2016)",
+   "AlphaGo (2017) | ",
+   "with"
+  ],
+  [
+   "On Computable Numbers, with an Application to the Entscheidungsproblem | Alan Turing (1936)",
+   "Computing Machinery and Intelligence | Alan Turing (1950)",
+   "after"
+  ],
+  [
+   "No Silver Bullet | Frederick P. Brooks Jr. (1986)",
+   "The Mythical Man-Month | Frederick P. Brooks Jr.",
+   "before"
+  ],
+  [
+   "A New Interpretation of Information Rate | John L. Kelly Jr. (1956)",
+   "A Man for All Markets | Edward O. Thorp",
+   "after"
+  ],
+  [
+   "A New Interpretation of Information Rate | John L. Kelly Jr. (1956)",
+   "Fortune's Formula | William Poundstone",
+   "after"
+  ],
+  [
+   "This Time Is Different | Carmen M. Reinhart & Kenneth S. Rogoff",
+   "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff | Herndon, Ash & Pollin (2013)",
+   "challenged"
+  ],
+  [
+   "The Use of Knowledge in Society | F.A. Hayek (AER, 1945)",
+   "I, Pencil | Leonard E. Read (1958)",
+   "after"
+  ],
+  [
+   "Toyota Production System | Taiichi Ohno",
+   "Decoding the DNA of the Toyota Production System | Steven Spear & H. Kent Bowen (HBR, 1999)",
+   "after"
+  ],
+  [
+   "Toyota Production System | Taiichi Ohno",
+   "The Goal | Eliyahu M. Goldratt",
+   "after"
+  ],
+  [
+   "Toyota Production System | Taiichi Ohno",
+   "The Principles of Product Development Flow | Donald G. Reinertsen",
+   "after"
+  ],
+  [
+   "The Innovator's Dilemma | Clayton M. Christensen",
+   "The Innovator's Prescription | Christensen, Grossman & Hwang",
+   "after"
+  ],
+  [
+   "The Innovator's Dilemma | Clayton M. Christensen",
+   "The Disruption Machine | Jill Lepore (The New Yorker, 2014)",
+   "challenged"
+  ],
+  [
+   "Skunk Works | Ben R. Rich & Leo Janos",
+   "Kelly Johnson's 14 Rules of Management | Lockheed Skunk Works",
+   "with"
+  ],
+  [
+   "Skunk Works | Ben R. Rich & Leo Janos",
+   "The Idea Factory | Jon Gertner",
+   "with"
+  ],
+  [
+   "Essence of Decision | Graham Allison",
+   "Kennedy–Khrushchev letters, October 1962 | ",
+   "with"
+  ],
+  [
+   "Essence of Decision | Graham Allison",
+   "The Fog of War (2003) | ",
+   "with"
+  ],
+  [
+   "The Guns of August | Barbara W. Tuchman",
+   "The March of Folly | Barbara W. Tuchman",
+   "after"
+  ],
+  [
+   "An Enquiry Concerning Human Understanding | David Hume",
+   "The Problems of Philosophy | Bertrand Russell",
+   "after"
+  ],
+  [
+   "Meditations | Marcus Aurelius",
+   "Letters from a Stoic | Seneca",
+   "with"
+  ],
+  [
+   "A Mathematical Theory of Communication | Claude E. Shannon (1948)",
+   "A New Interpretation of Information Rate | John L. Kelly Jr. (1956)",
+   "bridge",
+   "Kelly built his betting rule on Shannon's information rate"
+  ],
+  [
+   "Uncertainty and the Welfare Economics of Medical Care | Kenneth J. Arrow (AER, 1963)",
+   "The Market for 'Lemons' | George A. Akerlof (QJE, 1970)",
+   "bridge",
+   "Same idea: hidden information breaks markets"
+  ],
+  [
+   "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
+   "Nudge | Richard H. Thaler & Cass R. Sunstein",
+   "with",
+   "Nudges are built on heuristics and biases"
+  ],
+  [
+   "Expert Political Judgment | Philip E. Tetlock",
+   "The Hedgehog and the Fox | Isaiah Berlin (1953)",
+   "with",
+   "Tetlock takes his hedgehogs and foxes from Berlin"
+  ],
+  [
+   "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F | Richard P. Feynman (Rogers Commission, 1986)",
+   "Cargo Cult Science | Richard P. Feynman (1974)",
+   "bridge",
+   "Feynman on integrity, twelve years apart"
+  ],
+  [
+   "A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve | A.L. Hodgkin & A.F. Huxley (1952)",
+   "Could a Neuroscientist Understand a Microprocessor? | Eric Jonas & Konrad Kording (PLOS Computational Biology, 2017)",
+   "bridge",
+   "What it takes to understand a neural system"
+  ],
+  [
+   "Smoking and Carcinoma of the Lung | Richard Doll & A. Bradford Hill (BMJ, 1950)",
+   "The Insider (1999) | ",
+   "bridge",
+   "The tobacco story, dramatized"
+  ],
+  [
+   "Report of Apollo 204 Review Board (1967) | ",
+   "Apollo 13 (1995) | ",
+   "bridge",
+   "Same program, three years later"
+  ],
+  [
+   "The Surgical Treatment of Malformations of the Heart… | Alfred Blalock & Helen B. Taussig (1945)",
+   "Something the Lord Made (2004) | ",
+   "with",
+   "The film about this operation"
+  ],
+  [
+   "Essence of Decision | Graham Allison",
+   "Dr. Strangelove (1964) | ",
+   "bridge",
+   "Nuclear crisis decision-making, as satire"
+  ],
+  [
+   "Noise | Kahneman, Sibony & Sunstein",
+   "12 Angry Men (1957) | ",
+   "bridge",
+   "Judgment in a jury room"
+  ],
+  [
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "No Evidence for Nudging After Adjusting for Publication Bias | Maximilian Maier et al. (PNAS, 2022)",
+   "bridge",
+   "Publication bias in practice"
+  ],
+  [
+   "Normal Accidents | Charles Perrow",
+   "Drift into Failure | Sidney Dekker",
+   "after"
+  ],
+  [
+   "Normal Accidents | Charles Perrow",
+   "Safety-I and Safety-II | Erik Hollnagel",
+   "after"
+  ],
+  [
+   "Normal Accidents | Charles Perrow",
+   "Engineering a Safer World | Nancy G. Leveson",
+   "challenged"
+  ],
+  [
+   "How to Read a Book | Mortimer J. Adler & Charles Van Doren",
+   "Asking the Right Questions | M. Neil Browne & Stuart M. Keeley",
+   "after"
+  ],
+  [
+   "Calling Bullshit | Carl T. Bergstrom & Jevin D. West",
+   "On Bullshit | Harry G. Frankfurt",
+   "before"
+  ],
+  [
+   "Calling Bullshit | Carl T. Bergstrom & Jevin D. West",
+   "The Demon-Haunted World | Carl Sagan",
+   "before"
+  ],
+  [
+   "The Arithmetic of Active Management | William F. Sharpe (Financial Analysts Journal, 1991)",
+   "A Random Walk Down Wall Street | Burton G. Malkiel",
+   "before"
+  ],
+  [
+   "The Arithmetic of Active Management | William F. Sharpe (Financial Analysts Journal, 1991)",
+   "The Little Book of Common Sense Investing | John C. Bogle",
+   "after"
+  ],
+  [
+   "The Arithmetic of Active Management | William F. Sharpe (Financial Analysts Journal, 1991)",
+   "The Simple Path to Wealth | J.L. Collins",
+   "after"
+  ],
+  [
+   "The Arithmetic of Active Management | William F. Sharpe (Financial Analysts Journal, 1991)",
+   "The Intelligent Investor | Benjamin Graham",
+   "challenged"
+  ],
+  [
+   "Getting to Yes | Roger Fisher, William Ury & Bruce Patton",
+   "Difficult Conversations | Douglas Stone, Bruce Patton & Sheila Heen",
+   "after"
+  ],
+  [
+   "Getting to Yes | Roger Fisher, William Ury & Bruce Patton",
+   "Never Split the Difference | Chris Voss & Tahl Raz",
+   "challenged"
+  ],
+  [
+   "Social Relationships and Mortality Risk: A Meta-analytic Review | Julianne Holt-Lunstad et al. (PLOS Medicine, 2010)",
+   "The Good Life | Robert Waldinger & Marc Schulz",
+   "after"
+  ],
+  [
+   "Why We Sleep | Matthew Walker",
+   "Matthew Walker's \"Why We Sleep\" Is Riddled with Scientific and Factual Errors | Alexey Guzey (2019)",
+   "challenged"
+  ],
+  [
+   "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain | Kevin D. Hall et al. (Cell Metabolism, 2019)",
+   "The Omnivore's Dilemma | Michael Pollan",
+   "before"
+  ],
+  [
+   "Improving Students' Learning With Effective Learning Techniques | John Dunlosky et al. (Psych. Sci. in the Public Interest, 2013)",
+   "Test-Enhanced Learning | Henry L. Roediger III & Jeffrey D. Karpicke (Psychological Science, 2006)",
+   "before"
+  ],
+  [
+   "Improving Students' Learning With Effective Learning Techniques | John Dunlosky et al. (Psych. Sci. in the Public Interest, 2013)",
+   "Make It Stick | Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel",
+   "after"
+  ],
+  [
+   "Politics and the English Language | George Orwell (1946)",
+   "On Writing Well | William Zinsser",
+   "with"
+  ],
+  [
+   "Politics and the English Language | George Orwell (1946)",
+   "The Elements of Style | William Strunk Jr. & E.B. White",
+   "with"
+  ],
+  [
+   "Politics and the English Language | George Orwell (1946)",
+   "The Sense of Style | Steven Pinker",
+   "challenged"
+  ],
+  [
+   "Attention Is All You Need | Ashish Vaswani et al. (2017)",
+   "Learning Representations by Back-propagating Errors | David E. Rumelhart, Geoffrey E. Hinton & Ronald J. Williams (Nature, 1986)",
+   "before"
+  ],
+  [
+   "Attention Is All You Need | Ashish Vaswani et al. (2017)",
+   "ImageNet Classification with Deep Convolutional Neural Networks | Alex Krizhevsky, Ilya Sutskever & Geoffrey E. Hinton (2012)",
+   "before"
+  ],
+  [
+   "Attention Is All You Need | Ashish Vaswani et al. (2017)",
+   "On the Dangers of Stochastic Parrots | Emily M. Bender, Timnit Gebru et al. (FAccT, 2021)",
+   "challenged"
+  ],
+  [
+   "The Strength of Weak Ties | Mark S. Granovetter (American Journal of Sociology, 1973)",
+   "Bowling Alone | Robert D. Putnam",
+   "after"
+  ],
+  [
+   "The Varieties of Religious Experience | William James",
+   "The World's Religions | Huston Smith",
+   "with"
+  ],
+  [
+   "The Varieties of Religious Experience | William James",
+   "Confessions | Augustine of Hippo",
+   "with"
+  ],
+  [
+   "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground | Svante Arrhenius (Philosophical Magazine, 1896)",
+   "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity | Syukuro Manabe & Richard T. Wetherald (J. Atmos. Sci., 1967)",
+   "after"
+  ],
+  [
+   "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground | Svante Arrhenius (Philosophical Magazine, 1896)",
+   "The Discovery of Global Warming | Spencer R. Weart",
+   "after"
+  ],
+  [
+   "How to Solve It | George Pólya",
+   "Proofs and Refutations | Imre Lakatos",
+   "after"
+  ],
+  [
+   "How to Solve It | George Pólya",
+   "On Proof and Progress in Mathematics | William P. Thurston (1994)",
+   "with"
+  ],
+  [
+   "The Worst Journey in the World | Apsley Cherry-Garrard",
+   "South Pole | Roald Amundsen",
+   "with"
+  ],
+  [
+   "The Worst Journey in the World | Apsley Cherry-Garrard",
+   "Endurance | Alfred Lansing",
+   "with"
+  ],
+  [
+   "Ways of Seeing | John Berger",
+   "On Photography | Susan Sontag",
+   "with"
+  ],
+  [
+   "Ways of Seeing | John Berger",
+   "Camera Lucida | Roland Barthes",
+   "with"
+  ],
+  [
+   "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity | Martin Jinek et al. (Science, 2012)",
+   "The Code Breaker | Walter Isaacson",
+   "after"
+  ],
+  [
+   "Judgment under Uncertainty: Heuristics and Biases | Amos Tversky & Daniel Kahneman (Science, 1974)",
+   "Prospect Theory: An Analysis of Decision under Risk | Daniel Kahneman & Amos Tversky (Econometrica, 1979)",
+   "after"
+  ],
+  [
+   "CAST | Cardiac Arrhythmia Suppression Trial Investigators (NEJM, 1989)",
+   "Intensive versus Conventional Glucose Control in Critically Ill Patients | NICE-SUGAR Study Investigators (NEJM, 2009)",
+   "after"
+  ],
+  [
+   "An Enzyme Cascade in the Blood Clotting Mechanism | R.G. Macfarlane (1964)",
+   "Platelets in Atherothrombosis | Zaverio M. Ruggeri (Nature Medicine, 2002)",
+   "after"
+  ],
+  [
+   "The Origins and the Future of Microfluidics | George M. Whitesides (Nature, 2006)",
+   "Reconstituting Organ-Level Lung Functions on a Chip | Dongeun Huh et al. (Science, 2010)",
+   "after"
+  ],
+  [
+   "The Death and Life of Great American Cities | Jane Jacobs",
+   "How Buildings Learn | Stewart Brand",
+   "bridge",
+   "Jacobs on streets, Brand on buildings: both watch what people actually do"
+  ],
+  [
+   "It's the Prices, Stupid | Gerard F. Anderson et al. (Health Affairs, 2003)",
+   "Health Care Spending in the United States and Other High-Income Countries | Irene Papanicolas et al. (JAMA, 2018)",
+   "after"
+  ],
+  [
+   "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations | Ziad Obermeyer et al. (Science, 2019)",
+   "Weapons of Math Destruction | Cathy O'Neil",
+   "bridge",
+   "Harm done by a reasonable-looking score"
+  ],
+  [
+   "Unexpected Increased Mortality After Implementation of a Commercially Sold Computerized Physician Order Entry System | Yong Y. Han et al. (Pediatrics, 2005)",
+   "Death by 1,000 Clicks: Where Electronic Health Records Went Wrong | Fred Schulte & Erika Fry (KFF Health News & Fortune, 2019)",
+   "after"
+  ],
+  [
+   "Normal Accidents | Charles Perrow",
+   "Thinking in Systems | Donella Meadows",
+   "bridge",
+   "Behavior comes from the structure of the system"
+  ],
+  [
+   "Randomized Evaluation of Pulse Oximetry in 20,802 Patients | J.T. Moller et al. (Anesthesiology, 1993)",
+   "Evidence Based Medicine: What It Is and What It Isn't | David L. Sackett et al. (BMJ, 1996)",
+   "bridge",
+   "A monitor now used everywhere, and a trial of 20,802 patients that showed no clear benefit in outcomes"
+  ],
+  [
+   "In the Matter of Knight Capital Americas LLC | SEC order (2013)",
+   "Site Reliability Engineering | Beyer, Jones, Petoff & Murphy, eds.",
+   "bridge",
+   "A bad software deployment, and a discipline for preventing them"
+  ],
+  [
+   "An Investigation of the Therac-25 Accidents | Nancy Leveson & Clark Turner (IEEE Computer, 1993)",
+   "No Silver Bullet | Frederick P. Brooks Jr. (1986)",
+   "bridge",
+   "What software complexity costs when it controls a machine"
+  ],
+  [
+   "Governing the Commons | Elinor Ostrom",
+   "The Evolution of Cooperation | Robert Axelrod",
+   "bridge",
+   "Cooperation without a ruler, in the field and in theory"
+  ],
+  [
+   "The Selfish Gene | Richard Dawkins",
+   "The Evolution of Cooperation | Robert Axelrod",
+   "bridge",
+   "Later editions of Dawkins give Axelrod's work its own chapter"
+  ],
+  [
+   "The Making of the Atomic Bomb | Richard Rhodes",
+   "Command and Control | Eric Schlosser",
+   "bridge",
+   "Building the bomb, then living with it"
+  ],
+  [
+   "Apocalypse Now (1979) | ",
+   "Heart of Darkness | Joseph Conrad",
+   "bridge",
+   "The film moves Conrad's story to Vietnam"
+  ],
+  [
+   "Ending Medical Reversal | Vinayak Prasad & Adam Cifu",
+   "Why Most Published Research Findings Are False | John P.A. Ioannidis (PLOS Medicine, 2005)",
+   "bridge",
+   "Why weak findings get adopted and later overturned"
+  ],
+  [
+   "Empire of Pain | Patrick Radden Keefe",
+   "Addiction Rare in Patients Treated with Narcotics | Jane Porter & Hershel Jick (NEJM, 1980)",
+   "bridge",
+   "A five-sentence letter that was later cited as proof opioids were safe"
+  ],
+  [
+   "Bad Blood | John Carreyrou",
+   "Secrets of Sand Hill Road | Scott Kupor",
+   "bridge",
+   "What venture diligence is supposed to catch"
+  ],
+  [
+   "Seeing Like a State | James C. Scott",
+   "The Use of Knowledge in Society | F.A. Hayek (AER, 1945)",
+   "bridge",
+   "Local knowledge that planners cannot see"
+  ],
+  [
+   "The Power Broker | Robert A. Caro",
+   "The Death and Life of Great American Cities | Jane Jacobs",
+   "bridge",
+   "New York from the master builder's office and from the sidewalk"
+  ],
+  [
+   "How Big Things Get Done | Bent Flyvbjerg & Dan Gardner",
+   "The Power Broker | Robert A. Caro",
+   "bridge",
+   "Why megaprojects overrun, and a man who got them built"
+  ],
+  [
+   "Superintelligence | Nick Bostrom",
+   "Universal Paperclips | Frank Lantz",
+   "with",
+   "The game plays out Bostrom's paperclip thought experiment"
+  ],
+  [
+   "Meditations on Moloch | Scott Alexander (2014)",
+   "The Tragedy of the Commons | Garrett Hardin (Science, 1968)",
+   "bridge",
+   "Races nobody wants and nobody can leave"
+  ],
+  [
+   "To Err Is Human | Institute of Medicine (1999)",
+   "Diagnostic Error in Internal Medicine | Mark L. Graber et al. (Arch Intern Med, 2005)",
+   "bridge",
+   "Errors in doing, and errors in thinking"
+  ],
+  [
+   "The Idea Factory | Jon Gertner",
+   "A Mathematical Theory of Communication | Claude E. Shannon (1948)",
+   "bridge",
+   "Shannon wrote it at Bell Labs"
+  ],
+  [
+   "Merchants of Doubt | Naomi Oreskes & Erik M. Conway",
+   "Smoking and Carcinoma of the Lung | Richard Doll & A. Bradford Hill (BMJ, 1950)",
+   "bridge",
+   "How the tobacco evidence was fought"
+  ],
+  [
+   "Merchants of Doubt | Naomi Oreskes & Erik M. Conway",
+   "The Discovery of Global Warming | Spencer R. Weart",
+   "bridge",
+   "The same playbook, used on climate science"
+  ],
+  [
+   "Social Relationships and Mortality Risk: A Meta-analytic Review | Julianne Holt-Lunstad et al. (PLOS Medicine, 2010)",
+   "Bowling Alone | Robert D. Putnam",
+   "bridge",
+   "What isolation does to a person and to a country"
+  ],
+  [
+   "Highly Accurate Protein Structure Prediction with AlphaFold | John Jumper et al. (Nature, 2021)",
+   "Mastering the Game of Go with Deep Neural Networks and Tree Search | David Silver et al. (Nature, 2016)",
+   "bridge",
+   "From the same lab: games first, then proteins"
+  ],
+  [
+   "What Is Life? | Erwin Schrödinger",
+   "The Double Helix | James D. Watson",
+   "bridge",
+   "Watson credited Schrödinger's book with turning him toward the gene"
+  ],
+  [
+   "The Inner Game of Tennis | W. Timothy Gallwey",
+   "Peak | Anders Ericsson & Robert Pool",
+   "bridge",
+   "Two views of practice: get out of your own way, or work at the edge of your skill"
+  ],
+  [
+   "Awakenings (1990) | ",
+   "The Man Who Mistook His Wife for a Hat | Oliver Sacks",
+   "bridge",
+   "Both from the casebooks of Oliver Sacks"
+  ],
+  [
+   "Thirty Two Short Films About Glenn Gould (1993) | ",
+   "The Well-Tempered Clavier | Johann Sebastian Bach",
+   "bridge",
+   "Glenn Gould, on film and in Bach"
+  ],
+  [
+   "The Great Dictator (1940) | ",
+   "The Coming of the Third Reich | Richard J. Evans",
+   "bridge",
+   "Chaplin mocked Hitler while he was in power"
+  ],
+  [
+   "Yes Minister | Antony Jay & Jonathan Lynn (BBC, 1980–1984)",
+   "On the Folly of Rewarding A, While Hoping for B | Steven Kerr (1975)",
+   "bridge",
+   "Incentives in government, as comedy and as theory"
+  ],
+  [
+   "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts | Ramón Estruch et al. (NEJM, 2018)",
+   "Retraction Watch | ",
+   "bridge",
+   "Retracted in 2018 over flaws in randomization, then republished with a new analysis"
+  ],
+  [
+   "Behavioral Study of Obedience | Stanley Milgram (1963)",
+   "Eichmann in Jerusalem | Hannah Arendt",
+   "bridge",
+   "Both published in 1963, on how ordinary people do terrible things"
+  ],
+  [
+   "Famine, Affluence, and Morality | Peter Singer (1972)",
+   "Poverty and Famines | Amartya Sen",
+   "bridge",
+   "What we owe during a famine, and why famines happen"
+  ],
+  [
+   "Longitude | Dava Sobel",
+   "The Perfectionists | Simon Winchester",
+   "bridge",
+   "Precision as a matter of life and death"
+  ],
+  [
+   "Carrying the Fire | Michael Collins",
+   "Apollo 13 (1995) | ",
+   "bridge",
+   "Going to the Moon, told from inside and on film"
+  ],
+  [
+   "The Right Stuff | Tom Wolfe",
+   "Skunk Works | Ben R. Rich & Leo Janos",
+   "bridge",
+   "The pilots, and the people who built their aircraft"
+  ],
+  [
+   "The Mystery of Capital | Hernando de Soto",
+   "Why Nations Fail | Daron Acemoglu & James A. Robinson",
+   "bridge",
+   "Property rights as the difference between rich and poor countries"
+  ],
+  [
+   "The Power of Myth | Joseph Campbell & Bill Moyers",
+   "The Odyssey | Homer, Emily Wilson trans.",
+   "bridge",
+   "The hero's journey, and one of its sources"
+  ],
+  [
+   "The Unreasonable Effectiveness of Mathematics in the Natural Sciences | Eugene P. Wigner (1960)",
+   "The Character of Physical Law | Richard P. Feynman",
+   "bridge",
+   "Two physicists on why nature speaks mathematics"
+  ],
+  [
+   "Infinite Powers | Steven Strogatz",
+   "Nonlinear Dynamics and Chaos | Steven Strogatz",
+   "bridge",
+   "Strogatz for everyone, and Strogatz for students"
+  ],
+  [
+   "The Varieties of Religious Experience | William James",
+   "The Fixation of Belief | Charles S. Peirce (1877)",
+   "bridge",
+   "James and Peirce, two founders of pragmatism"
+  ],
+  [
+   "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground | Svante Arrhenius (Philosophical Magazine, 1896)",
+   "Sustainable Energy — Without the Hot Air | David J.C. MacKay",
+   "with",
+   "The problem in 1896, and the arithmetic of solving it"
+  ],
+  [
+   "The Righteous Mind | Jonathan Haidt",
+   "On the Genealogy of Morals | Friedrich Nietzsche",
+   "bridge",
+   "Where moral feelings come from"
+  ],
+  [
+   "Prospect Theory: An Analysis of Decision under Risk | Daniel Kahneman & Amos Tversky (Econometrica, 1979)",
+   "The Psychology of Money | Morgan Housel",
+   "bridge",
+   "How people really weigh losses, in theory and in life"
+  ],
+  [
+   "Proofs and Refutations | Imre Lakatos",
+   "Falsification and the Methodology of Scientific Research Programmes | Imre Lakatos (1970)",
+   "bridge",
+   "Lakatos on how mathematics and science change their minds"
+  ],
+  [
+   "The Presentation of Self in Everyday Life | Erving Goffman",
+   "Influence | Robert B. Cialdini",
+   "bridge",
+   "How we perform for others, and how they work on us"
+  ],
+  [
+   "And the Band Played On | Randy Shilts",
+   "The Ghost Map | Steven Johnson",
+   "with",
+   "Two epidemics, and who was listened to"
+  ],
+  [
+   "Deep Survival | Laurence Gonzales",
+   "Into Thin Air | Jon Krakauer",
+   "with",
+   "What survivors do differently, and a day it went wrong"
+  ],
+  [
+   "For Blood and Money | Nathan Vardi",
+   "The Billion-Dollar Molecule | Barry Werth",
+   "bridge",
+   "Biotech's race to a drug, a generation apart"
+  ],
+  [
+   "Persepolis | Marjane Satrapi",
+   "Maus | Art Spiegelman",
+   "with",
+   "History as one family's comic"
+  ],
+  [
+   "King Leopold's Ghost | Adam Hochschild",
+   "Heart of Darkness | Joseph Conrad",
+   "bridge",
+   "The Congo that Conrad saw"
+  ]
+ ]
+}

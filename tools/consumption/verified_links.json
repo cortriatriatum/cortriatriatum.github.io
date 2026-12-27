@@ -587,5 +587,61 @@
    "https://www.decisionproblem.com/paperclips/",
    true
   ]
+ ],
+ "\"Attention Is All You Need\"": [
+  [
+   "Read free (arXiv)",
+   "https://arxiv.org/abs/1706.03762",
+   true
+  ]
+ ],
+ "\"What You Can't Say\"": [
+  [
+   "Read free",
+   "http://www.paulgraham.com/say.html",
+   true
+  ]
+ ],
+ "\"Matthew Walker's \"Why We Sleep\" Is Riddled with Scientific and Factual Errors\"": [
+  [
+   "Read free",
+   "https://guzey.com/books/why-we-sleep/",
+   true
+  ]
+ ],
+ "\"The Path of the Law\"": [
+  [
+   "Read free (Gutenberg)",
+   "https://www.gutenberg.org/ebooks/2373",
+   true
+  ]
+ ],
+ "\"Death by 1,000 Clicks: Where Electronic Health Records Went Wrong\"": [
+  [
+   "Read free (KFF Health News)",
+   "https://kffhealthnews.org/news/death-by-a-thousand-clicks/",
+   true
+  ]
+ ],
+ "\"On Proof and Progress in Mathematics\"": [
+  [
+   "Read free (arXiv)",
+   "https://arxiv.org/abs/math/9404236",
+   true
+  ]
+ ],
+ "\"A Mathematician's Lament\"": [
+  [
+   "Read free (PDF)",
+   "https://profkeithdevlin.org/wp-content/uploads/2023/09/lockhartslament.pdf",
+   true
+  ]
+ ],
+ "The Discovery of Global Warming": [
+  [
+   "Read free (AIP)",
+   "https://history.aip.org/climate/index.htm",
+   true
+  ]
  ]
 }

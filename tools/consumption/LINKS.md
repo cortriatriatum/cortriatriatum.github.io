@@ -1,12 +1,11 @@
 # Links on the consumption list
 
 `_data/consumption_links.yml` gives every piece an anchor id (`/library/consumption-list/#dune-messiah-frank-herbert`),
-a Free flag and its links. Re-make it after every import:
+a Free flag and its links. Re-make it after every edit to the list:
 
-    python3 tools/consumption/import.py path/to/list.txt > _data/consumption.yml
-    python3 tools/consumption/build_links.py
+    python3 tools/consumption/update.py
 
-- `verified_links.json`: direct links, each checked by fetching the page (title matched) on 2026-12-19, with a free flag.
+- `verified_links.json`: direct links, each checked by fetching the page (title matched) on 2026-12-19 or 2026-12-27, with a free flag.
 - `paper_links.json`: DOI / PubMed / PubMed Central ids, matched in Crossref and PubMed and checked by hand.
 - `isbns.json` (optional, `{"Title as on the list": "978…"}`): adds a Bookshop.org paid link (affiliate 133723).
   The page then shows "(paid link)" beside it, marks it rel="sponsored", and adds the disclosure line under the intro.
