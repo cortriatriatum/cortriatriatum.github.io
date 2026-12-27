@@ -28,6 +28,8 @@ isbns = load('isbns.json', {})
 
 # Books whose text is public domain in the US and which Project Gutenberg carries (title as on the list).
 PUBLIC_DOMAIN = {
+    "Unto This Last", "An Essay on the Principle of Population", "The Metamorphosis", "The Kingdom of God Is Within You",
+    "Adventures of Huckleberry Finn", "The World Set Free", "The War of the Worlds",
     "Essays", "Parallel Lives", "Science and Hypothesis",
     "The Strange Case of Dr. Jekyll and Mr. Hyde", "The Death of Ivan Ilyich", "Meditations", "Hamlet", "Middlemarch",
     "Meditations on First Philosophy", "An Enquiry Concerning Human Understanding", "Groundwork of the Metaphysics of Morals",
