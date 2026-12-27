@@ -369,6 +369,7 @@ function select(id,keep){if(!keep)tour=-1;sel=id;
     if(n.star)h+=`<p class="region">Its star: ${esc(n.star[0])} (${esc(n.star[1])}), magnitude ${n.star[2]}</p>`;
     h+=`<div class="stats"><div><b>${n.deg}</b>connections</div><div><b>${n.cross}</b>across fields</div>${n.n?`<div><b>${n.n}</b>in the queue</div>`:''}</div>`;
     if(n.l&&n.l.length)h+=`<div class="links">${n.l.map(l=>`<a href="${esc(l[1])}" target="_blank" rel="${l[2]==='paid'?'sponsored ':''}noopener">${esc(l[0])}</a>${l[2]==='paid'?'<span class="paid">(paid link)</span>':''}`).join('')}</div>`;
+    if(n.o&&n.o.length)h+=`<h3>${n.o.length>1?'Originals':'Original'}</h3><p class="region">${n.o.map(o=>o[1]?`<a href="${esc(o[1])}" style="color:inherit" target="_blank" rel="noopener">${esc(o[0])}</a>`:esc(o[0])).join('; ')}</p>`;
     h+=`<div class="acts">${listOpen?'<button type="button" id="inUni">Show in universe</button>':''}<button type="button" id="trc">Trace a path from here</button></div>`;
     for(const[lab,arr]of Object.entries(rel(n)))h+=`<h3>${esc(lab)}</h3><ul>${arr.map(([o,w])=>`<li><button type="button" data-go="${esc(o.id)}">${esc(o.t)}</button><small>${esc(w||o.c||'')}</small></li>`).join('')}</ul>`;
     if(!n.deg)h+=`<h3>Connections</h3><p class="by">None yet beyond its field. A link you add here is a link you've noticed.</p>`;
@@ -395,7 +396,7 @@ const tkey=t=>t.replace(/^[^A-Za-z0-9]+/,'').replace(/^(the|a|an)\s+/i,'').repla
 const LS={sort:'order',f:'',t:'',free:false,key:false,q:''};
 try{Object.assign(LS,JSON.parse(localStorage.getItem('cmap:list')||'{}'))}catch(e){}
 function rows(){let r=nodes.filter(n=>n.r!=='hub');
-  if(LS.q)r=r.filter(n=>(n.t+' '+n.c).toLowerCase().includes(LS.q));if(LS.f)r=r.filter(n=>n.f===LS.f);if(LS.t)r=r.filter(n=>n.ty===LS.t);if(LS.free)r=r.filter(n=>n.free);if(LS.key)r=r.filter(n=>n.r==='keystone');
+  if(LS.q)r=r.filter(n=>(n.t+' '+n.c+(n.o?' '+n.o.map(o=>o[0]).join(' '):'')).toLowerCase().includes(LS.q));if(LS.f)r=r.filter(n=>n.f===LS.f);if(LS.t)r=r.filter(n=>n.ty===LS.t);if(LS.free)r=r.filter(n=>n.free);if(LS.key)r=r.filter(n=>n.r==='keystone');
   const fo=Object.fromEntries(D.fields.map((f,i)=>[f.id,i])),go={queue:0,feeds:1,shelf:2},ord=n=>(go[n.g]??3)*1e4+(n.n||9999),by=(f)=>(a,b)=>f(a)<f(b)?-1:f(a)>f(b)?1:ord(a)-ord(b);
   const S={order:by(ord),title:by(n=>tkey(n.t)),titleZ:(a,b)=>tkey(b.t).localeCompare(tkey(a.t)),author:by(n=>surname(n.c)),free:by(n=>n.free?0:1),key:by(n=>n.r==='keystone'?0:n.r==='chain'?1:2),links:(a,b)=>b.deg-a.deg||ord(a)-ord(b),field:by(n=>fo[n.f]),type:by(n=>n.ty),short:by(n=>SIZE[n.sz]||9),long:by(n=>-(SIZE[n.sz]||0))};
   return r.sort(S[LS.sort]||S.order)}

@@ -26,6 +26,7 @@ for i in items:
     if i.get('n'): n['n'] = i['n']
     if li.get('free'): n['free'] = 1
     if i.get('added'): n['ad'] = i['added']
+    if li.get('original'): n['o'] = [[o['text'], o['url']] for o in li['original']]
     if k in M['keystones']: n['r'] = 'keystone'; n['why'] = M['keystones'][k]
     nodes.append(n); by[k] = n
 edges, gone, home = [], [k for k in M['keystones'] if k not in by], set()

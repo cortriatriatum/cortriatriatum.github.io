@@ -3,8 +3,9 @@
 
     python3 tools/consumption/build_links.py
 
-Run by update.py after any edit to the list. It reads _data/consumption.yml and two hand-checked files beside this script:
+Run by update.py after any edit to the list. It reads _data/consumption.yml and the hand-checked files beside this script:
   verified_links.json  direct links checked by fetching each page (title matched), with a free flag
+  originals.json       where to find each original work credited on the list ("original" in consumption.yml)
   paper_links.json     DOI / PMID / PMCID for each paper, matched in Crossref and PubMed and checked by hand
 Everything else gets a search link built from the title (Open Library, IMDb, JustWatch, YouTube, Steam),
 which can't point at the wrong page. Public-domain books also get a Project Gutenberg search.
@@ -24,7 +25,7 @@ def load(name, default):
 items = yaml.safe_load(open(os.path.join(ROOT, '_data', 'consumption.yml'), encoding='utf-8'))
 verified = {k: v for k, v in load('verified_links.json', {}).items() if not k.startswith('_')}
 papers = load('paper_links.json', {})
-ways = load('ways.json', {})  # {"title | creator": [label, url]}: a clearer way in to a hard original, listed last
+originals = load('originals.json', {})  # {"Title, Creator": url}: the source work credited under an entry that explains it better
 isbns = load('isbns.json', {})
 
 # Books whose text is public domain in the US and which Project Gutenberg carries (title as on the list).
@@ -99,16 +100,16 @@ for i in items:
             links.append(['Watch free' if ty != 'Music' else 'Listen on YouTube', 'https://www.youtube.com/results?search_query=' + q((clean_title(t) + ' ' + clean_creator(c)).strip()), True]); free = True
     elif ty == 'Game':
         if not v: links.append(['Steam', 'https://store.steampowered.com/search/?term=' + q(t), False])
-    if not links:
+    if not links and ty != 'Taste':
         links.append(search(t, c)); stats['search_only'] += 1
-    if key in ways: links.append(ways[key] + [False])
     base = slug(bare(clean_title(t)) + ('-' + clean_creator(c).split('&')[0].split(',')[0] if c and ty not in SCREEN else '')) or 'item'
     s = base; n = 2
     while s in seen: s = '%s-%d' % (base, n); n += 1
     seen[s] = 1
     stats['free'] += free
-    direct = [l[1] for l in links if not l[0].startswith('Explainer') and l[0] not in ('Search', 'Open Library', 'Where to watch', 'Trailer', 'Steam') and 'search' not in l[1] and '/find/' not in l[1] and 'results?' not in l[1]]
+    direct = [l[1] for l in links if l[0] not in ('Search', 'Open Library', 'Where to watch', 'Trailer', 'Steam') and 'search' not in l[1] and '/find/' not in l[1] and 'results?' not in l[1]]
     out[key] = {'id': s, 'free': free, 'canonical': direct[0] if direct else None, 'links': [dict(zip(['label', 'url', 'free', 'rel'], l)) for l in links]}
+    if i.get('original'): out[key]['original'] = [{'text': o, 'url': originals.get(o)} for o in i['original']]
 
 out['_meta']['paid'] = stats['paid']
 with open(os.path.join(ROOT, '_data', 'consumption_links.yml'), 'w', encoding='utf-8') as f:
