@@ -46,6 +46,8 @@ PUBLIC_DOMAIN = {
     "The Varieties of Religious Experience", "Confessions", "The Worst Journey in the World", "Three Men in a Boat", "Right Ho, Jeeves",
     "Pride and Prejudice", "Mrs Dalloway", "Siddhartha", "Leaves of Grass", "The Enchiridion",
 }
+# Poems old enough to be free to read anywhere.
+OLD_POEMS = ['Ozymandias', 'The Road Not Taken', 'Dulce et Decorum Est', 'Sonnet 73', 'To Autumn', 'After great pain', 'The Love Song', 'The Second Coming']
 BOOKISH = {'Book', 'Graphic novel'}
 # Copyrighted stories and essays that live in books: point to the book, not to unlicensed copies.
 IN_BOOKS = {'"The Hedgehog and the Fox"', '"The Last Question"', '"Harrison Bergeron"', '"The Ones Who Walk Away from Omelas"', '"The Two Cultures"'}
@@ -98,9 +100,17 @@ for i in items:
     elif ty in WATCH or (ty in ('Lectures', 'Lecture') and i.get('mode') == 'Watch') or ty == 'Music' or (ty == 'Clip'):
         if not v:
             links.append(['Watch free' if ty != 'Music' else 'Listen on YouTube', 'https://www.youtube.com/results?search_query=' + q((clean_title(t) + ' ' + clean_creator(c)).strip()), True]); free = True
+    elif ty == 'Poem':
+        if not v:
+            pd = any(clean_title(t).startswith(x) for x in OLD_POEMS)
+            links.append(['Poetry Foundation', 'https://www.poetryfoundation.org/search?query=' + q(clean_title(t)), pd]); free = pd
+    elif ty in ('Artwork', 'Building') and i.get('mode') == 'Watch':
+        links.append(['See it', 'https://artsandculture.google.com/search?q=' + q(clean_title(t) + ' ' + (clean_creator(c) if ty == 'Artwork' else '')), True]); free = True
+    elif ty in ('Comedy', 'Dance'):
+        links.append(['Where to watch', 'https://www.justwatch.com/us/search?q=' + q(clean_title(t) + ' ' + clean_creator(c)), False])
     elif ty == 'Game':
         if not v: links.append(['Steam', 'https://store.steampowered.com/search/?term=' + q(t), False])
-    if not links and ty != 'Taste':
+    if not links and ty not in ('Taste', 'Make', 'Building'):
         links.append(search(t, c)); stats['search_only'] += 1
     base = slug(bare(clean_title(t)) + ('-' + clean_creator(c).split('&')[0].split(',')[0] if c and ty not in SCREEN else '')) or 'item'
     s = base; n = 2

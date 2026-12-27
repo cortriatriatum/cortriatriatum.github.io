@@ -30,6 +30,14 @@ I, Rose, and A Price Is a Signal Wrapped Up in an Incentive | Alex Tabarrok, Mar
     url: https://www.econlib.org/library/Essays/hykKnw.html
   - text: I, Pencil, Leonard E. Read (1958)
     url: https://fee.org/resources/i-pencil/
+Spiegel im Spiegel | Arvo Pärt (1978):
+  id: spiegel-im-spiegel-arvo-part
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Spiegel+im+Spiegel+Arvo+P%C3%A4rt
+    free: true
 Exponential Growth and Epidemics | 3Blue1Brown (2020):
   id: exponential-growth-and-epidemics-3blue1brown
   free: true
@@ -57,6 +65,14 @@ A Rulebook for Arguments | Anthony Weston:
   - label: Open Library
     url: https://openlibrary.org/search?q=A+Rulebook+for+Arguments&author=Anthony+Weston
     free: false
+'"The Power of Patience" | Jennifer L. Roberts (Harvard Magazine, 2013)':
+  id: the-power-of-patience-jennifer-l-roberts
+  free: true
+  canonical: https://www.harvardmagazine.com/2013/10/the-power-of-patience
+  links:
+  - label: Read free
+    url: https://www.harvardmagazine.com/2013/10/the-power-of-patience
+    free: true
 '"How to Disagree" | Paul Graham (2008)':
   id: how-to-disagree-paul-graham
   free: true
@@ -84,6 +100,14 @@ A Rulebook for Arguments | Anthony Weston:
   original:
   - text: The Method of Multiple Working Hypotheses, T.C. Chamberlin (1890)
     url: https://doi.org/10.1126/science.ns-15.366.92
+Those Winter Sundays | Robert Hayden (1962):
+  id: those-winter-sundays-robert-hayden
+  free: true
+  canonical: https://www.poetryfoundation.org/poems/46461/those-winter-sundays
+  links:
+  - label: Read free
+    url: https://www.poetryfoundation.org/poems/46461/those-winter-sundays
+    free: true
 '"On Being the Right Size" | J.B.S. Haldane (1926)':
   id: on-being-the-right-size-j-b-s-haldane
   free: false
@@ -108,6 +132,20 @@ Thinking in Systems | Donella Meadows:
   - label: Read free (Econlib)
     url: https://www.econlib.org/library/Bastiat/basEss1.html
     free: true
+'Rear Window (1954) | ':
+  id: rear-window
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Rear+Window+1954
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Rear+Window
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Rear+Window+1954+trailer
+    free: false
 Fun to Imagine | Richard Feynman (BBC, 1983):
   id: fun-to-imagine-richard-feynman
   free: true
@@ -137,6 +175,14 @@ What Does It All Mean? | Thomas Nagel:
   - label: Open Library
     url: https://openlibrary.org/search?q=What+Does+It+All+Mean%3F&author=Thomas+Nagel
     free: false
+'"The Lottery" | Shirley Jackson (1948)':
+  id: the-lottery-shirley-jackson
+  free: false
+  canonical: null
+  links:
+  - label: Search
+    url: https://duckduckgo.com/?q=The+Lottery+Shirley+Jackson
+    free: false
 Vision and Art | Margaret Livingstone:
   id: vision-and-art-margaret-livingstone
   free: false
@@ -161,6 +207,14 @@ Calling Bullshit | Carl T. Bergstrom & Jevin D. West:
   - label: Search
     url: https://duckduckgo.com/?q=Survivorship+Bias+David+McRaney
     free: false
+The triangle test | three cups, two the same, tasted blind:
+  id: the-triangle-test-three-cups
+  free: true
+  canonical: https://www.bjcp.org/?p=2707
+  links:
+  - label: How to run one
+    url: https://www.bjcp.org/?p=2707
+    free: true
 Simpson's Paradox | MinutePhysics (2017):
   id: simpson-s-paradox-minutephysics
   free: true
@@ -201,6 +255,14 @@ The Rules for Rulers | CGP Grey (2016):
   original:
   - text: The Dictator's Handbook, Bruce Bueno de Mesquita & Alastair Smith (2011)
     url: https://openlibrary.org/search?q=The+Dictator+s+Handbook
+West End Blues | Louis Armstrong & His Hot Five (1928):
+  id: west-end-blues-louis-armstrong
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=West+End+Blues+Louis+Armstrong+%26+His+Hot+Five
+    free: true
 Getting to Yes | Roger Fisher, William Ury & Bruce Patton:
   id: getting-to-yes-roger-fisher
   free: false
@@ -236,6 +298,14 @@ Testing Treatments | Imogen Evans, Hazel Thornton, Iain Chalmers & Paul Glasziou
     url: https://pubmed.ncbi.nlm.nih.gov/2899772/
   - text: 'Evidence Based Medicine: What It Is and What It Isn''t, David L. Sackett et al. (BMJ, 1996)'
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2349778/
+The Harvesters | Pieter Bruegel the Elder (1565):
+  id: the-harvesters-pieter-bruegel-the-elder
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=The+Harvesters+Pieter+Bruegel+the+Elder
+    free: true
 The Scout Mindset | Julia Galef:
   id: the-scout-mindset-julia-galef
   free: false
@@ -262,6 +332,14 @@ Code | Charles Petzold:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Code&author=Charles+Petzold
+    free: false
+Live in Concert | Richard Pryor (1979):
+  id: live-in-concert-richard-pryor
+  free: false
+  canonical: null
+  links:
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Live+in+Concert+Richard+Pryor
     free: false
 Justice | Michael J. Sandel (Harvard):
   id: justice-michael-j-sandel
@@ -299,6 +377,14 @@ The jelly bean test | two minutes, nose pinched, then let go:
   original:
   - text: '''Taste-Smell Confusions'' and the Duality of the Olfactory Sense, Paul Rozin (1982)'
     url: https://pubmed.ncbi.nlm.nih.gov/7110896/
+We Real Cool | Gwendolyn Brooks (1959):
+  id: we-real-cool-gwendolyn-brooks
+  free: false
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=We+Real+Cool
+    free: false
 The Power of the Pentatonic Scale | Bobby McFerrin (World Science Festival, 2009):
   id: the-power-of-the-pentatonic-scale-bobby-mcferrin
   free: true
@@ -326,6 +412,14 @@ Parable of the Polygons | Vi Hart & Nicky Case (2014):
   - label: Search
     url: https://duckduckgo.com/?q=Putting+Time+in+Perspective+Tim+Urban
     free: false
+Zombie | Fela Kuti & Africa 70 (1976):
+  id: zombie-fela-kuti
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Zombie+Fela+Kuti+%26+Africa+70
+    free: true
 '"The Tail End" | Tim Urban (Wait But Why, 2015)':
   id: the-tail-end-tim-urban
   free: false
@@ -350,6 +444,20 @@ The Ingenious Design of the Aluminum Beverage Can | Bill Hammack, engineerguy (2
   - label: Watch free
     url: https://www.youtube.com/results?search_query=The+Ingenious+Design+of+the+Aluminum+Beverage+Can+Bill+Hammack%2C+engineerguy
     free: true
+'Rashomon (1950) | ':
+  id: rashomon
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Rashomon+1950
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Rashomon
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Rashomon+1950+trailer
+    free: false
 P vs. NP and the Computational Complexity Zoo | hackerdashery (2014):
   id: p-vs-np-and-the-computational-complexity-zoo-hackerdashery
   free: true
@@ -382,6 +490,17 @@ P vs. NP and the Computational Complexity Zoo | hackerdashery (2014):
     url: https://doi.org/10.1177/1529100612453266
   - text: Test-Enhanced Learning, Henry L. Roediger III & Jeffrey D. Karpicke (Psychological Science, 2006)
     url: https://doi.org/10.1111/j.1467-9280.2006.01693.x
+The Metamorphosis | Franz Kafka:
+  id: the-metamorphosis-franz-kafka
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=The+Metamorphosis+Franz+Kafka
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Metamorphosis&author=Franz+Kafka
+    free: false
 '"Politics and the English Language" | George Orwell (1946)':
   id: politics-and-the-english-language-george-orwell
   free: true
@@ -406,6 +525,11 @@ P vs. NP and the Computational Complexity Zoo | hackerdashery (2014):
   - label: Search
     url: https://duckduckgo.com/?q=A+Visual+Guide+to+Simple%2C+Compound+and+Continuous+Interest+Rates+Kalid+Azad
     free: false
+Salt one pot, five times | a plain soup or beans, tasted after every pinch:
+  id: salt-one-pot-five-times-a-plain-soup-or-beans
+  free: false
+  canonical: null
+  links: []
 The Red Bead Experiment | W. Edwards Deming:
   id: the-red-bead-experiment-w-edwards-deming
   free: true
@@ -433,6 +557,14 @@ You've (Likely) Been Playing the Game of Life Wrong | Veritasium (2025):
   - label: Read free (arXiv)
     url: https://arxiv.org/abs/1701.01427
     free: true
+'Papers, Please | ':
+  id: papers-please
+  free: false
+  canonical: null
+  links:
+  - label: Steam
+    url: https://store.steampowered.com/search/?term=Papers%2C+Please
+    free: false
 '"Six Degrees of Lois Weisberg" | Malcolm Gladwell (The New Yorker, 1999)':
   id: six-degrees-of-lois-weisberg-malcolm-gladwell
   free: false
@@ -460,6 +592,14 @@ You've (Likely) Been Playing the Game of Life Wrong | Veritasium (2025):
   - label: DOI
     url: https://doi.org/10.2307/2009958
     free: false
+Young Woman with a Water Pitcher | Johannes Vermeer (about 1662):
+  id: young-woman-with-a-water-pitcher-johannes-vermeer
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Young+Woman+with+a+Water+Pitcher+Johannes+Vermeer
+    free: true
 '"What Is It Like to Be a Bat?" | Thomas Nagel (1974)':
   id: what-is-it-like-to-be-a-bat-thomas-nagel
   free: false
@@ -486,6 +626,14 @@ The Bad Show | Radiolab (2012):
   links:
   - label: Read free
     url: https://fs.blog/great-talks/psychology-human-misjudgment/
+    free: true
+Buena Vista Social Club | Buena Vista Social Club (1997):
+  id: buena-vista-social-club-buena-vista-social-club
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Buena+Vista+Social+Club+Buena+Vista+Social+Club
     free: true
 Hacker Laws | Dave Kerr and contributors (a page on GitHub):
   id: hacker-laws-dave-kerr-and-contributors
@@ -525,6 +673,14 @@ Is Most Published Research Wrong? | Veritasium (2016):
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1182327/
   - text: Estimating the Reproducibility of Psychological Science, Open Science Collaboration (Science, 2015)
     url: https://pubmed.ncbi.nlm.nih.gov/26315443/
+Ozymandias | Percy Bysshe Shelley (1818):
+  id: ozymandias-percy-bysshe-shelley
+  free: true
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=Ozymandias
+    free: true
 Ways of Seeing (1972) | John Berger, BBC:
   id: ways-of-seeing
   free: false
@@ -558,6 +714,20 @@ The Accounting Game | Darrell Mullis & Judith Orloff:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Accounting+Game&author=Darrell+Mullis+
     free: false
+'Bicycle Thieves (1948) | ':
+  id: bicycle-thieves
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Bicycle+Thieves+1948
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Bicycle+Thieves
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Bicycle+Thieves+1948+trailer
+    free: false
 How to Solve It | George Pólya:
   id: how-to-solve-it-george-polya
   free: false
@@ -590,6 +760,14 @@ Neural Networks (video series) | 3Blue1Brown:
     url: https://arxiv.org/abs/1706.03762
   - text: Learning Representations by Back-propagating Errors, David E. Rumelhart, Geoffrey E. Hinton & Ronald J. Williams (Nature, 1986)
     url: https://doi.org/10.1038/323533a0
+The Things They Carried | Tim O'Brien:
+  id: the-things-they-carried-tim-o-brien
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Things+They+Carried&author=Tim+O%27Brien
+    free: false
 The Character of Physical Law (Messenger Lectures, 1964) | Richard P. Feynman:
   id: the-character-of-physical-law-messenger-lectures-1964-richard-p-feynma
   free: true
@@ -624,6 +802,14 @@ Meltdown | Chris Clearfield & András Tilcsik:
     url: https://openlibrary.org/search?q=Normal+Accidents&author=Charles+Perrow
   - text: Managing the Risks of Organizational Accidents, James Reason
     url: https://openlibrary.org/search?q=Managing+the+Risks+of+Organizational+Accidents&author=James+Reason
+Kind of Blue | Miles Davis (1959):
+  id: kind-of-blue-miles-davis
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Kind+of+Blue+Miles+Davis
+    free: true
 Never Split the Difference | Chris Voss & Tahl Raz:
   id: never-split-the-difference-chris-voss
   free: false
@@ -651,6 +837,14 @@ The Beak of the Finch | Jonathan Weiner:
   original:
   - text: On the Origin of Species, Charles Darwin
     url: https://www.gutenberg.org/ebooks/search/?query=On+the+Origin+of+Species+Charles+Darwin
+Under the Wave off Kanagawa | Katsushika Hokusai (about 1831):
+  id: under-the-wave-off-kanagawa-katsushika-hokusai
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Under+the+Wave+off+Kanagawa+Katsushika+Hokusai
+    free: true
 Writing Advice at NYU | Trey Parker & Matt Stone (2011):
   id: writing-advice-at-nyu-trey-parker
   free: true
@@ -675,6 +869,11 @@ Ask Culture Meets Guess Culture | tangerine, Andrea Donderi (a comment on Ask Me
   - label: Search
     url: https://duckduckgo.com/?q=Ask+Culture+Meets+Guess+Culture+tangerine%2C+Andrea+Donderi
     free: false
+Draw your hand without looking at the paper | Kimon Nicolaïdes, The Natural Way to Draw (1941):
+  id: draw-your-hand-without-looking-at-the-paper-kimon-nicolaides
+  free: false
+  canonical: null
+  links: []
 '"My Friend Just Died. I Don''t Know What to Do." | GSnow (a comment on Reddit, 2011)':
   id: my-friend-just-died-i-don-t-know-what-to-do-gsnow
   free: true
@@ -705,6 +904,14 @@ Comparative Advantage | Marginal Revolution University:
   original:
   - text: On the Principles of Political Economy and Taxation, David Ricardo (1817)
     url: https://openlibrary.org/search?q=On+the+Principles+of+Political+Economy+and+Taxation
+The Road Not Taken | Robert Frost (1915):
+  id: the-road-not-taken-robert-frost
+  free: true
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=The+Road+Not+Taken
+    free: true
 How an Infinite Hotel Ran Out of Room | Veritasium (2021):
   id: how-an-infinite-hotel-ran-out-of-room-veritasium
   free: true
@@ -729,6 +936,14 @@ The Trouble with Transporters | CGP Grey (2016):
   - label: Watch free
     url: https://www.youtube.com/results?search_query=Linear+Perspective%3A+Brunelleschi%27s+Experiment+Smarthistory
     free: true
+The Well-Tempered Clavier | Johann Sebastian Bach:
+  id: the-well-tempered-clavier-johann-sebastian-bach
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=The+Well-Tempered+Clavier+Johann+Sebastian+Bach
+    free: true
 Hitchcock Explains the Kuleshov Effect | Alfred Hitchcock (1964):
   id: hitchcock-explains-the-kuleshov-effect-alfred-hitchcock
   free: true
@@ -752,6 +967,14 @@ An Introduction to Externalities | Marginal Revolution University:
   links:
   - label: Read free (SEC filing)
     url: https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm
+    free: true
+Judith Beheading Holofernes | Artemisia Gentileschi (about 1620):
+  id: judith-beheading-holofernes-artemisia-gentileschi
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Judith+Beheading+Holofernes+Artemisia+Gentileschi
     free: true
 This Equation Will Change How You See the World | Veritasium (2020):
   id: this-equation-will-change-how-you-see-the-world-veritasium
@@ -780,6 +1003,20 @@ This Equation Will Change How You See the World | Veritasium (2020):
   - label: Search
     url: https://duckduckgo.com/?q=How+to+Read+a+Poem+Edward+Hirsch
     free: false
+'Citizen Kane (1941) | ':
+  id: citizen-kane
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Citizen+Kane+1941
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Citizen+Kane
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Citizen+Kane+1941+trailer
+    free: false
 Dashi three ways | kelp, bonito, then the two together:
   id: dashi-three-ways-kelp
   free: false
@@ -805,6 +1042,14 @@ This Is Water | David Foster Wallace (Kenyon College, 2005):
   links:
   - label: Search
     url: https://duckduckgo.com/?q=This+Is+Water+David+Foster+Wallace
+    free: false
+Nanette | Hannah Gadsby (2018):
+  id: nanette-hannah-gadsby
+  free: false
+  canonical: null
+  links:
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Nanette+Hannah+Gadsby
     free: false
 '"Strategic Decisions: When Can You Trust Your Gut?" | Daniel Kahneman & Gary Klein (McKinsey Quarterly, 2010)':
   id: strategic-decisions-when-can-you-trust-your-gut-daniel-kahneman
@@ -838,6 +1083,14 @@ This Is Water | David Foster Wallace (Kenyon College, 2005):
     url: https://pubmed.ncbi.nlm.nih.gov/17756331/
   - text: Governing the Commons, Elinor Ostrom
     url: https://openlibrary.org/search?q=Governing+the+Commons&author=Elinor+Ostrom
+Things Fall Apart | Chinua Achebe:
+  id: things-fall-apart-chinua-achebe
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Things+Fall+Apart&author=Chinua+Achebe
+    free: false
 '"Meditations on Moloch" | Scott Alexander (2014)':
   id: meditations-on-moloch-scott-alexander
   free: true
@@ -871,6 +1124,14 @@ All Minus One | John Stuart Mill, edited by Richard Reeves & Jonathan Haidt:
   original:
   - text: Seeing Like a State, James C. Scott
     url: https://openlibrary.org/search?q=Seeing+Like+a+State&author=James+C.+Scott
+Little Girl Blue | Nina Simone (1959):
+  id: little-girl-blue-nina-simone
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Little+Girl+Blue+Nina+Simone
+    free: true
 '"The Arithmetic of Active Management" | William F. Sharpe (Financial Analysts Journal, 1991)':
   id: the-arithmetic-of-active-management-william-f-sharpe
   free: false
@@ -901,6 +1162,14 @@ All Minus One | John Stuart Mill, edited by Richard Reeves & Jonathan Haidt:
   - label: DOI
     url: https://doi.org/10.1038/nrd3681
     free: false
+Musée des Beaux Arts | W.H. Auden (1938):
+  id: musee-des-beaux-arts-w-h-auden
+  free: false
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=Mus%C3%A9e+des+Beaux+Arts
+    free: false
 '"The Most Misunderstood Concept in Physics" | Veritasium (2023)':
   id: the-most-misunderstood-concept-in-physics-veritasium
   free: true
@@ -928,6 +1197,11 @@ All Minus One | John Stuart Mill, edited by Richard Reeves & Jonathan Haidt:
   original:
   - text: The Protection of Information in Computer Systems, Jerome H. Saltzer & Michael D. Schroeder (Proceedings of the IEEE, 1975)
     url: https://doi.org/10.1109/PROC.1975.9939
+Five acids | one pot of beans; lemon, lime, rice vinegar, wine vinegar, sherry vinegar:
+  id: five-acids-one-pot-of-beans-lemon
+  free: false
+  canonical: null
+  links: []
 '"Famine, Affluence, and Morality" | Peter Singer (1972)':
   id: famine-affluence-and-morality-peter-singer
   free: false
@@ -955,6 +1229,14 @@ Children of the Magenta | 99% Invisible, ep. 170 (2015):
   original:
   - text: Ironies of Automation, Lisanne Bainbridge (Automatica, 1983)
     url: https://doi.org/10.1016/0005-1098(83)90046-8
+Migrant Mother | Dorothea Lange (1936):
+  id: migrant-mother-dorothea-lange
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Migrant+Mother+Dorothea+Lange
+    free: true
 The Wisdom and/or Madness of Crowds | Nicky Case (2018):
   id: the-wisdom-and-or-madness-of-crowds-nicky-case
   free: true
@@ -982,6 +1264,34 @@ Solving Wordle Using Information Theory | 3Blue1Brown (2022):
   original:
   - text: A Mathematical Theory of Communication, Claude E. Shannon (1948)
     url: https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+'Keeping Score: Stravinsky''s Rite of Spring | Michael Tilson Thomas & the San Francisco Symphony':
+  id: keeping-score-stravinsky-s-rite-of-spring
+  free: false
+  canonical: https://michaeltilsonthomas.com/keeping-score/
+  links:
+  - label: Watch
+    url: https://michaeltilsonthomas.com/keeping-score/
+    free: false
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Keeping+Score%3A+Stravinsky%27s+Rite+of+Spring
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Keeping+Score%3A+Stravinsky%27s+Rite+of+Spring
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Keeping+Score%3A+Stravinsky%27s+Rite+of+Spring++trailer
+    free: false
+  original:
+  - text: The Rite of Spring, Igor Stravinsky
+    url: https://www.youtube.com/results?search_query=The+Rite+of+Spring+Igor+Stravinsky
+The Rite of Spring | Igor Stravinsky:
+  id: the-rite-of-spring-igor-stravinsky
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=The+Rite+of+Spring+Igor+Stravinsky
+    free: true
 Math's Fundamental Flaw | Veritasium (2021):
   id: math-s-fundamental-flaw-veritasium
   free: true
@@ -1014,6 +1324,20 @@ The Two Philosophies of Wittgenstein | Bryan Magee & Anthony Quinton (BBC, 1978)
     url: https://openlibrary.org/search?q=Philosophical+Investigations&author=Ludwig+Wittgenstein
   - text: Tractatus Logico-Philosophicus, Ludwig Wittgenstein
     url: https://openlibrary.org/search?q=Tractatus+Logico-Philosophicus&author=Ludwig+Wittgenstein
+'Do the Right Thing (1989) | ':
+  id: do-the-right-thing
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Do+the+Right+Thing+1989
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Do+the+Right+Thing
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Do+the+Right+Thing+1989+trailer
+    free: false
 The Federalist Papers | Hamilton, Madison & Jay:
   id: the-federalist-papers-hamilton
   free: true
@@ -1046,6 +1370,14 @@ NUMMI | This American Life, ep. 403 (2010):
   - label: Watch free
     url: https://www.youtube.com/results?search_query=How+to+Speak+Patrick+Winston
     free: true
+Stories of Your Life and Others | Ted Chiang:
+  id: stories-of-your-life-and-others-ted-chiang
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Stories+of+Your+Life+and+Others&author=Ted+Chiang
+    free: false
 An Enquiry Concerning Human Understanding | David Hume, in Jonathan Bennett's modern English:
   id: an-enquiry-concerning-human-understanding-david-hume
   free: true
@@ -1075,6 +1407,14 @@ The Visual Display of Quantitative Information | Edward Tufte:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Visual+Display+of+Quantitative+Information&author=Edward+Tufte
+    free: false
+One Art | Elizabeth Bishop (1976):
+  id: one-art-elizabeth-bishop
+  free: false
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=One+Art
     free: false
 Meditations | Marcus Aurelius, trans. Gregory Hays:
   id: meditations-marcus-aurelius-gregory-hays
@@ -1109,6 +1449,14 @@ Animal Farm | George Orwell:
   - label: Trailer
     url: https://www.youtube.com/results?search_query=12+Angry+Men+1957+trailer
     free: false
+The Marriage of Figaro | Wolfgang Amadeus Mozart (1786):
+  id: the-marriage-of-figaro-wolfgang-amadeus-mozart
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=The+Marriage+of+Figaro+Wolfgang+Amadeus+Mozart
+    free: true
 The Mom Test | Rob Fitzpatrick:
   id: the-mom-test-rob-fitzpatrick
   free: false
@@ -1144,6 +1492,14 @@ The Discovery of Global Warming | Spencer R. Weart:
     url: https://doi.org/10.1080/14786449608620846
   - text: Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity, Syukuro Manabe & Richard T. Wetherald (J. Atmos. Sci., 1967)
     url: https://doi.org/10.1175/1520-0469(1967)024<0241:TEOTAW>2.0.CO;2
+Las Meninas | Diego Velázquez (1656):
+  id: las-meninas-diego-velazquez
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Las+Meninas+Diego+Vel%C3%A1zquez
+    free: true
 'A Separation (2011) | ':
   id: a-separation
   free: false
@@ -1186,6 +1542,11 @@ Interaction of Color | Josef Albers:
   original:
   - text: Symphony No. 3 (Eroica), Ludwig van Beethoven
     url: https://www.youtube.com/results?search_query=Symphony+No.+3+%28Eroica%29+Ludwig+van+Beethoven
+Sharpen a kitchen knife by hand | whetstone, coin-width angle, newspaper to test:
+  id: sharpen-a-kitchen-knife-by-hand-whetstone
+  free: false
+  canonical: null
+  links: []
 How Buildings Learn (1997) | Stewart Brand, BBC:
   id: how-buildings-learn
   free: false
@@ -1218,6 +1579,14 @@ The Death and Life of Great American Cities | Jane Jacobs:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Death+and+Life+of+Great+American+Cities&author=Jane+Jacobs
+    free: false
+Outer Wilds | Mobius Digital (2019):
+  id: outer-wilds-mobius-digital
+  free: false
+  canonical: null
+  links:
+  - label: Steam
+    url: https://store.steampowered.com/search/?term=Outer+Wilds
     free: false
 What Is This Thing Called Science? | A.F. Chalmers:
   id: what-is-this-thing-called-science-a-f-chalmers
@@ -1252,6 +1621,20 @@ The Systems Bible (Systemantics) | John Gall:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Systems+Bible+%28Systemantics%29&author=John+Gall
     free: false
+'Tokyo Story (1953) | ':
+  id: tokyo-story
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Tokyo+Story+1953
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Tokyo+Story
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Tokyo+Story+1953+trailer
+    free: false
 How Big Things Get Done | Bent Flyvbjerg & Dan Gardner:
   id: how-big-things-get-done-bent-flyvbjerg
   free: false
@@ -1281,6 +1664,17 @@ Atomic Habits | James Clear:
     url: https://doi.org/10.1016/s0065-2601(06)38002-1
   - text: 'How Are Habits Formed: Modelling Habit Formation in the Real World, Phillippa Lally et al. (EJSP, 2010)'
     url: https://doi.org/10.1002/ejsp.674
+Pride and Prejudice | Jane Austen:
+  id: pride-and-prejudice-jane-austen
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=Pride+and+Prejudice+Jane+Austen
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Pride+and+Prejudice&author=Jane+Austen
+    free: false
 Peak | Anders Ericsson & Robert Pool:
   id: peak-anders-ericsson
   free: false
@@ -1305,6 +1699,14 @@ Why We Sleep | Matthew Walker:
   - label: Open Library
     url: https://openlibrary.org/search?q=Why+We+Sleep&author=Matthew+Walker
     free: false
+Symphony No. 3 (Eroica) | Ludwig van Beethoven:
+  id: symphony-no-3-eroica-ludwig-van-beethoven
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Symphony+No.+3+%28Eroica%29+Ludwig+van+Beethoven
+    free: true
 Exercised | Daniel E. Lieberman:
   id: exercised-daniel-e-lieberman
   free: false
@@ -1334,6 +1736,14 @@ Difficult Conversations | Douglas Stone, Bruce Patton & Sheila Heen:
   - label: Open Library
     url: https://openlibrary.org/search?q=Difficult+Conversations&author=Douglas+Stone
     free: false
+Harlem | Langston Hughes (1951):
+  id: harlem-langston-hughes
+  free: false
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=Harlem
+    free: false
 Influence | Robert B. Cialdini:
   id: influence-robert-b-cialdini
   free: false
@@ -1358,6 +1768,14 @@ The Righteous Mind | Jonathan Haidt:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Righteous+Mind&author=Jonathan+Haidt
     free: false
+Vietnam Veterans Memorial | Maya Lin (1982):
+  id: vietnam-veterans-memorial-maya-lin
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Vietnam+Veterans+Memorial+
+    free: true
 Being Mortal | Atul Gawande:
   id: being-mortal-atul-gawande
   free: false
@@ -1381,6 +1799,14 @@ Eichmann in Jerusalem | Hannah Arendt:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Eichmann+in+Jerusalem&author=Hannah+Arendt
+    free: false
+Revelations | Alvin Ailey American Dance Theater (1960):
+  id: revelations-alvin-ailey-american-dance-theater
+  free: false
+  canonical: null
+  links:
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Revelations+Alvin+Ailey+American+Dance+Theater
     free: false
 King Leopold's Ghost | Adam Hochschild:
   id: king-leopold-s-ghost-adam-hochschild
@@ -1409,6 +1835,14 @@ The World's Religions | Huston Smith:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+World%27s+Religions&author=Huston+Smith
     free: false
+Enta Omri | Umm Kulthum & Mohammed Abdel Wahab (1964):
+  id: enta-omri-umm-kulthum
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Enta+Omri+Umm+Kulthum+%26+Mohammed+Abdel+Wahab
+    free: true
 The Innovator's Dilemma | Clayton M. Christensen:
   id: the-innovator-s-dilemma-clayton-m-christensen
   free: false
@@ -1433,6 +1867,11 @@ Just Mercy | Bryan Stevenson:
   - label: Open Library
     url: https://openlibrary.org/search?q=Just+Mercy&author=Bryan+Stevenson
     free: false
+Sing a round | two friends and any round you all know:
+  id: sing-a-round-two-friends-and-any-round-you-all-know
+  free: false
+  canonical: null
+  links: []
 The Mystery of Capital | Hernando de Soto:
   id: the-mystery-of-capital-hernando-de-soto
   free: false
@@ -1457,6 +1896,20 @@ Good Strategy Bad Strategy | Richard Rumelt:
   - label: Open Library
     url: https://openlibrary.org/search?q=Good+Strategy+Bad+Strategy&author=Richard+Rumelt
     free: false
+'In the Mood for Love (2000) | ':
+  id: in-the-mood-for-love
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=In+the+Mood+for+Love+2000
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=In+the+Mood+for+Love
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=In+the+Mood+for+Love+2000+trailer
+    free: false
 High Output Management | Andrew S. Grove:
   id: high-output-management-andrew-s-grove
   free: false
@@ -1480,6 +1933,14 @@ The Design of Everyday Things | Don Norman:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Structures%3A+Or+Why+Things+Don%27t+Fall+Down&author=J.E.+Gordon
+    free: false
+Beloved | Toni Morrison:
+  id: beloved-toni-morrison
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Beloved&author=Toni+Morrison
     free: false
 Cosmos | Carl Sagan:
   id: cosmos-carl-sagan
@@ -1511,6 +1972,14 @@ The Wizard and the Prophet | Charles C. Mann:
   original:
   - text: An Essay on the Principle of Population, Thomas Robert Malthus
     url: https://www.gutenberg.org/ebooks/search/?query=An+Essay+on+the+Principle+of+Population+Thomas+Robert+Malthus
+Dulce et Decorum Est | Wilfred Owen (1920):
+  id: dulce-et-decorum-est-wilfred-owen
+  free: true
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=Dulce+et+Decorum+Est
+    free: true
 The Ghost Map | Steven Johnson:
   id: the-ghost-map-steven-johnson
   free: false
@@ -1541,6 +2010,11 @@ Human Compatible | Stuart Russell:
   original:
   - text: Some Moral and Technical Consequences of Automation, Norbert Wiener (Science, 1960)
     url: https://doi.org/10.1126/science.131.3410.1355
+One building, for an hour | any building you can walk into, no phone:
+  id: one-building-for-an-hour-any-building-you-can-walk-into
+  free: false
+  canonical: null
+  links: []
 At the Existentialist Café | Sarah Bakewell:
   id: at-the-existentialist-cafe-sarah-bakewell
   free: false
@@ -1570,6 +2044,14 @@ Salt Fat Acid Heat | Samin Nosrat:
   - label: Open Library
     url: https://openlibrary.org/search?q=Salt+Fat+Acid+Heat&author=Samin+Nosrat
     free: false
+To Pimp a Butterfly | Kendrick Lamar (2015):
+  id: to-pimp-a-butterfly-kendrick-lamar
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=To+Pimp+a+Butterfly+Kendrick+Lamar
+    free: true
 The Inner Game of Tennis | W. Timothy Gallwey:
   id: the-inner-game-of-tennis-w-timothy-gallwey
   free: false
@@ -1853,6 +2335,14 @@ Born Standing Up | Steve Martin:
   - label: Read free (Oaktree)
     url: https://www.oaktreecapital.com/insights/memo/i-beg-to-differ
     free: true
+Sonnet 73 | William Shakespeare (1609):
+  id: sonnet-73-william-shakespeare
+  free: true
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=Sonnet+73
+    free: true
 '"The Value of Science" | Richard P. Feynman (1955)':
   id: the-value-of-science-richard-p-feynman
   free: true
@@ -1885,6 +2375,17 @@ Born Standing Up | Steve Martin:
   - label: Read free (University of Washington)
     url: https://sites.math.washington.edu/~bviray/links/comm-rota.pdf
     free: true
+The Murder of Roger Ackroyd | Agatha Christie:
+  id: the-murder-of-roger-ackroyd-agatha-christie
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=The+Murder+of+Roger+Ackroyd+Agatha+Christie
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Murder+of+Roger+Ackroyd&author=Agatha+Christie
+    free: false
 '"As We May Think" | Vannevar Bush (1945)':
   id: as-we-may-think-vannevar-bush
   free: false
@@ -1893,6 +2394,14 @@ Born Standing Up | Steve Martin:
   - label: Search
     url: https://duckduckgo.com/?q=As+We+May+Think+Vannevar+Bush
     free: false
+The Complete Recordings | Robert Johnson (1936-37):
+  id: the-complete-recordings-robert-johnson
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=The+Complete+Recordings+Robert+Johnson
+    free: true
 '"Man-Computer Symbiosis" | J.C.R. Licklider (1960)':
   id: man-computer-symbiosis-j-c-r-licklider
   free: false
@@ -1901,14 +2410,6 @@ Born Standing Up | Steve Martin:
   - label: DOI
     url: https://doi.org/10.1109/THFE2.1960.4503259
     free: false
-The Well-Tempered Clavier | Johann Sebastian Bach:
-  id: the-well-tempered-clavier-johann-sebastian-bach
-  free: true
-  canonical: null
-  links:
-  - label: Listen on YouTube
-    url: https://www.youtube.com/results?search_query=The+Well-Tempered+Clavier+Johann+Sebastian+Bach
-    free: true
 '"Why We Like the Music We Do" | MIT News (2016)':
   id: why-we-like-the-music-we-do-mit-news
   free: true
@@ -1939,6 +2440,20 @@ Underground Empire | Henry Farrell & Abraham Newman:
   original:
   - text: Weaponized Interdependence, Henry Farrell & Abraham L. Newman (International Security, 2019)
     url: https://doi.org/10.1162/isec_a_00351
+Sherlock Jr. | Buster Keaton (1924):
+  id: sherlock-jr
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Sherlock+Jr.
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Sherlock+Jr.
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Sherlock+Jr.++trailer
+    free: false
 The Long Telegram | George F. Kennan (1946):
   id: the-long-telegram-george-f-kennan
   free: true
@@ -2068,14 +2583,6 @@ The Emperor of All Maladies | Siddhartha Mukherjee:
   original:
   - text: Smoking and Carcinoma of the Lung, Richard Doll & A. Bradford Hill (BMJ, 1950)
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2038856/
-Beloved | Toni Morrison:
-  id: beloved-toni-morrison
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Beloved&author=Toni+Morrison
-    free: false
 The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson:
   id: the-strange-case-of-dr-jekyll-and-mr-hyde-robert-louis-stevenson
   free: true
@@ -2133,6 +2640,14 @@ On Photography | Susan Sontag:
   - label: DOI
     url: https://doi.org/10.1152/physrev.1995.75.3.519
     free: false
+Strange Fruit | Billie Holiday (1939):
+  id: strange-fruit-billie-holiday
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Strange+Fruit+Billie+Holiday
+    free: true
 Ending Medical Reversal | Vinayak Prasad & Adam Cifu:
   id: ending-medical-reversal-vinayak-prasad
   free: false
@@ -2244,20 +2759,6 @@ Kelly Johnson's 14 Rules of Management | Lockheed Skunk Works:
   - label: Search
     url: https://duckduckgo.com/?q=Kelly+Johnson%27s+14+Rules+of+Management+Lockheed+Skunk+Works
     free: false
-'Rashomon (1950) | ':
-  id: rashomon
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Rashomon+1950
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Rashomon
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Rashomon+1950+trailer
-    free: false
 Your Inner Fish | Neil Shubin:
   id: your-inner-fish-neil-shubin
   free: false
@@ -2348,26 +2849,6 @@ The Vital Question | Nick Lane:
   original:
   - text: Coupling of Phosphorylation to Electron and Hydrogen Transfer by a Chemi-Osmotic Type of Mechanism, Peter Mitchell (1961)
     url: https://pubmed.ncbi.nlm.nih.gov/13771349/
-'Keeping Score: Stravinsky''s Rite of Spring | Michael Tilson Thomas & the San Francisco Symphony':
-  id: keeping-score-stravinsky-s-rite-of-spring
-  free: false
-  canonical: https://michaeltilsonthomas.com/keeping-score/
-  links:
-  - label: Watch
-    url: https://michaeltilsonthomas.com/keeping-score/
-    free: false
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Keeping+Score%3A+Stravinsky%27s+Rite+of+Spring
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Keeping+Score%3A+Stravinsky%27s+Rite+of+Spring
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Keeping+Score%3A+Stravinsky%27s+Rite+of+Spring++trailer
-    free: false
-  original:
-  - text: The Rite of Spring, Igor Stravinsky
-    url: https://www.youtube.com/results?search_query=The+Rite+of+Spring+Igor+Stravinsky
 The Idea Factory | Jon Gertner:
   id: the-idea-factory-jon-gertner
   free: false
@@ -2417,6 +2898,14 @@ Hamlet (Royal Shakespeare Company, 2009) | William Shakespeare; Gregory Doran, d
   original:
   - text: Hamlet, William Shakespeare
     url: https://www.gutenberg.org/ebooks/search/?query=Hamlet+William+Shakespeare
+Newport 1958 | Mahalia Jackson:
+  id: newport-1958-mahalia-jackson
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Newport+1958+Mahalia+Jackson
+    free: true
 '"''Unbelievable'': Heart Stents Fail to Ease Chest Pain" | Gina Kolata (The New York Times, 2017)':
   id: unbelievable-heart-stents-fail-to-ease-chest-pain-gina-kolata
   free: false
@@ -2498,14 +2987,19 @@ Common Stocks and Uncommon Profits | Philip A. Fisher:
   - label: Open Library
     url: https://openlibrary.org/search?q=1984&author=George+Orwell
     free: false
-'"The Lottery" | Shirley Jackson (1948)':
-  id: the-lottery-shirley-jackson
+One leaf, three waters | the same tea at 60, 80 and 100°C:
+  id: one-leaf-three-waters-the-same-tea-at-60
   free: false
   canonical: null
+  links: []
+To Autumn | John Keats (1820):
+  id: to-autumn-john-keats
+  free: true
+  canonical: null
   links:
-  - label: Search
-    url: https://duckduckgo.com/?q=The+Lottery+Shirley+Jackson
-    free: false
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=To+Autumn
+    free: true
 Bird by Bird | Anne Lamott:
   id: bird-by-bird-anne-lamott
   free: false
@@ -2529,20 +3023,6 @@ Bird by Bird | Anne Lamott:
     url: https://pubmed.ncbi.nlm.nih.gov/19144931/
   - text: Introduction of Surgical Safety Checklists in Ontario, Canada, David R. Urbach et al. (NEJM, 2014)
     url: https://pubmed.ncbi.nlm.nih.gov/24620866/
-'Citizen Kane (1941) | ':
-  id: citizen-kane
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Citizen+Kane+1941
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Citizen+Kane
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Citizen+Kane+1941+trailer
-    free: false
 The Man Who Mistook His Wife for a Hat | Oliver Sacks:
   id: the-man-who-mistook-his-wife-for-a-hat-oliver-sacks
   free: false
@@ -2599,17 +3079,6 @@ On Bullshit | Harry G. Frankfurt:
   - label: Open Library
     url: https://openlibrary.org/search?q=On+Bullshit&author=Harry+G.+Frankfurt
     free: false
-The Metamorphosis | Franz Kafka:
-  id: the-metamorphosis-franz-kafka
-  free: true
-  canonical: null
-  links:
-  - label: Free at Gutenberg
-    url: https://www.gutenberg.org/ebooks/search/?query=The+Metamorphosis+Franz+Kafka
-    free: true
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Metamorphosis&author=Franz+Kafka
-    free: false
 An American Sickness | Elisabeth Rosenthal:
   id: an-american-sickness-elisabeth-rosenthal
   free: false
@@ -2625,6 +3094,14 @@ How to Win Friends and Influence People | Dale Carnegie:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=How+to+Win+Friends+and+Influence+People&author=Dale+Carnegie
+    free: false
+The Devotion of Suspect X | Keigo Higashino:
+  id: the-devotion-of-suspect-x-keigo-higashino
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Devotion+of+Suspect+X&author=Keigo+Higashino
     free: false
 When Genius Failed | Roger Lowenstein:
   id: when-genius-failed-roger-lowenstein
@@ -2668,6 +3145,14 @@ Music for 18 Musicians | Steve Reich:
   links:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=Music+for+18+Musicians+Steve+Reich
+    free: true
+I Never Loved a Man the Way I Love You | Aretha Franklin (1967):
+  id: i-never-loved-a-man-the-way-i-love-you-aretha-franklin
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=I+Never+Loved+a+Man+the+Way+I+Love+You+Aretha+Franklin
     free: true
 Bad Blood | John Carreyrou:
   id: bad-blood-john-carreyrou
@@ -2757,6 +3242,20 @@ Endurance | Alfred Lansing:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Endurance&author=Alfred+Lansing
+    free: false
+'High and Low (1963) | ':
+  id: high-and-low
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=High+and+Low+1963
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=High+and+Low
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=High+and+Low+1963+trailer
     free: false
 The Omnivore's Dilemma | Michael Pollan:
   id: the-omnivore-s-dilemma-michael-pollan
@@ -2888,6 +3387,14 @@ Cancer Ward | Aleksandr Solzhenitsyn:
   - label: Open Library
     url: https://openlibrary.org/search?q=Cancer+Ward&author=Aleksandr+Solzhenitsyn
     free: false
+Live at the Apollo | James Brown (1963):
+  id: live-at-the-apollo-james-brown
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Live+at+the+Apollo+James+Brown
+    free: true
 Meditations on First Philosophy | René Descartes, in Jonathan Bennett's modern English:
   id: meditations-on-first-philosophy-rene-descartes
   free: true
@@ -2951,6 +3458,30 @@ Catch-22 | Joseph Heller:
   original:
   - text: The Surgical Treatment of Malformations of the Heart…, Alfred Blalock & Helen B. Taussig (1945)
     url: https://doi.org/10.1001/jama.1945.02860200029009
+Nineteen Ways of Looking at Wang Wei | Eliot Weinberger (1987):
+  id: nineteen-ways-of-looking-at-wang-wei-eliot-weinberger
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Nineteen+Ways+of+Looking+at+Wang+Wei&author=Eliot+Weinberger
+    free: false
+Self-Portrait | Rembrandt van Rijn (1660):
+  id: self-portrait-rembrandt-van-rijn
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Self-Portrait+Rembrandt+van+Rijn
+    free: true
+The Diary of Samuel Pepys | Samuel Pepys:
+  id: the-diary-of-samuel-pepys-samuel-pepys
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Diary+of+Samuel+Pepys&author=Samuel+Pepys
+    free: false
 Behave | Robert M. Sapolsky:
   id: behave-robert-m-sapolsky
   free: false
@@ -2959,14 +3490,6 @@ Behave | Robert M. Sapolsky:
   - label: Open Library
     url: https://openlibrary.org/search?q=Behave&author=Robert+M.+Sapolsky
     free: false
-Kind of Blue | Miles Davis (1959):
-  id: kind-of-blue-miles-davis
-  free: true
-  canonical: null
-  links:
-  - label: Listen on YouTube
-    url: https://www.youtube.com/results?search_query=Kind+of+Blue+Miles+Davis
-    free: true
 'Awakenings (1990) | ':
   id: awakenings
   free: false
@@ -3109,6 +3632,14 @@ East of Eden | John Steinbeck:
   - label: Open Library
     url: https://openlibrary.org/search?q=East+of+Eden&author=John+Steinbeck
     free: false
+Pied Beauty | Gerard Manley Hopkins (1877):
+  id: pied-beauty-gerard-manley-hopkins
+  free: true
+  canonical: https://poets.org/poetsorg/poem/pied-beauty
+  links:
+  - label: Read free
+    url: https://poets.org/poetsorg/poem/pied-beauty
+    free: true
 The Little Book of Common Sense Investing | John C. Bogle:
   id: the-little-book-of-common-sense-investing-john-c-bogle
   free: false
@@ -3139,6 +3670,14 @@ Getting Things Done | David Allen:
   - label: Trailer
     url: https://www.youtube.com/results?search_query=Apocalypse+Now+1979+trailer
     free: false
+Blue | Joni Mitchell (1971):
+  id: blue-joni-mitchell
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Blue+Joni+Mitchell
+    free: true
 The Power Broker | Robert A. Caro:
   id: the-power-broker-robert-a-caro
   free: false
@@ -3228,6 +3767,14 @@ A Love Supreme | John Coltrane (1965):
   original:
   - text: Fountain (1917), Marcel Duchamp
     url: https://duckduckgo.com/?q=Fountain+%281917%29+Marcel+Duchamp
+Fountain (1917) | Marcel Duchamp:
+  id: fountain-marcel-duchamp
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Fountain+%281917%29+Marcel+Duchamp
+    free: true
 'Spotlight (2015) | ':
   id: spotlight
   free: false
@@ -3290,6 +3837,14 @@ Against the Gods | Peter L. Bernstein:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Against+the+Gods&author=Peter+L.+Bernstein
+    free: false
+The Talented Mr. Ripley | Patricia Highsmith:
+  id: the-talented-mr-ripley-patricia-highsmith
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Talented+Mr.+Ripley&author=Patricia+Highsmith
     free: false
 The Good Life | Robert Waldinger & Marc Schulz:
   id: the-good-life-robert-waldinger
@@ -3355,6 +3910,14 @@ Open | Andre Agassi:
   - label: Open Library
     url: https://openlibrary.org/search?q=Open&author=Andre+Agassi
     free: false
+Innervisions | Stevie Wonder (1973):
+  id: innervisions-stevie-wonder
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Innervisions+Stevie+Wonder
+    free: true
 The Black Swan | Nassim Nicholas Taleb:
   id: the-black-swan-nassim-nicholas-taleb
   free: false
@@ -3468,6 +4031,14 @@ Inviting Disaster | James R. Chiles:
   - label: Open Library
     url: https://openlibrary.org/search?q=Inviting+Disaster&author=James+R.+Chiles
     free: false
+The Migration Series | Jacob Lawrence (1940-41):
+  id: the-migration-series-jacob-lawrence
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=The+Migration+Series+Jacob+Lawrence
+    free: true
 Fortune's Formula | William Poundstone:
   id: fortune-s-formula-william-poundstone
   free: false
@@ -3506,6 +4077,20 @@ Set Phasers on Stun | Steven Casey:
   original:
   - text: An Investigation of the Therac-25 Accidents, Nancy Leveson & Clark Turner (IEEE Computer, 1993)
     url: https://doi.org/10.1109/mc.1993.274940
+'The Third Man (1949) | ':
+  id: the-third-man
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=The+Third+Man+1949
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=The+Third+Man
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=The+Third+Man+1949+trailer
+    free: false
 'Close-Up (1990) | ':
   id: close-up
   free: false
@@ -3555,6 +4140,17 @@ The Path | Michael Puett & Christine Gross-Loh:
   original:
   - text: The Analects, Confucius
     url: https://www.gutenberg.org/ebooks/search/?query=The+Analects+Confucius
+The Analects | Confucius:
+  id: the-analects-confucius
+  free: true
+  canonical: null
+  links:
+  - label: Free at Gutenberg
+    url: https://www.gutenberg.org/ebooks/search/?query=The+Analects+Confucius
+    free: true
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Analects&author=Confucius
+    free: false
 To Engineer Is Human | Henry Petroski:
   id: to-engineer-is-human-henry-petroski
   free: false
@@ -3574,6 +4170,14 @@ The Spark of Life | Frances Ashcroft:
   original:
   - text: A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve, A.L. Hodgkin & A.F. Huxley (1952)
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413/
+Catch a Fire | The Wailers (1973):
+  id: catch-a-fire-the-wailers
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Catch+a+Fire+The+Wailers
+    free: true
 The Bhagavad Gita | Eknath Easwaran, trans.:
   id: the-bhagavad-gita-eknath-easwaran
   free: false
@@ -3671,6 +4275,14 @@ On the Shortness of Life | Seneca:
   - label: Open Library
     url: https://openlibrary.org/search?q=On+the+Shortness+of+Life&author=Seneca
     free: false
+After great pain, a formal feeling comes | Emily Dickinson (about 1862):
+  id: after-great-pain-a-formal-feeling-comes-emily-dickinson
+  free: true
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=After+great+pain%2C+a+formal+feeling+comes
+    free: true
 The Soul of a New Machine | Tracy Kidder:
   id: the-soul-of-a-new-machine-tracy-kidder
   free: false
@@ -3706,14 +4318,6 @@ Braiding Sweetgrass | Robin Wall Kimmerer:
   - label: Open Library
     url: https://openlibrary.org/search?q=Braiding+Sweetgrass&author=Robin+Wall+Kimmerer
     free: false
-To Pimp a Butterfly | Kendrick Lamar (2015):
-  id: to-pimp-a-butterfly-kendrick-lamar
-  free: true
-  canonical: null
-  links:
-  - label: Listen on YouTube
-    url: https://www.youtube.com/results?search_query=To+Pimp+a+Butterfly+Kendrick+Lamar
-    free: true
 The New Science of Strong Materials | J.E. Gordon:
   id: the-new-science-of-strong-materials-j-e-gordon
   free: false
@@ -3800,6 +4404,14 @@ The Left Hand of Darkness | Ursula K. Le Guin:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Left+Hand+of+Darkness&author=Ursula+K.+Le+Guin
     free: false
+Trans-Europe Express | Kraftwerk (1977):
+  id: trans-europe-express-kraftwerk
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Trans-Europe+Express+Kraftwerk
+    free: true
 'The Truman Show (1998) | ':
   id: the-truman-show
   free: false
@@ -3921,11 +4533,19 @@ Bad Pharma | Ben Goldacre:
     free: false
 Guernica (1937) | Pablo Picasso:
   id: guernica-pablo-picasso
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Guernica+%281937%29+Pablo+Picasso
+    free: true
+Tinker Tailor Soldier Spy | John le Carré:
+  id: tinker-tailor-soldier-spy-john-le-carre
   free: false
   canonical: null
   links:
-  - label: Search
-    url: https://duckduckgo.com/?q=Guernica+%281937%29+Pablo+Picasso
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Tinker+Tailor+Soldier+Spy&author=John+le+Carr%C3%A9
     free: false
 '"The Environment and Disease: Association or Causation?" | Austin Bradford Hill (1965)':
   id: the-environment-and-disease-association-or-causation-austin-bradford-h
@@ -4001,6 +4621,14 @@ The Signal and the Noise | Nate Silver:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Signal+and+the+Noise&author=Nate+Silver
     free: false
+Travelers Among Mountains and Streams | Fan Kuan (about 1000):
+  id: travelers-among-mountains-and-streams-fan-kuan
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Travelers+Among+Mountains+and+Streams+Fan+Kuan
+    free: true
 A Short History of Nearly Everything | Bill Bryson:
   id: a-short-history-of-nearly-everything-bill-bryson
   free: false
@@ -4024,6 +4652,14 @@ The Intelligent Investor | Benjamin Graham:
   links:
   - label: Read free
     url: https://numinous.productions/ttft/
+    free: true
+I Feel Love | Donna Summer (1977):
+  id: i-feel-love-donna-summer
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=I+Feel+Love+Donna+Summer
     free: true
 'Vertigo (1958) | ':
   id: vertigo
@@ -4060,14 +4696,6 @@ Irrational Exuberance | Robert J. Shiller:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Irrational+Exuberance&author=Robert+J.+Shiller
-    free: false
-Stories of Your Life and Others | Ted Chiang:
-  id: stories-of-your-life-and-others-ted-chiang
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Stories+of+Your+Life+and+Others&author=Ted+Chiang
     free: false
 'The Laws of Thermodynamics: A Very Short Introduction | Peter Atkins':
   id: the-laws-of-thermodynamics-a-very-short-introduction-peter-atkins
@@ -4284,6 +4912,57 @@ War and Peace | Leo Tolstoy:
   - label: Open Library
     url: https://openlibrary.org/search?q=War+and+Peace&author=Leo+Tolstoy
     free: false
+The French omelette | Jacques Pépin:
+  id: the-french-omelette-jacques-pepin
+  free: false
+  canonical: null
+  links: []
+Illmatic | Nas (1994):
+  id: illmatic-nas
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Illmatic+Nas
+    free: true
+The Love Song of J. Alfred Prufrock | T.S. Eliot (1915):
+  id: the-love-song-of-j-alfred-prufrock-t-s-eliot
+  free: true
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=The+Love+Song+of+J.+Alfred+Prufrock
+    free: true
+What to Listen for in Music | Aaron Copland (1939):
+  id: what-to-listen-for-in-music-aaron-copland
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=What+to+Listen+for+in+Music&author=Aaron+Copland
+    free: false
+'Tinker Tailor Soldier Spy (2011) | ':
+  id: tinker-tailor-soldier-spy
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Tinker+Tailor+Soldier+Spy+2011
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Tinker+Tailor+Soldier+Spy
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Tinker+Tailor+Soldier+Spy+2011+trailer
+    free: false
+Kid Gorgeous at Radio City | John Mulaney (2018):
+  id: kid-gorgeous-at-radio-city-john-mulaney
+  free: false
+  canonical: null
+  links:
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Kid+Gorgeous+at+Radio+City+John+Mulaney
+    free: false
 Infinite Powers | Steven Strogatz:
   id: infinite-powers-steven-strogatz
   free: false
@@ -4481,6 +5160,14 @@ Longitude | Dava Sobel:
   original:
   - text: Symphony No. 5, Dmitri Shostakovich
     url: https://www.youtube.com/results?search_query=Symphony+No.+5+Dmitri+Shostakovich
+Symphony No. 5 | Dmitri Shostakovich:
+  id: symphony-no-5-dmitri-shostakovich
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Symphony+No.+5+Dmitri+Shostakovich
+    free: true
 Nudge | Richard H. Thaler & Cass R. Sunstein:
   id: nudge-richard-h-thaler
   free: false
@@ -4502,20 +5189,6 @@ Nudge | Richard H. Thaler & Cass R. Sunstein:
     free: false
   - label: DOI
     url: https://doi.org/10.1073/pnas.2200300119
-    free: false
-'Do the Right Thing (1989) | ':
-  id: do-the-right-thing
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Do+the+Right+Thing+1989
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Do+the+Right+Thing
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Do+the+Right+Thing+1989+trailer
     free: false
 The True Believer | Eric Hoffer:
   id: the-true-believer-eric-hoffer
@@ -4541,6 +5214,14 @@ The Master and Margarita | Mikhail Bulgakov:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Master+and+Margarita&author=Mikhail+Bulgakov
     free: false
+The Miseducation of Lauryn Hill | Lauryn Hill (1998):
+  id: the-miseducation-of-lauryn-hill-lauryn-hill
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=The+Miseducation+of+Lauryn+Hill+Lauryn+Hill
+    free: true
 So Good They Can't Ignore You | Cal Newport:
   id: so-good-they-can-t-ignore-you-cal-newport
   free: false
@@ -4568,6 +5249,22 @@ An Immense World | Ed Yong:
   original:
   - text: Les Demoiselles d'Avignon (1907), Pablo Picasso
     url: https://duckduckgo.com/?q=Les+Demoiselles+d%27Avignon+%281907%29+Pablo+Picasso
+Les Demoiselles d'Avignon (1907) | Pablo Picasso:
+  id: les-demoiselles-d-avignon-pablo-picasso
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Les+Demoiselles+d%27Avignon+%281907%29+Pablo+Picasso
+    free: true
+Mont Sainte-Victoire | Paul Cézanne (1902-06):
+  id: mont-sainte-victoire-paul-cezanne
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=Mont+Sainte-Victoire+Paul+C%C3%A9zanne
+    free: true
 'The Battle of Algiers (1966) | ':
   id: the-battle-of-algiers
   free: false
@@ -4606,14 +5303,6 @@ The House of God | Samuel Shem:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+House+of+God&author=Samuel+Shem
     free: false
-Things Fall Apart | Chinua Achebe:
-  id: things-fall-apart-chinua-achebe
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Things+Fall+Apart&author=Chinua+Achebe
-    free: false
 ? '"A Shear Gradient–Dependent Platelet Aggregation Mechanism Drives Thrombus Formation" | Warwick S. Nesbitt et al. (Nature Medicine, 2009)'
 : id: a-shear-gradientdependent-platelet-aggregation-mechanism-drives-thromb
   free: false
@@ -4644,6 +5333,14 @@ Music for Airports | Brian Eno:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=Music+for+Airports+Brian+Eno
     free: true
+Our Man in Havana | Graham Greene:
+  id: our-man-in-havana-graham-greene
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Our+Man+in+Havana&author=Graham+Greene
+    free: false
 The Shock of the New (1980) | Robert Hughes, BBC:
   id: the-shock-of-the-new
   free: false
@@ -4712,14 +5409,6 @@ Creativity, Inc. | Ed Catmull & Amy Wallace:
   original:
   - text: Capital in the Twenty-First Century, Thomas Piketty
     url: https://openlibrary.org/search?q=Capital+in+the+Twenty-First+Century&author=Thomas+Piketty
-'Papers, Please | ':
-  id: papers-please
-  free: false
-  canonical: null
-  links:
-  - label: Steam
-    url: https://store.steampowered.com/search/?term=Papers%2C+Please
-    free: false
 'Chaos: Making a New Science | James Gleick':
   id: chaos-making-a-new-science-james-gleick
   free: false
@@ -4774,20 +5463,6 @@ Notes from Underground | Fyodor Dostoevsky:
   - label: Open Library
     url: https://openlibrary.org/search?q=Notes+from+Underground&author=Fyodor+Dostoevsky
     free: false
-'Tokyo Story (1953) | ':
-  id: tokyo-story
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Tokyo+Story+1953
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Tokyo+Story
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Tokyo+Story+1953+trailer
-    free: false
 Helgoland | Carlo Rovelli:
   id: helgoland-carlo-rovelli
   free: false
@@ -4807,6 +5482,14 @@ Helgoland | Carlo Rovelli:
   original:
   - text: Are Ideas Getting Harder to Find?, Bloom, Jones, Van Reenen & Webb (AER, 2020)
     url: https://doi.org/10.1257/aer.20180338
+Chega de Saudade | João Gilberto (1959):
+  id: chega-de-saudade-joao-gilberto
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Chega+de+Saudade+Jo%C3%A3o+Gilberto
+    free: true
 The Upanishads | Eknath Easwaran, trans.:
   id: the-upanishads-eknath-easwaran
   free: false
@@ -4842,20 +5525,6 @@ The Origins of Totalitarianism | Hannah Arendt:
   original:
   - text: Scale, Geoffrey West
     url: https://openlibrary.org/search?q=Scale&author=Geoffrey+West
-'In the Mood for Love (2000) | ':
-  id: in-the-mood-for-love
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=In+the+Mood+for+Love+2000
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=In+the+Mood+for+Love
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=In+the+Mood+for+Love+2000+trailer
-    free: false
 The Information | James Gleick:
   id: the-information-james-gleick
   free: false
@@ -4946,20 +5615,14 @@ The Red Queen | Matt Ridley:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Red+Queen&author=Matt+Ridley
     free: false
-'Bicycle Thieves (1948) | ':
-  id: bicycle-thieves
-  free: false
+The Second Coming | W.B. Yeats (1920):
+  id: the-second-coming-w-b-yeats
+  free: true
   canonical: null
   links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Bicycle+Thieves+1948
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Bicycle+Thieves
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Bicycle+Thieves+1948+trailer
-    free: false
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=The+Second+Coming
+    free: true
 Sustainable Energy — Without the Hot Air | David J.C. MacKay:
   id: sustainable-energy-without-the-hot-air-david-j-c-mackay
   free: true
@@ -5057,6 +5720,14 @@ Annals of the Former World | John McPhee:
   - label: Open Library
     url: https://openlibrary.org/search?q=Annals+of+the+Former+World&author=John+McPhee
     free: false
+'Tango: Zero Hour | Astor Piazzolla (1986)':
+  id: tango-zero-hour-astor-piazzolla
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Tango%3A+Zero+Hour+Astor+Piazzolla
+    free: true
 The Cyberiad | Stanisław Lem:
   id: the-cyberiad-stanisaw-lem
   free: false
@@ -5097,17 +5768,6 @@ The Rise and Fall of the Great Powers | Paul Kennedy:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Rise+and+Fall+of+the+Great+Powers&author=Paul+Kennedy
     free: false
-Pride and Prejudice | Jane Austen:
-  id: pride-and-prejudice-jane-austen
-  free: true
-  canonical: null
-  links:
-  - label: Free at Gutenberg
-    url: https://www.gutenberg.org/ebooks/search/?query=Pride+and+Prejudice+Jane+Austen
-    free: true
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Pride+and+Prejudice&author=Jane+Austen
-    free: false
 Time's Arrow, Time's Cycle | Stephen Jay Gould:
   id: time-s-arrow-time-s-cycle-stephen-jay-gould
   free: false
@@ -5124,6 +5784,20 @@ Symphony No. 9 in D Minor | Ludwig van Beethoven:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=Symphony+No.+9+in+D+Minor+Ludwig+van+Beethoven
     free: true
+'Das Boot (1981) | ':
+  id: das-boot
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Das+Boot+1981
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Das+Boot
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Das+Boot+1981+trailer
+    free: false
 The Great Twenty-Eight | Chuck Berry (1982):
   id: the-great-twenty-eight-chuck-berry
   free: true
@@ -5159,6 +5833,14 @@ Life on a Young Planet | Andrew H. Knoll:
   - label: Open Library
     url: https://openlibrary.org/search?q=Life+on+a+Young+Planet&author=Andrew+H.+Knoll
     free: false
+The Seagram Murals | Mark Rothko (1958-59):
+  id: the-seagram-murals-mark-rothko
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=The+Seagram+Murals+Mark+Rothko
+    free: true
 Heart of Darkness | Joseph Conrad:
   id: heart-of-darkness-joseph-conrad
   free: true
@@ -5290,6 +5972,14 @@ The Demon Under the Microscope | Thomas Hager:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Demon+Under+the+Microscope&author=Thomas+Hager
     free: false
+In the Heart of the Moon | Ali Farka Touré & Toumani Diabaté (2005):
+  id: in-the-heart-of-the-moon-ali-farka-toure
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=In+the+Heart+of+the+Moon+Ali+Farka+Tour%C3%A9+%26+Toumani+Diabat%C3%A9
+    free: true
 'Pather Panchali (1955) | ':
   id: pather-panchali
   free: false
@@ -5371,6 +6061,14 @@ Spillover | David Quammen:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Spillover&author=David+Quammen
+    free: false
+Children of Time | Adrian Tchaikovsky:
+  id: children-of-time-adrian-tchaikovsky
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Children+of+Time&author=Adrian+Tchaikovsky
     free: false
 '"Default Alive or Default Dead?" | Paul Graham (2015)':
   id: default-alive-or-default-dead-paul-graham
@@ -5524,6 +6222,14 @@ The Blank Slate | Steven Pinker:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Blank+Slate&author=Steven+Pinker
     free: false
+En concert à Paris | Nusrat Fateh Ali Khan (1985):
+  id: en-concert-a-paris-nusrat-fateh-ali-khan
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=En+concert+%C3%A0+Paris+Nusrat+Fateh+Ali+Khan
+    free: true
 The Invention of Nature | Andrea Wulf:
   id: the-invention-of-nature-andrea-wulf
   free: false
@@ -5550,6 +6256,14 @@ The Plague | Albert Camus:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Plague&author=Albert+Camus
+    free: false
+Archaic Torso of Apollo | Rainer Maria Rilke (1908):
+  id: archaic-torso-of-apollo-rainer-maria-rilke
+  free: false
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=Archaic+Torso+of+Apollo
     free: false
 '"Self-Reliance" | Ralph Waldo Emerson (1841)':
   id: self-reliance-ralph-waldo-emerson
@@ -5680,13 +6394,29 @@ Do No Harm | Henry Marsh:
   - label: Open Library
     url: https://openlibrary.org/search?q=Do+No+Harm&author=Henry+Marsh
     free: false
-The Things They Carried | Tim O'Brien:
-  id: the-things-they-carried-tim-o-brien
+Great Art Explained | James Payne (series, about 15 minutes each):
+  id: great-art-explained-james-payne
+  free: true
+  canonical: null
+  links:
+  - label: Watch free
+    url: https://www.youtube.com/results?search_query=Great+Art+Explained+James+Payne
+    free: true
+The Benin Bronzes | Edo brass casters (from the 1500s):
+  id: the-benin-bronzes-edo-brass-casters
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=The+Benin+Bronzes+Edo+brass+casters
+    free: true
+The Crusades Through Arab Eyes | Amin Maalouf:
+  id: the-crusades-through-arab-eyes-amin-maalouf
   free: false
   canonical: null
   links:
   - label: Open Library
-    url: https://openlibrary.org/search?q=The+Things+They+Carried&author=Tim+O%27Brien
+    url: https://openlibrary.org/search?q=The+Crusades+Through+Arab+Eyes&author=Amin+Maalouf
     free: false
 When Breath Becomes Air | Paul Kalanithi:
   id: when-breath-becomes-air-paul-kalanithi
@@ -5742,6 +6472,14 @@ Lab Girl | Hope Jahren:
   - label: Open Library
     url: https://openlibrary.org/search?q=Lab+Girl&author=Hope+Jahren
     free: false
+Le Mystère des Voix Bulgares | Bulgarian State Radio & Television Female Vocal Choir (1975):
+  id: le-mystere-des-voix-bulgares-bulgarian-state-radio
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Le+Myst%C3%A8re+des+Voix+Bulgares+Bulgarian+State+Radio+%26+Television+Female+Vocal+Choir
+    free: true
 Slouching Towards Utopia | J. Bradford DeLong:
   id: slouching-towards-utopia-j-bradford-delong
   free: false
@@ -5857,6 +6595,20 @@ The Quiet American | Graham Greene:
   - label: Read free (Gutenberg)
     url: https://www.gutenberg.org/ebooks/1080
     free: true
+'Memories of Murder (2003) | ':
+  id: memories-of-murder
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Memories+of+Murder+2003
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Memories+of+Murder
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Memories+of+Murder+2003+trailer
+    free: false
 Where Wizards Stay Up Late | Katie Hafner & Matthew Lyon:
   id: where-wizards-stay-up-late-katie-hafner
   free: false
@@ -5949,6 +6701,14 @@ Entangled Life | Merlin Sheldrake:
   - label: Open Library
     url: https://openlibrary.org/search?q=Entangled+Life&author=Merlin+Sheldrake
     free: false
+Music from the Morning of the World | Balinese musicians, recorded by David Lewiston (1967):
+  id: music-from-the-morning-of-the-world-balinese-musicians
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Music+from+the+Morning+of+the+World+Balinese+musicians%2C+recorded+by+David+Lewiston
+    free: true
 Letters to a Young Poet | Rainer Maria Rilke:
   id: letters-to-a-young-poet-rainer-maria-rilke
   free: false
@@ -5994,6 +6754,14 @@ The Dawn of Everything | David Graeber & David Wengrow:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Dawn+of+Everything&author=David+Graeber+
+    free: false
+The Friends of Eddie Coyle | George V. Higgins:
+  id: the-friends-of-eddie-coyle-george-v-higgins
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Friends+of+Eddie+Coyle&author=George+V.+Higgins
     free: false
 If This Is a Man (Survival in Auschwitz) | Primo Levi:
   id: if-this-is-a-man-survival-in-auschwitz-primo-levi
@@ -6094,6 +6862,19 @@ Invisible Women | Caroline Criado Perez:
   - label: Open Library
     url: https://openlibrary.org/search?q=Invisible+Women&author=Caroline+Criado+Perez
     free: false
+No-knead bread | Jim Lahey:
+  id: no-knead-bread-jim-lahey
+  free: false
+  canonical: null
+  links: []
+The End and the Beginning | Wisława Szymborska (1993):
+  id: the-end-and-the-beginning-wisawa-szymborska
+  free: false
+  canonical: null
+  links:
+  - label: Poetry Foundation
+    url: https://www.poetryfoundation.org/search?query=The+End+and+the+Beginning
+    free: false
 The Periodic Table | Primo Levi:
   id: the-periodic-table-primo-levi
   free: false
@@ -6164,6 +6945,14 @@ The Doctors' Plague | Sherwin B. Nuland:
   original:
   - text: The Etiology, Concept, and Prophylaxis of Childbed Fever, Ignaz Semmelweis (1861)
     url: https://openlibrary.org/search?q=The+Etiology%2C+Concept%2C+and+Prophylaxis+of+Childbed+Fever&author=Ignaz+Semmelweis
+A Feather on the Breath of God | Hildegard of Bingen; Gothic Voices (1982):
+  id: a-feather-on-the-breath-of-god-hildegard-of-bingen-gothic-voices
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=A+Feather+on+the+Breath+of+God+Hildegard+of+Bingen%3B+Gothic+Voices
+    free: true
 Barbarians at the Gate | Bryan Burrough & John Helyar:
   id: barbarians-at-the-gate-bryan-burrough
   free: false
@@ -6172,6 +6961,14 @@ Barbarians at the Gate | Bryan Burrough & John Helyar:
   - label: Open Library
     url: https://openlibrary.org/search?q=Barbarians+at+the+Gate&author=Bryan+Burrough+
     free: false
+The Garden at Ryōan-ji | Kyoto (about 1500):
+  id: the-garden-at-ryoan-ji-kyoto
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=The+Garden+at+Ry%C5%8Dan-ji+
+    free: true
 The Making of the Atomic Bomb | Richard Rhodes:
   id: the-making-of-the-atomic-bomb-richard-rhodes
   free: false
@@ -6380,6 +7177,14 @@ The Face of Battle | John Keegan:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Face+of+Battle&author=John+Keegan
     free: false
+Prélude à l'après-midi d'un faune | Claude Debussy (1894):
+  id: prelude-a-l-apres-midi-d-un-faune-claude-debussy
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Pr%C3%A9lude+%C3%A0+l%27apr%C3%A8s-midi+d%27un+faune+Claude+Debussy
+    free: true
 The Brothers Karamazov | Fyodor Dostoevsky:
   id: the-brothers-karamazov-fyodor-dostoevsky
   free: true
@@ -6555,6 +7360,20 @@ Bloodlands | Timothy Snyder:
   original:
   - text: A Multilab Preregistered Replication of the Ego-Depletion Effect, Martin S. Hagger et al. (2016)
     url: https://pubmed.ncbi.nlm.nih.gov/27474142/
+'Chinatown (1974) | ':
+  id: chinatown
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Chinatown+1974
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Chinatown
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Chinatown+1974+trailer
+    free: false
 Return of the Obra Dinn | Lucas Pope (2018):
   id: return-of-the-obra-dinn-lucas-pope
   free: false
@@ -6590,6 +7409,14 @@ Mao's Great Famine | Frank Dikötter:
   original:
   - text: Poverty and Famines, Amartya Sen
     url: https://openlibrary.org/search?q=Poverty+and+Famines&author=Amartya+Sen
+Winterreise | Franz Schubert (1828):
+  id: winterreise-franz-schubert
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=Winterreise+Franz+Schubert
+    free: true
 '2001: A Space Odyssey (1968) | ':
   id: 2001-a-space-odyssey
   free: false
@@ -6603,6 +7430,14 @@ Mao's Great Famine | Frank Dikötter:
     free: false
   - label: Trailer
     url: https://www.youtube.com/results?search_query=2001%3A+A+Space+Odyssey+1968+trailer
+    free: false
+Blood Meridian | Cormac McCarthy:
+  id: blood-meridian-cormac-mccarthy
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Blood+Meridian&author=Cormac+McCarthy
     free: false
 The Ghost of the Executed Engineer | Loren R. Graham:
   id: the-ghost-of-the-executed-engineer-loren-r-graham
@@ -6642,6 +7477,14 @@ OK Computer | Radiohead (1997):
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=OK+Computer+Radiohead
     free: true
+The Narrow Road to the Deep North | Matsuo Bashō (1694):
+  id: the-narrow-road-to-the-deep-north-matsuo-basho
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Narrow+Road+to+the+Deep+North&author=Matsuo+Bash%C5%8D
+    free: false
 1491 | Charles C. Mann:
   id: 1491-charles-c-mann
   free: false
@@ -6666,6 +7509,14 @@ The Grapes of Wrath | John Steinbeck:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Grapes+of+Wrath&author=John+Steinbeck
     free: false
+The Pantheon | Rome (about 126):
+  id: the-pantheon-rome
+  free: true
+  canonical: null
+  links:
+  - label: See it
+    url: https://artsandculture.google.com/search?q=The+Pantheon+
+    free: true
 The Warmth of Other Suns | Isabel Wilkerson:
   id: the-warmth-of-other-suns-isabel-wilkerson
   free: false
@@ -6806,6 +7657,14 @@ Personal Memoirs of U.S. Grant | Ulysses S. Grant:
   - label: Open Library
     url: https://openlibrary.org/search?q=Personal+Memoirs+of+U.S.+Grant&author=Ulysses+S.+Grant
     free: false
+St Matthew Passion | Johann Sebastian Bach (1727):
+  id: st-matthew-passion-johann-sebastian-bach
+  free: true
+  canonical: null
+  links:
+  - label: Listen on YouTube
+    url: https://www.youtube.com/results?search_query=St+Matthew+Passion+Johann+Sebastian+Bach
+    free: true
 The Belmont Report | National Commission for the Protection of Human Subjects (1979):
   id: the-belmont-report-national-commission-for-the-protection-of-human-sub
   free: true
@@ -6838,14 +7697,6 @@ The Belmont Report | National Commission for the Protection of Human Subjects (1
     free: false
   - label: Trailer
     url: https://www.youtube.com/results?search_query=Shoah+1985+trailer
-    free: false
-Outer Wilds | Mobius Digital (2019):
-  id: outer-wilds-mobius-digital
-  free: false
-  canonical: null
-  links:
-  - label: Steam
-    url: https://store.steampowered.com/search/?term=Outer+Wilds
     free: false
 '"The AI Revolution: The Road to Superintelligence" | Tim Urban (Wait But Why, 2015)':
   id: the-ai-revolution-the-road-to-superintelligence-tim-urban
@@ -6928,42 +7779,6 @@ Principles for Dealing with the Changing World Order | Ray Dalio (2022):
   original:
   - text: The Changing World Order, Ray Dalio
     url: https://openlibrary.org/search?q=The+Changing+World+Order&author=Ray+Dalio
-What If? | Randall Munroe:
-  id: what-if-randall-munroe
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=What+If%3F&author=Randall+Munroe
-    free: false
-'High and Low (1963) | ':
-  id: high-and-low
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=High+and+Low+1963
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=High+and+Low
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=High+and+Low+1963+trailer
-    free: false
-'The Third Man (1949) | ':
-  id: the-third-man
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=The+Third+Man+1949
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=The+Third+Man
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=The+Third+Man+1949+trailer
-    free: false
 No Highway | Nevil Shute:
   id: no-highway-nevil-shute
   free: false
@@ -6982,63 +7797,6 @@ The Hound of the Baskervilles | Arthur Conan Doyle:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Hound+of+the+Baskervilles&author=Arthur+Conan+Doyle
-    free: false
-The Murder of Roger Ackroyd | Agatha Christie:
-  id: the-murder-of-roger-ackroyd-agatha-christie
-  free: true
-  canonical: null
-  links:
-  - label: Free at Gutenberg
-    url: https://www.gutenberg.org/ebooks/search/?query=The+Murder+of+Roger+Ackroyd+Agatha+Christie
-    free: true
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Murder+of+Roger+Ackroyd&author=Agatha+Christie
-    free: false
-The Devotion of Suspect X | Keigo Higashino:
-  id: the-devotion-of-suspect-x-keigo-higashino
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Devotion+of+Suspect+X&author=Keigo+Higashino
-    free: false
-The Talented Mr. Ripley | Patricia Highsmith:
-  id: the-talented-mr-ripley-patricia-highsmith
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Talented+Mr.+Ripley&author=Patricia+Highsmith
-    free: false
-Tinker Tailor Soldier Spy | John le Carré:
-  id: tinker-tailor-soldier-spy-john-le-carre
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Tinker+Tailor+Soldier+Spy&author=John+le+Carr%C3%A9
-    free: false
-'Tinker Tailor Soldier Spy (2011) | ':
-  id: tinker-tailor-soldier-spy
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Tinker+Tailor+Soldier+Spy+2011
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Tinker+Tailor+Soldier+Spy
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Tinker+Tailor+Soldier+Spy+2011+trailer
-    free: false
-Our Man in Havana | Graham Greene:
-  id: our-man-in-havana-graham-greene
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Our+Man+in+Havana&author=Graham+Greene
     free: false
 The Count of Monte Cristo | Alexandre Dumas:
   id: the-count-of-monte-cristo-alexandre-dumas
@@ -7059,22 +7817,6 @@ Cryptonomicon | Neal Stephenson:
   - label: Open Library
     url: https://openlibrary.org/search?q=Cryptonomicon&author=Neal+Stephenson
     free: false
-Children of Time | Adrian Tchaikovsky:
-  id: children-of-time-adrian-tchaikovsky
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Children+of+Time&author=Adrian+Tchaikovsky
-    free: false
-The Big Clock | Kenneth Fearing:
-  id: the-big-clock-kenneth-fearing
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Big+Clock&author=Kenneth+Fearing
-    free: false
 Project Hail Mary | Andy Weir:
   id: project-hail-mary-andy-weir
   free: false
@@ -7083,14 +7825,6 @@ Project Hail Mary | Andy Weir:
   - label: Open Library
     url: https://openlibrary.org/search?q=Project+Hail+Mary&author=Andy+Weir
     free: false
-The Diary of Samuel Pepys | Samuel Pepys:
-  id: the-diary-of-samuel-pepys-samuel-pepys
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Diary+of+Samuel+Pepys&author=Samuel+Pepys
-    free: false
 And Then There Were None | Agatha Christie:
   id: and-then-there-were-none-agatha-christie
   free: false
@@ -7098,42 +7832,6 @@ And Then There Were None | Agatha Christie:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=And+Then+There+Were+None&author=Agatha+Christie
-    free: false
-The Friends of Eddie Coyle | George V. Higgins:
-  id: the-friends-of-eddie-coyle-george-v-higgins
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Friends+of+Eddie+Coyle&author=George+V.+Higgins
-    free: false
-'Rear Window (1954) | ':
-  id: rear-window
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Rear+Window+1954
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Rear+Window
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Rear+Window+1954+trailer
-    free: false
-'Das Boot (1981) | ':
-  id: das-boot
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Das+Boot+1981
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Das+Boot
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Das+Boot+1981+trailer
     free: false
 'Heat (1995) | ':
   id: heat
@@ -7149,20 +7847,6 @@ The Friends of Eddie Coyle | George V. Higgins:
   - label: Trailer
     url: https://www.youtube.com/results?search_query=Heat+1995+trailer
     free: false
-'Memories of Murder (2003) | ':
-  id: memories-of-murder
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Memories+of+Murder+2003
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Memories+of+Murder
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Memories+of+Murder+2003+trailer
-    free: false
 Cod | Mark Kurlansky:
   id: cod-mark-kurlansky
   free: false
@@ -7171,20 +7855,6 @@ Cod | Mark Kurlansky:
   - label: Open Library
     url: https://openlibrary.org/search?q=Cod&author=Mark+Kurlansky
     free: false
-'Chinatown (1974) | ':
-  id: chinatown
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Chinatown+1974
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Chinatown
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Chinatown+1974+trailer
-    free: false
 Dune Messiah | Frank Herbert:
   id: dune-messiah-frank-herbert
   free: false
@@ -7192,6 +7862,76 @@ Dune Messiah | Frank Herbert:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Dune+Messiah&author=Frank+Herbert
+    free: false
+'Master and Commander: The Far Side of the World (2003) | ':
+  id: master-and-commander-the-far-side-of-the-world
+  free: false
+  canonical: null
+  links:
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=Master+and+Commander%3A+The+Far+Side+of+the+World+2003
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=Master+and+Commander%3A+The+Far+Side+of+the+World
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=Master+and+Commander%3A+The+Far+Side+of+the+World+2003+trailer
+    free: false
+'Venice: A Maritime Republic | Frederic C. Lane':
+  id: venice-a-maritime-republic-frederic-c-lane
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Venice%3A+A+Maritime+Republic&author=Frederic+C.+Lane
+    free: false
+Anathem | Neal Stephenson:
+  id: anathem-neal-stephenson
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Anathem&author=Neal+Stephenson
+    free: false
+South Pole | Roald Amundsen:
+  id: south-pole-roald-amundsen
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=South+Pole&author=Roald+Amundsen
+    free: false
+The Day of the Jackal | Frederick Forsyth:
+  id: the-day-of-the-jackal-frederick-forsyth
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Day+of+the+Jackal&author=Frederick+Forsyth
+    free: false
+Hyperion | Dan Simmons:
+  id: hyperion-dan-simmons
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=Hyperion&author=Dan+Simmons
+    free: false
+What If? | Randall Munroe:
+  id: what-if-randall-munroe
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=What+If%3F&author=Randall+Munroe
+    free: false
+The Big Clock | Kenneth Fearing:
+  id: the-big-clock-kenneth-fearing
+  free: false
+  canonical: null
+  links:
+  - label: Open Library
+    url: https://openlibrary.org/search?q=The+Big+Clock&author=Kenneth+Fearing
     free: false
 Death's End | Cixin Liu:
   id: death-s-end-cixin-liu
@@ -7217,20 +7957,6 @@ Billion Dollar Whale | Tom Wright & Bradley Hope:
   - label: Open Library
     url: https://openlibrary.org/search?q=Billion+Dollar+Whale&author=Tom+Wright+
     free: false
-'Master and Commander: The Far Side of the World (2003) | ':
-  id: master-and-commander-the-far-side-of-the-world
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=Master+and+Commander%3A+The+Far+Side+of+the+World+2003
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=Master+and+Commander%3A+The+Far+Side+of+the+World
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=Master+and+Commander%3A+The+Far+Side+of+the+World+2003+trailer
-    free: false
 How to Plan a Crusade | Christopher Tyerman:
   id: how-to-plan-a-crusade-christopher-tyerman
   free: false
@@ -7238,14 +7964,6 @@ How to Plan a Crusade | Christopher Tyerman:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=How+to+Plan+a+Crusade&author=Christopher+Tyerman
-    free: false
-The Crusades Through Arab Eyes | Amin Maalouf:
-  id: the-crusades-through-arab-eyes-amin-maalouf
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Crusades+Through+Arab+Eyes&author=Amin+Maalouf
     free: false
 John Hawkwood | William Caferro:
   id: john-hawkwood-william-caferro
@@ -7263,14 +7981,6 @@ The Book of Deeds of Arms and of Chivalry | Christine de Pizan:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Book+of+Deeds+of+Arms+and+of+Chivalry&author=Christine+de+Pizan
     free: false
-'Venice: A Maritime Republic | Frederic C. Lane':
-  id: venice-a-maritime-republic-frederic-c-lane
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Venice%3A+A+Maritime+Republic&author=Frederic+C.+Lane
-    free: false
 The Medieval Super-Companies | Edwin S. Hunt:
   id: the-medieval-super-companies-edwin-s-hunt
   free: false
@@ -7287,30 +7997,6 @@ The Rise and Decline of the Medici Bank | Raymond de Roover:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Rise+and+Decline+of+the+Medici+Bank&author=Raymond+de+Roover
     free: false
-Anathem | Neal Stephenson:
-  id: anathem-neal-stephenson
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Anathem&author=Neal+Stephenson
-    free: false
-Blood Meridian | Cormac McCarthy:
-  id: blood-meridian-cormac-mccarthy
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Blood+Meridian&author=Cormac+McCarthy
-    free: false
-South Pole | Roald Amundsen:
-  id: south-pole-roald-amundsen
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=South+Pole&author=Roald+Amundsen
-    free: false
 Malice | Keigo Higashino:
   id: malice-keigo-higashino
   free: false
@@ -7318,22 +8004,6 @@ Malice | Keigo Higashino:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Malice&author=Keigo+Higashino
-    free: false
-The Day of the Jackal | Frederick Forsyth:
-  id: the-day-of-the-jackal-frederick-forsyth
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Day+of+the+Jackal&author=Frederick+Forsyth
-    free: false
-Hyperion | Dan Simmons:
-  id: hyperion-dan-simmons
-  free: false
-  canonical: null
-  links:
-  - label: Open Library
-    url: https://openlibrary.org/search?q=Hyperion&author=Dan+Simmons
     free: false
 Independent Review on the Care Given to Mrs Elaine Bromiley | Michael Harmer (2005):
   id: independent-review-on-the-care-given-to-mrs-elaine-bromiley-michael-ha

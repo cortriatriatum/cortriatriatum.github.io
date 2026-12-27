@@ -108,7 +108,7 @@ title: The consumption list
   </div>
 
   <h2 id="queue">The queue</h2>
-  <p class="cl-sub">In the order I am working through it, mixing topic, format and length. Where someone explains an idea better than its first source does, the entry is their version, with the original credited under it. The first 162 cover the ground; the rest go deeper, in no strict order. Size, roughly: S under an hour, M one to four, L four to twelve, XL more.</p>
+  <p class="cl-sub">In the order I am working through it, mixing topic, format and length. Where someone explains an idea better than its first source does, the entry is their version, with the original credited under it. Music, poems, pictures, films and novels are always the work itself. The first 217 cover the ground; the rest go deeper, in no strict order. Size, roughly: S under an hour, M one to four, L four to twelve, XL more.</p>
   <ol id="clQueue">
   {%- for i in _queue %}
     {%- assign _k = i.title | append: " | " | append: i.creator %}{%- assign L = _links[_k] %}
@@ -155,9 +155,9 @@ title: The consumption list
   var GROUPS = [['Books', ['Book', 'Graphic novel', 'Story']],
     ['Essays & posts', ['Essay', 'Blog', 'Blog post', 'Blog series', 'Post', 'Comment', 'Letter', 'Letters', 'Newsletter', 'Memo', 'List', 'Magazine']],
     ['Papers & reports', ['Paper', 'Report', 'Filing', 'Testimony', 'Post-mortem', 'Series']],
-    ['Music', ['Music']], ['Film & TV', ['Film', 'Documentary', 'TV']],
+    ['Music', ['Music']], ['Poems', ['Poem']], ['Pictures & buildings', ['Artwork', 'Building']], ['Film, TV & stage', ['Film', 'Documentary', 'TV', 'Comedy', 'Dance']],
     ['Videos & talks', ['Video', 'Clip', 'Talk', 'Speech', 'Lecture', 'Lectures']], ['Podcasts', ['Podcast']],
-    ['Games & interactives', ['Game', 'Interactive']], ['Other', []]];
+    ['Games & interactives', ['Game', 'Interactive']], ['Taste & make', ['Taste', 'Make']], ['Other', []]];
   var groupOf = {}, gc = {}; GROUPS.forEach(function (g) { g[1].forEach(function (t) { groupOf[t] = g[0]; }); });
   items.forEach(function (li) { li._g = groupOf[li.dataset.type] || 'Other'; gc[li._g] = (gc[li._g] || 0) + 1; });
   chips('clTypes', GROUPS.filter(function (g) { return gc[g[0]]; }).map(function (g) { return { v: g[0], label: g[0] + ' ' + gc[g[0]] }; }), 'type');
