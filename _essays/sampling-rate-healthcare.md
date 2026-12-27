@@ -11,6 +11,33 @@ route_text: "#FFFFFF"
 transfers: [medicines-missing-experiments]
 image: /img/og/sampling-rate-healthcare.png
 
+# Check yourself (see WRITING.md). Each "source" is copied word for word from the essay below;
+# tools/check_site.py fails the build if the essay stops saying it.
+prompts:
+  - id: aliasing
+    q: "Sampling a signal too slowly loses detail. What worse thing can it do?"
+    a: "It can make you misread the signal entirely. Engineers call this distortion aliasing."
+    source: "Sample too slowly and the signal is misread"
+  - id: rate
+    q: "By the essay’s rough estimate, how often do physicians sample the health of the U.S. population?"
+    a: "About three times a year, for about four in five people. It is approximate: the visit count is from 2018 and the share of people seen is from 2020."
+    source: "physicians sample the health of four in five people about three times a year"
+  - id: masked
+    q: "How does blood pressure show that sparse sampling can mislead, not just miss things?"
+    a: "In masked hypertension, the clinic reading looks normal while pressure over the day runs high. In a study of nearly 64,000 patients, it carried a greater risk of death than sustained hypertension."
+    source: "normal in clinic but high over the day"
+  - id: cost
+    q: "In signal processing, sampling faster costs only storage. What does it cost in medicine?"
+    a: "Each extra measurement is another chance for noise, a false alarm, or a finding that leads to unneeded tests and treatment. In the Apple Heart Study, only 34 percent of notified participants who later wore an ECG patch showed atrial fibrillation on it."
+    source: "every extra measurement is another chance for noise, a false alarm"
+  - id: bet
+    q: "What does the author bet that higher sampling rates will bring, and who may pay for it first?"
+    a: "Lower morbidity and mortality and, after a few cycles, fewer interventions. The first generations may pay, through too much intervention in some places and too little in others, while the system is calibrated."
+    source: "The first generations may pay for that learning"
+  - id: apply
+    kind: apply
+    q: "Pick one signal you rely on, in yourself, a patient, or a machine. How often is it sampled, what could happen between samples, and what would you do differently if you saw it?"
+
 # Provenance. The original is shown on the page under "Original", compared word by word under "Markup",
 # and printed in the PDF appendix. Never edit it after publishing.
 original_title: "Venture’s Opportunity to Commercialize a Preventative Healthcare System"
@@ -160,6 +187,11 @@ edits:
     what: "“that widens a physician’s view of their patient’s physiology and disease” became “behavior and disease patterns”; “By backing the companies … venture capital can” became “By backing teams … funders and communities can.”"
     why: "My revision."
     by: Rick
+  - where: "Check yourself"
+    what: "Added six review questions under the essay. The essay’s text did not change."
+    why: "Every essay now has them, so readers can test what they kept and return to it."
+    by: Rick
+    words: Claude
 
 # References, in order of first citation. `quote` is verbatim from `where`.
 references:

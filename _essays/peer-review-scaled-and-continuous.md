@@ -19,7 +19,7 @@ prompts:
     a: "Two or three reviewers judge a paper once, usually without the raw data or the experiment in front of them, so they cannot verify provenance or reliably catch fraud. Yet that single judgment is treated as a permanent label of quality."
     source: "reviewers rarely see the raw data or the actual experiment being performed"
   - id: pay-twice
-    q: "Where, in the essay's account, do scientists pay twice for their own work?"
+    q: "Where, in the essay’s account, do scientists pay twice for their own work?"
     a: "Publicly funded scientists pay journals to publish (about a billion dollars in open-access fees to the five largest publishers, 2015 to 2018), review for free, and then their institutions pay again to read the result."
     source: "charging the producer when they wish to consume their own collective product"
   - id: crowd

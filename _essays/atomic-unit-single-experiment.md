@@ -11,6 +11,33 @@ route_text: "#FFFFFF"
 transfers: [peer-review-scaled-and-continuous]
 image: /img/og/atomic-unit-single-experiment.png
 
+# Check yourself (see WRITING.md). Each "source" is copied word for word from the essay below;
+# tools/check_site.py fails the build if the essay stops saying it.
+prompts:
+  - id: unit
+    q: "What does the essay say is the basic unit of scientific information, and what is the literature built from instead?"
+    a: "A single experiment. The literature is built from papers instead, which get molded into tidy narratives."
+    source: "The atomic unit of scientific information is a single experiment"
+  - id: file-drawer
+    q: "Why do null results go missing: mostly because journals reject them, or for some other reason?"
+    a: "Mostly because no one writes them up. In the study the essay cites, strong results were 40 percentage points more likely to be published than null ones."
+    source: "mostly because the null results are never written up"
+  - id: design-first
+    q: "What happens to the share of positive results when journals accept a study on its design, before the results are known?"
+    a: "It falls from 96 percent to 44 percent. The essay takes this as evidence that rewarding design already works."
+    source: "the share of positive results falls from 96 percent to 44 percent"
+  - id: weak-null
+    q: "Does the essay treat every null result as equally worth having? Why or why not?"
+    a: "No. A null result from a weak design teaches little, so the reward should go to the design and not to the outcome."
+    source: "A null result from a weak design teaches little"
+  - id: machines
+    q: "Why can better AI not simply make up for experiments that were never shared?"
+    a: "A model learns only from what was shared. Trained on a literature that favors positive results, it amplifies that bias. The essay does leave open whether better models will make a database of experiments unnecessary."
+    source: "they absorb what we choose to include and remain blind to what we leave out"
+  - id: apply
+    kind: apply
+    q: "Pick one experiment, yours or a colleague’s, that never reached a paper. What would a stranger need to know about its design, protocol, and result to use it?"
+
 # Provenance: my own draft, before any edits by Claude.
 original_title: "The atomic unit of scientific information is a single experiment"
 original_byline: "Rewarding robust design is the antidote to the mangled mess that is the published and peer reviewed scientific corpus today"
@@ -205,6 +232,11 @@ edits:
     what: "“Robust design and single experiment publication may be…” became “Incentivizing robust design and single-experiment publication may be the antidote to publication bias.”"
     why: "My revision, November 24. (Claude capitalized the first word, lowercased “robust,” and hyphenated “single-experiment.”)"
     by: Rick
+  - where: "Check yourself"
+    what: "Added six review questions under the essay. The essay’s text did not change."
+    why: "Every essay now has them, so readers can test what they kept and return to it."
+    by: Rick
+    words: Claude
 
 references:
   - id: errington2021

@@ -13,7 +13,8 @@ Checks every HTML page outside the me/ redirect stubs:
   - Cite and Share: the #citable registry parses, every data-cite-id / data-cite-panel / data-share on the
     page names an entry in it, and every entry has what the citation formats need.
   - Check yourself: on each essay, every prompt has a question; every prompt that is not kind: apply has an
-    answer and a source, and the source appears word for word in the essay's text.
+    answer and a source, and the source appears word for word in the essay's text. Every essay has 3 to 6
+    prompts, at most one of them kind: apply.
 Exits 1 and lists the problems if any check fails.
 """
 import html
@@ -165,6 +166,11 @@ def check_prompts(rel, raw):
     body = re.search(r'id="view-revised"[^>]*>(.*?)(?:<section class="recall"|<section class="refs")', raw, re.S)
     text = _norm(re.sub(r"<[^>]+>", " ", body.group(1))) if body else ""
     out, seen = [], set()
+    here = [p for p in data if p.get("url") == url]
+    if not 3 <= len(here) <= 6:
+        out.append(f"{rel}: has {len(here)} Check yourself prompts; every essay needs 3 to 6 (see WRITING.md)")
+    if sum(p.get("kind") == "apply" for p in here) > 1:
+        out.append(f"{rel}: more than one kind: apply prompt")
     for p in data:
         if p.get("url") != url:
             continue

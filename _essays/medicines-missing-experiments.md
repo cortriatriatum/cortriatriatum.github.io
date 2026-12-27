@@ -11,6 +11,33 @@ route_text: "#FFFFFF"
 transfers: [peer-review-scaled-and-continuous, sampling-rate-healthcare]
 image: /img/og/medicines-missing-experiments.png
 
+# Check yourself (see WRITING.md). Each "source" is copied word for word from the essay below;
+# tools/check_site.py fails the build if the essay stops saying it.
+prompts:
+  - id: two-rooms
+    q: "Clinics are full of open questions. Why, in the essay’s account, do so few of them reach a laboratory?"
+    a: "The people who see the questions rarely run experiments, and the people who run experiments rarely see patients. Few can do both, and fewer have protected, paid time for it."
+    source: "few have both skill sets, and fewer still are provided protected and paid time to do both"
+  - id: scale
+    q: "Why not close the gap by training more physician-scientists?"
+    a: "They are essential, but training them does not scale. They were about 1.5 percent of American physicians in 2012, and the two degrees take about eight years before residency even starts."
+    source: "the physician-scientist cohort is not a scalable solution"
+  - id: funded
+    q: "What does the essay say often decides research questions, ahead of what clinicians and patients need to know?"
+    a: "What can be funded. When patients and clinicians are asked what they want studied, their priorities differ from the research being done."
+    source: "than by what can be funded"
+  - id: map
+    q: "What does it mean to write out care the way programmers write code, and what would that show?"
+    a: "Every step of a disease and its care is written explicitly and in order, with the evidence behind it noted. The weak spots show which decisions would benefit from a trial or an experiment."
+    source: "every step must be written explicitly, and chronologically, or the program fails"
+  - id: which
+    q: "Not every clinical question deserves an experiment. Which three features mark the ones that do?"
+    a: "They recur, they carry high stakes, and they rest on weak evidence."
+    source: "the questions that recur, carry high stakes, and rest on weak evidence warrant further investigation"
+  - id: apply
+    kind: apply
+    q: "Pick one clinical decision you make, study, or have faced as a patient. What comes just before and after it, and what is the best evidence behind it?"
+
 # Provenance. The original is shown on the page under "Original", compared word by word under "Markup",
 # and printed in the PDF appendix. Never edit it after publishing.
 original_date: "2026-11-16"
@@ -199,6 +226,11 @@ edits:
     what: "Dropped “and should be”; the essay now argues “for a scaled solution, bridging biomedical labs to the patient bedside”; the map is “a shared map of clinical context.”"
     why: "My revision, November 18."
     by: Rick
+  - where: "Check yourself"
+    what: "Added six review questions under the essay. The essay’s text did not change."
+    why: "Every essay now has them, so readers can test what they kept and return to it."
+    by: Rick
+    words: Claude
 
 references:
   - id: ely2007

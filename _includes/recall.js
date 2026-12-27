@@ -107,7 +107,7 @@
     var claims = mine.filter(function (p) { return p.kind !== "apply"; }).map(function (p) { return "- " + p.a; }).join("\n");
     var marks = window.ReaderMarks ? ReaderMarks.list(location.pathname) : [];
     var hl = marks.length ? "\nPassages I highlighted:\n" + marks.map(function (h) { return "> " + h.exact.replace(/\s+/g, " ").trim(); }).join("\n") + "\n" : "";
-    var text = 'I am reading "' + title + '" by Rick Mathews (' + here + ").\nIts main claims, in the author's words:\n" + claims +
+    var text = 'I am reading "' + title + '" by Rick Mathews (' + here + ").\nIts main claims, in summary:\n" + claims +
       "\n" + hl + "\nMy context: " + field + ".\n1. Explain how this argument applies to my context, concretely.\n2. Give the strongest objection someone in my field would raise." +
       "\n3. Say what evidence would show the argument is wrong for my field.\n4. Ask me two questions that test whether I understood it.\n" +
       "Quote the essay where you rely on it. If you cannot open the link, say so instead of guessing what it says.";

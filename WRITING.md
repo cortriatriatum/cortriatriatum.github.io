@@ -39,7 +39,7 @@ Each essay has a web page at `/essays/<name>/` and a PDF. Both come from one Mar
 
 ## Check yourself (review prompts under an essay)
 
-Optional. Under `prompts:` in an essay's front matter, list 3 to 6 questions about its central ideas, not its
+Every essay has these; the site check fails without them. Under `prompts:` in the front matter, list 3 to 6 questions about its central ideas, not its
 trivia. Each has an `id`, a `q`, an answer `a`, and a `source`: words copied exactly from the essay that the
 answer rests on. The site check fails if the essay stops containing a source, so a revision cannot leave a
 prompt teaching something the essay no longer says. Add at most one `kind: apply` prompt (a question about the
