@@ -3,7 +3,7 @@
 # should be copied; BibTeX and RIS are generated from these fields in _includes/cite-share.js.
 # kind: article | preprint | chapter | abstract. venue: the grey line under the title.
 # authors, cite_title, journal/book, volume, issue, pages, doi: the same facts as fields, for BibTeX and RIS.
-# pmid: PubMed ID, when the listing links to PubMed.
+# pmid, pmcid: PubMed and PubMed Central IDs, for every paper that has them (checked against PubMed on 2026-12-27).
 # et_al: true when the author list is truncated (the full list is in the DOI record).
 - kind: article
   year: 2026
@@ -19,6 +19,7 @@
   issue: "3"
   pages: H869-H873
   doi: "10.1152/ajpheart.00741.2025"
+  pmid: "41677334"
 - kind: preprint
   year: 2026
   first_author: true
@@ -31,6 +32,8 @@
   journal: Res Sq
   number: rs.3.rs-10021035
   doi: "10.21203/rs.3.rs-10021035/v1"
+  pmid: "42427849"
+  pmcid: PMC13345516
 - kind: article
   year: 2025
   title: Thromboprophylaxis with intermediate dose enoxaparin during asparaginase containing induction for young adults with acute lymphoblastic leukemia
@@ -45,6 +48,8 @@
   issue: "1"
   pages: "34-43"
   doi: "10.1080/10428194.2024.2405874"
+  pmid: "39291957"
+  pmcid: PMC11695150
 - kind: article
   year: 2024
   first_author: true
@@ -59,6 +64,7 @@
   pages: "150743"
   doi: "10.1016/j.bbrc.2024.150743"
   pmid: "39393311"
+  pmcid: PMC11601061
 - kind: article
   year: 2024
   first_author: true
@@ -74,6 +80,7 @@
   pages: "122-129"
   doi: "10.1097/MOH.0000000000000809"
   pmid: "38359323"
+  pmcid: PMC10977858
 - kind: article
   year: 2024
   first_author: true
@@ -89,6 +96,7 @@
   pages: "2290916"
   doi: "10.1080/09537104.2023.2290916"
   pmid: "38099327"
+  pmcid: PMC10805383
 - kind: article
   year: 2024
   title: "Comparison of bleeding and thrombotic outcomes in veno-venous extracorporeal membrane oxygenation: heparin versus bivalirudin"
@@ -103,6 +111,8 @@
   issue: "4"
   pages: "566-576"
   doi: "10.1111/ejh.14146"
+  pmid: "38088062"
+  pmcid: PMC11034845
 - kind: article
   year: 2023
   title: Estrogen-based hormonal therapy and the risk of thrombosis in COVID-19 patients
@@ -117,6 +127,8 @@
   issue: "5"
   pages: "678-686"
   doi: "10.1111/ejh.14061"
+  pmid: "37519103"
+  pmcid: PMC11019854
 - kind: article
   year: 2023
   title: "Clinical outcomes of patients referred for asymptomatic neutropenia: a focus on racial disparities in hematology"
@@ -130,6 +142,8 @@
   issue: "1"
   pages: "41-46"
   doi: "10.1111/ejh.13963"
+  pmid: "36951011"
+  pmcid: PMC10272056
 - kind: article
   year: 2022
   first_author: true
@@ -156,6 +170,8 @@
   issue: "2"
   pages: "020801"
   doi: "10.1115/1.4051765"
+  pmid: "34254640"
+  pmcid: PMC8628846
 - kind: article
   year: 2021
   title: Heparan sulfate proteoglycan glypican-1 and platelet endothelial cell adhesion molecule 1 cooperate in shear-induced endothelial nitric oxide production
@@ -170,6 +186,7 @@
   pages: "11386"
   doi: "10.1038/s41598-021-90941-w"
   pmid: "34059731"
+  pmcid: PMC8166914
 - kind: article
   year: 2021
   title: The glycocalyx core protein glypican-1 protects vessel wall endothelial cells from stiffness-mediated dysfunction and disease
@@ -184,6 +201,7 @@
   pages: "1592-1605"
   doi: "10.1093/cvr/cvaa201"
   pmid: "32647868"
+  pmcid: PMC8152694
 - kind: article
   year: 2017
   title: Endothelial glycocalyx-mediated nitric oxide production in response to selective atomic force microscopy pulling
@@ -198,6 +216,7 @@
   pages: "101-108"
   doi: "10.1016/j.bpj.2017.05.033"
   pmid: "28700908"
+  pmcid: PMC5510764
 - kind: preprint
   year: 2023
   title: "Real-world comparison of bleeding and thrombotic outcomes in V-V ECMO: heparin versus bivalirudin"

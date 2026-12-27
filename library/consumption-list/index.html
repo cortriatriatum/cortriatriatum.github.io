@@ -43,6 +43,7 @@ title: The consumption list
     .cl-tools { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; padding: 10px 0; background: color-mix(in srgb, var(--tint) 94%, transparent);
       -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-bottom: 1.5px solid var(--ink); margin-bottom: 14px; }
     .cl-tools input[type=search] { font: 15px var(--grot); padding: 8px 12px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--paper); color: var(--ink); min-width: 220px; flex: 1 1 220px; }
+    #clTypes, #clSizes { display: flex; flex-wrap: wrap; gap: 6px; }
     .cl-chip { all: unset; cursor: pointer; font: 600 13px/1 var(--grot); padding: 7px 10px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--paper); color: var(--ink); }
     .cl-chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
     .cl-chip:focus-visible { outline: 2px solid var(--pop); outline-offset: 2px; }
@@ -64,7 +65,7 @@ title: The consumption list
       border-radius: 14px; padding: 14px 16px; box-shadow: 0 10px 30px rgba(0,0,0,.18); font: 16px/1.45 var(--body); }
     .cl-toast p { margin: 0 0 10px; }
     .cl-toast .row { display: flex; gap: 8px; }
-    @media (max-width: 760px) { .cl-head { grid-template-columns: 1fr; } .cl-head .vig { display: none; } .cl-it { grid-template-columns: 34px minmax(0, 1fr); } .cl-tag { grid-column: 2; } .cl-it > span { grid-column: 2; min-width: 0; } .cl-it .cl-links a { display: inline-block; white-space: normal; } .cl-tell { grid-column: 2; justify-self: start; color: var(--ink); border-color: var(--rule); } }
+    @media (max-width: 760px) { #clTypes { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; padding: 3px; } #clTypes::-webkit-scrollbar { display: none; } #clTypes .cl-chip { flex: none; } .cl-head { grid-template-columns: 1fr; } .cl-head .vig { display: none; } .cl-it { grid-template-columns: 34px minmax(0, 1fr); } .cl-tag { grid-column: 2; } .cl-it > span { grid-column: 2; min-width: 0; } .cl-it .cl-links a { display: inline-block; white-space: normal; } .cl-tell { grid-column: 2; justify-self: start; color: var(--ink); border-color: var(--rule); } }
       .cl-it { scroll-margin-top: 84px; }
     .cl-it:target { background: color-mix(in srgb, var(--sun) 35%, var(--paper)); }
     a.cl-n { color: var(--soft); text-decoration: none; } a.cl-n:hover, a.cl-n:focus-visible { color: var(--pop); text-decoration: underline; }
@@ -150,9 +151,16 @@ title: The consumption list
       b.addEventListener('click', function () { state[key] = state[key] === v.v ? '' : v.v; box.querySelectorAll('.cl-chip').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b && state[key] === v.v)); }); apply(); });
       box.appendChild(b); });
   }
-  var tc = {}; items.forEach(function (li) { tc[li.dataset.type] = (tc[li.dataset.type] || 0) + 1; });
-  var top = Object.keys(tc).sort(function (a, b) { return tc[b] - tc[a]; }).slice(0, 6);
-  chips('clTypes', top.map(function (t) { return { v: t, label: t + ' ' + tc[t] }; }), 'type');
+  /* Every type belongs to one button, so nothing on the list is missing from the filters. Unlisted types fall under Other. */
+  var GROUPS = [['Books', ['Book', 'Graphic novel', 'Story']],
+    ['Essays & posts', ['Essay', 'Blog', 'Blog post', 'Blog series', 'Post', 'Comment', 'Letter', 'Letters', 'Newsletter', 'Memo', 'List', 'Magazine']],
+    ['Papers & reports', ['Paper', 'Report', 'Filing', 'Testimony', 'Post-mortem', 'Series']],
+    ['Music', ['Music']], ['Film & TV', ['Film', 'Documentary', 'TV']],
+    ['Videos & talks', ['Video', 'Clip', 'Talk', 'Speech', 'Lecture', 'Lectures']], ['Podcasts', ['Podcast']],
+    ['Games & interactives', ['Game', 'Interactive']], ['Other', []]];
+  var groupOf = {}, gc = {}; GROUPS.forEach(function (g) { g[1].forEach(function (t) { groupOf[t] = g[0]; }); });
+  items.forEach(function (li) { li._g = groupOf[li.dataset.type] || 'Other'; gc[li._g] = (gc[li._g] || 0) + 1; });
+  chips('clTypes', GROUPS.filter(function (g) { return gc[g[0]]; }).map(function (g) { return { v: g[0], label: g[0] + ' ' + gc[g[0]] }; }), 'type');
   chips('clSizes', ['S', 'M', 'L', 'XL'].map(function (s) { return { v: s, label: s }; }), 'size');
   var nFree = items.filter(function (li) { return li.dataset.free === '1'; }).length;
   if (nFree) { var fb = document.createElement('button'); fb.type = 'button'; fb.className = 'cl-chip'; fb.textContent = 'Free ' + nFree; fb.setAttribute('aria-pressed', 'false');
@@ -161,7 +169,7 @@ title: The consumption list
   q.addEventListener('input', function () { state.q = q.value.trim().toLowerCase(); apply(); });
   function apply() {
     var n = 0, total = items.length;
-    items.forEach(function (li) { var ok = (!state.type || li.dataset.type === state.type) && (!state.size || li.dataset.size === state.size) && (!state.q || li.dataset.text.indexOf(state.q) >= 0) && (!state.free || li.dataset.free === '1');
+    items.forEach(function (li) { var ok = (!state.type || li._g === state.type) && (!state.size || li.dataset.size === state.size) && (!state.q || li.dataset.text.indexOf(state.q) >= 0) && (!state.free || li.dataset.free === '1');
       li.hidden = !ok; if (ok) n++; });
     count.textContent = n + ' of ' + total;
   }

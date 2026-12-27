@@ -202,6 +202,8 @@
     .edits .where { white-space: nowrap; color: var(--sub); }
     .who { font-variant: small-caps; letter-spacing: .04em; white-space: nowrap; }
     .who.claude { color: #8a4b0f; } .who.rick { color: #1d4f8a; }
+    .fulllog { margin-top: 1.4em; }
+    .fulllog summary { cursor: pointer; font-weight: 600; margin-bottom: .8em; }
     .why { display: block; color: var(--sub); font-style: italic; margin-top: 2px; }
 
     .note { font-size: .88em; border-left: 2px solid var(--rule); padding: 2px 0 2px 12px; margin: 0 0 1.2em; text-indent: 0 !important; }
@@ -308,8 +310,21 @@
 
   {%- if page.edits %}
   <div class="view" data-version="edits" id="view-edits" role="tabpanel" hidden>
-    <h2 class="sec-h">Edit log</h2>
-    <p class="legend"><span class="who rick">Rick</span> or <span class="who claude">Claude</span> under <em>Decided</em> is who chose the change; <em>Words</em> is who wrote the new wording, when someone else did.</p>
+    {%- assign keyed = page.edits | where: "key", true %}
+    <h2 class="sec-h">{% if keyed.size > 0 %}Main changes{% else %}Edit log{% endif %}</h2>
+    <p class="legend"><span class="who rick">Rick</span> or <span class="who claude">Claude</span> under <em>Decided</em> is who chose the change; <em>Words</em> is who wrote the new wording, when someone else did.{% if keyed.size > 0 %} These are the changes to the argument and the corrections; the full log is below them.{% endif %}</p>
+    {%- if keyed.size > 0 %}
+    <table class="edits">
+      <thead><tr><th>Where</th><th>Change</th><th>Decided</th><th>Words</th></tr></thead>
+      <tbody>
+      {%- for e in keyed %}
+        <tr><td class="where">{{ e.where }}</td><td>{{ e.what }}{% if e.why %}<span class="why">{{ e.why }}</span>{% endif %}</td>
+          <td><span class="who {{ e.by | downcase }}">{{ e.by }}</span></td><td>{% if e.words %}<span class="who {{ e.words | downcase }}">{{ e.words }}</span>{% endif %}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    <details class="fulllog"><summary>Every logged edit ({{ page.edits | size }})</summary>
+    {%- endif %}
     <table class="edits">
       <thead><tr><th>Where</th><th>Change</th><th>Decided</th><th>Words</th></tr></thead>
       <tbody>
@@ -319,6 +334,7 @@
       {%- endfor %}
       </tbody>
     </table>
+    {%- if keyed.size > 0 %}</details>{% endif %}
   </div>
   {%- endif %}
 

@@ -65,7 +65,7 @@ editing: >-
   On November 18 I revised it again by hand.
   On December 27 I asked Claude to argue
   the case against this essay. It drafted this revision, credited earlier work and answered the strongest objection, and I
-  reviewed it before publishing.
+  am reviewing its new sources one by one.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new wording.
 edits:
@@ -160,6 +160,7 @@ edits:
     what: "New paragraph from my earlier notes: no human can read every paper; summarizing papers is not the solution; the calculator comparison (new numbers) and atherosclerosis. Characterized existing tools (Consensus, Elicit, scite, SemMedDB, nanopublications) and said where they stop: none that I know of is built around the experiment itself."
     why: "Places my idea honestly against what already exists."
     by: Rick
+    key: true
     words: Claude
   - where: "¶9"
     what: "New paragraph: semaglutide (Ozempic) and smoking, cited; Swanson’s fish oil and Raynaud’s syndrome; literature-based discovery and computational drug repurposing as formalized fields; their limit is the biased, detail-poor literature they mine."
@@ -170,6 +171,7 @@ edits:
     what: "New paragraph: language-model agents may make this architecture unnecessary, or general intelligence may; or experiment-level data may keep lasting value. I say plainly I lack the expertise to judge."
     why: "My direction; honesty about the strongest counterargument and my limits."
     by: Rick
+    key: true
     words: Claude
   - where: "¶3, ¶8"
     what: "“What goes into peer review is rarely what comes out” became “What goes in is rarely what comes out in publication”; “Each works from what papers chose to report” became “Most work…”"
@@ -215,6 +217,7 @@ edits:
     what: "Cut the paragraph on stochastic and deterministic science."
     why: "My revision, November 18."
     by: Rick
+    key: true
   - where: "¶5"
     what: "Moved after the paragraph on the scientific method; cut my estimate that unpublished negative and inconclusive results outnumber published positive results."
     why: "My revision, November 18."
@@ -235,6 +238,7 @@ edits:
     what: "“Robust design and single experiment publication may be…” became “Incentivizing robust design and single-experiment publication may be the antidote to publication bias.”"
     why: "My revision, November 24. (Claude capitalized the first word, lowercased “robust,” and hyphenated “single-experiment.”)"
     by: Rick
+    key: true
   - where: "Check yourself"
     what: "Added six review questions under the essay. The essay’s text did not change."
     why: "Every essay now has them, so readers can test what they kept and return to it."
@@ -244,18 +248,22 @@ edits:
     what: "“Rewarding design already works” became “appears to work,” and the 96 and 44 percent figures are now identified as psychology."
     why: "The study compares two kinds of psychology papers; it does not prove cause or cover other fields."
     by: Claude
+    key: true
   - where: "¶7"
     what: "New paragraph on trial registries as a working example of the single experiment as a public record, including the missed deadlines."
     why: "The best real-world evidence for the idea, and its best warning."
     by: Claude
+    key: true
   - where: "¶9"
     what: "Replaced “None that I know of is built around the experiment itself” with a paragraph crediting an ontology of experiments (2006), single figure publications (2015), and Octopus."
     why: "The old claim was too strong; earlier projects come close."
     by: Claude
+    key: true
   - where: "¶11"
     what: "New paragraph: the case that single, small experiments mislead, and the answer that the experiment is “the unit of record, not the unit of belief.”"
     why: "Answers the best opposing case and sharpens the thesis."
     by: Claude
+    key: true
 
 references:
   - id: errington2021

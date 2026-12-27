@@ -72,7 +72,7 @@ editing: >-
   sampling faster; Claude then tightened it and added the blood pressure and smartwatch evidence.
   On December 27 I asked Claude to argue
   the case against this essay. It drafted this revision, replaced a source that had been retracted, and I
-  reviewed it before publishing.
+  am reviewing its new sources one by one.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new words.
 edits:
@@ -80,6 +80,7 @@ edits:
     what: "“Venture’s Opportunity to Commercialize a Preventative Healthcare System” became “The Sampling Rate in Healthcare Is Abysmal.”"
     why: "My new title; the essay is about the sampling idea first and venture second."
     by: Rick
+    key: true
   - where: "¶1"
     what: "New opening: there is no such thing as a moving picture, only still frames shown fast enough to fool the eye; flip books moved up from ¶2."
     why: "From my notes. My note said “24 still frames a second” for video; 24 is the frame rate of film, so the sentence now says film."
@@ -130,6 +131,7 @@ edits:
     what: "“An analysis of amenable deaths in 137 countries … 15.6 million excess deaths each year” became “In 137 low- and middle-income countries in 2016, 8.6 million deaths were amenable to health care: 5.0 million among people who received poor-quality care and 3.6 million among people who did not use care at all.”"
     why: "The 15.6 million figure counts all excess deaths, including those preventable by public health measures; the study puts deaths amenable to health care at 8.6 million. The study covers low- and middle-income countries only, not the United States."
     by: Claude
+    key: true
   - where: "¶7"
     what: "“The role for venture capital catalyzing commercialization of high growth industries has long been recognized” became “Venture capital is best known for nurturing young industries, as it did computing,” with Zider’s caution that the legend is partly myth."
     why: "The cited HBR article argues that most venture money goes to later-stage companies, not that venture’s catalytic role is settled."
@@ -181,10 +183,12 @@ edits:
     what: "Cut the opening on venture capital and the market the pandemic accelerated, with its two citations (Zider; Mantena and Keshavjee); new opening “Useful data streams also lie under unturned stones.” Kept the consent sentence."
     why: "My revision, away from the venture pitch. My words were “Efficient data streams exist under unturned rocks.”"
     by: Rick
+    key: true
   - where: "¶9"
     what: "New paragraph: sampling faster is not free; a bet that populations sampling at higher rates will see lower morbidity and mortality and, after a few cycles, fewer interventions, with the first generations paying through too much or too little intervention."
     why: "My idea and draft wording, from my hand edit; Claude rewrote it and added the contrast with signal processing, the Apple Heart Study figures on unconfirmed notifications and follow-up care, and the closing “calibrated system.”"
     by: Rick
+    key: true
     words: Claude
   - where: "¶10"
     what: "“that widens a physician’s view of their patient’s physiology and disease” became “behavior and disease patterns”; “By backing the companies … venture capital can” became “By backing teams … funders and communities can.”"
@@ -201,19 +205,23 @@ edits:
     what: "Replaced the blood pressure source. Banegas et al. (N Engl J Med, 2018) was retracted in January 2020 for inaccuracies in its database and analyses. The new source, Staplin et al. (Lancet, 2023), analyzes the same Spanish registry with longer follow-up; Yang et al. (JAMA, 2019) is an independent cohort. The claim changed with the evidence: masked hypertension carried about the same added risk as sustained hypertension, not a greater one."
     why: "The original source should not have been cited. The self-check question that repeated it is corrected too."
     by: Claude
+    key: true
   - where: "¶2"
     what: "Credited Amin Arbabian of Stanford, who called for “Nyquist rate” health monitoring in a 2018 talk at the University of Washington."
     why: "He framed the problem this way before I did."
     by: Rick
+    key: true
     words: Claude
   - where: "¶3"
     what: "Added that general health checks have not reduced deaths in randomized trials."
     why: "The strongest evidence against a simple “see the doctor more often” reading of this essay."
     by: Claude
+    key: true
   - where: "¶10"
     what: "New paragraph: two trials where closer monitoring did not help, two where it did, and three conditions under which a higher sampling rate is useful. The bet that follows now depends on those conditions."
     why: "Answers the best opposing case. The essay previously argued for more sampling without saying when it fails."
     by: Claude
+    key: true
   - where: "¶9"
     what: "A higher sampling rate “only costs storage” became “costs storage and power.”"
     why: "Accuracy."

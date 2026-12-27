@@ -57,7 +57,7 @@ editing: >-
   the published source. On November 18 I revised it again by hand.
   On December 27 I asked Claude to argue
   the case against this essay. It drafted this revision, credited earlier work and answered the strongest objections, and I
-  reviewed it before publishing.
+  am reviewing its new sources one by one.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new words.
 edits:
@@ -128,6 +128,7 @@ edits:
     what: "Added that there is no shared, standardized map of clinical questions; “Without one, we are sailing unknown waters blind.”"
     why: "The missing infrastructure, in my words from my email draft."
     by: Rick
+    key: true
   - where: "¶4"
     what: "Final sentence shortened to “many everyday clinical decisions still rely on low-quality evidence,” joined to the sailing-blind sentence; “Medical research remains blind to broad swaths of clinical questions” dropped."
     why: "Removed the repeated “clinical decisions,” and avoided saying “blind” twice in a row."
@@ -140,10 +141,12 @@ edits:
     what: "New paragraph: build the map now, laying out disease and clinical care the way programmers write code, from cradle to grave, with the evidence behind each step. Added engineers alongside physicians, scientists, and funders; dropped my aside “(used to?).”"
     why: "The proposal, from my email draft."
     by: Rick
+    key: true
   - where: "¶6"
     what: "New closing paragraph: this is not an argument against curiosity-driven work; research claiming clinical relevance should point to an exact point on a shared map."
     why: "From my email draft. The essay now ends on the proposal rather than the problem."
     by: Rick
+    key: true
   - where: "Throughout"
     what: "Serial (Oxford) commas made consistent."
     why: "Consistent style."
@@ -152,6 +155,7 @@ edits:
     what: "Cut Claude’s additions: questions-per-patient figure, declining workforce, longer training, and a closing paragraph on the evidence-to-practice gap."
     why: "Kept the essay short and ending on the problem."
     by: Rick
+    key: true
 
 # References, in order of first citation. `quote` is verbatim from `where`.
   - where: "Throughout"
@@ -172,6 +176,7 @@ edits:
     what: "New paragraph on incentives: research questions follow what can be funded and approved; not every clinical question deserves an experiment, and clinical judgment still matters, but recurring, high-stakes, weakly evidenced questions deserve better."
     why: "Answers Reddit points on funding incentives and the value of clinical gestalt."
     by: Claude
+    key: true
   - where: "¶5"
     what: "Framed the programs as the aim of translational medicine; “Each helps, but none reaches every researcher in every disease.”"
     why: "Readers pointed out translational medicine already exists; I do not see Biodesign or the other programs as scalable either."
@@ -238,14 +243,17 @@ edits:
     what: "Added UK DUETs, a public database of treatment uncertainties, and what a map would add to it."
     why: "The closest earlier attempt; an informed reader would ask about it."
     by: Claude
+    key: true
   - where: "¶6"
     what: "Added that guidelines have already been made computer-readable, chiefly for decision support."
     why: "Credits an existing field the proposal can build on."
     by: Claude
+    key: true
   - where: "¶7"
     what: "New paragraph answering three objections (care is not a program, not every gap needs a trial, maps go stale) and narrowing the first step to one disease."
     why: "Answers the best opposing case and makes the proposal testable."
     by: Claude
+    key: true
 
 references:
   - id: ely2007

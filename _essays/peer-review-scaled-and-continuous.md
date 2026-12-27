@@ -59,7 +59,7 @@ editing: >-
   the published source, except where a reference says no excerpt is attached. On November 18 I revised it again by hand.
   On December 27 I asked Claude to argue
   the case against this essay. It drafted this revision, corrected two claims and answered the strongest objection, and I
-  reviewed it before publishing.
+  am reviewing its new sources one by one.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new words.
 edits:
@@ -82,6 +82,7 @@ edits:
     what: "Ends at “significantly flawed”; added “A significant problem is that we treat the judgment of two or three people, made once, as a permanent label of quality.”"
     why: "Moves the essay’s key idea, the label, to the top."
     by: Rick
+    key: true
     words: Claude
   - where: "¶2"
     what: "Replaced “testament to the inability…” with the label framing and added four cited figures (misconduct, retractions, replication, reviewer error detection)."
@@ -148,6 +149,7 @@ edits:
     what: "Added the money flow from my earlier notes: public funders pay scientists, who pay for the research, then pay journals to publish it, and institutions pay again to read it; cited the $1.06 billion in open-access fees paid to the five largest publishers from 2015 to 2018."
     why: "Lays out the economics step by step instead of only citing The Guardian."
     by: Rick
+    key: true
     words: Claude
   - where: "¶3"
     what: "“Academia pays exorbitant fees to read its own output” became “Scientists should be paid for their own work, not pay again to read it.”"
@@ -180,6 +182,7 @@ edits:
     what: "Added a paragraph: Google’s Deep Review has reviewed more than 16,000 manuscripts before submission and found critical errors in pilots, so research may become preprints under continuous automated review. Two new sources."
     why: "My direction, November 19. Automated review may make the crowd unnecessary; the paragraph also notes the tension with my call to moderate AI-generated reviews."
     by: Rick
+    key: true
     words: Claude
   - where: "¶6"
     what: "“AI-generated reviews should be heavily moderated or banned” became “AI-generated reviews should be harnessed and steered, not pasted in unread.”"
@@ -208,6 +211,7 @@ edits:
     what: "Opens “A scaled and continuous alternative must be established to replace current practices”; added that experiments should be published before peer-reviewed papers are curated, releasing all publicly funded experimental data; reviewers’ identities publicly listed; “and hopefully each experiment”; “overworked strangers” became “overworked and anonymous scientists.”"
     why: "My revision, November 24."
     by: Rick
+    key: true
   - where: "¶6"
     what: "“only 12 percent” became “a minority”; added that incentives must pay scientists and compensate universities for infrastructure; removed the herding sentence and its source (Muchnik 2013); removed “AI-generated reviews should be harnessed and steered, not pasted in unread.”"
     why: "My revision, November 24."
@@ -224,10 +228,12 @@ edits:
     what: "“Only 50 experiments were repeatable” became “the team managed to repeat only 50.”"
     why: "The source says the team could complete only 50 because of barriers it met, not that the other experiments failed to replicate."
     by: Claude
+    key: true
   - where: "¶3"
     what: "“Five publishers now account for” became “By 2013, five publishers accounted for.”"
     why: "The data end in 2013."
     by: Claude
+    key: true
   - where: "¶5"
     what: "Credited Tennant et al. (2017), who surveyed these platforms and proposed a hybrid."
     why: "Earlier work making a similar proposal."
@@ -236,6 +242,7 @@ edits:
     what: "New paragraph: endless review of every paper would multiply unpaid work, so every paper stays open to review but attention follows use."
     why: "Answers the best opposing case. The essay criticized the cost of reviewing while asking for more of it."
     by: Claude
+    key: true
 
 references:
   - id: schroter2008

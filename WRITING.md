@@ -14,7 +14,8 @@ Each essay has a web page at `/essays/<name>/` and a PDF. Both come from one Mar
    Readers hover (or tap) the claim or the number to see the source and the quote. Number references in
    order of first use. Paragraphs with citations must be written as `<p>…</p>`.
 3. Revisions. When you change a published essay, set `updated: <date>` in the front matter and add a row to
-   `edits:`. The page then shows "Revised <date> · see every edit" under the title, and search engines and
+   `edits:`. Add `key: true` to a row that changes the argument or corrects an error: the Edits tab lists those first and folds
+   the full log under them. The page then shows "Revised <date> · see every edit" under the title, and search engines and
    feed readers see the new date. Cite and Share (on the essay page, the essays map, and the home Notes
    card) and the transfer links are automatic. The citation is NLM / Vancouver style, written once in
    `_includes/essay-citation.txt`; Cite also offers BibTeX and an RIS file for reference managers.
