@@ -9,4 +9,5 @@ a Free flag and its links. Re-make it after every edit to the list:
 - `paper_links.json`: DOI / PubMed / PubMed Central ids, matched in Crossref and PubMed and checked by hand.
 - `isbns.json` (optional, `{"Title as on the list": "978…"}`): adds a Bookshop.org paid link (affiliate 133723).
   The page then shows "(paid link)" beside it, marks it rel="sponsored", and adds the disclosure line under the intro.
+- `ways.json` (`{"title | creator": [label, url]}`): a clearer way in to a hard original. Added last, as "Explainer: …"; it never replaces the original's own link or sets the Free flag.
 - Everything else gets a search link built from its title (Open Library, IMDb, JustWatch, YouTube, Steam, DuckDuckGo).

@@ -24,6 +24,7 @@ def load(name, default):
 items = yaml.safe_load(open(os.path.join(ROOT, '_data', 'consumption.yml'), encoding='utf-8'))
 verified = {k: v for k, v in load('verified_links.json', {}).items() if not k.startswith('_')}
 papers = load('paper_links.json', {})
+ways = load('ways.json', {})  # {"title | creator": [label, url]}: a clearer way in to a hard original, listed last
 isbns = load('isbns.json', {})
 
 # Books whose text is public domain in the US and which Project Gutenberg carries (title as on the list).
@@ -100,12 +101,13 @@ for i in items:
         if not v: links.append(['Steam', 'https://store.steampowered.com/search/?term=' + q(t), False])
     if not links:
         links.append(search(t, c)); stats['search_only'] += 1
+    if key in ways: links.append(ways[key] + [False])
     base = slug(bare(clean_title(t)) + ('-' + clean_creator(c).split('&')[0].split(',')[0] if c and ty not in SCREEN else '')) or 'item'
     s = base; n = 2
     while s in seen: s = '%s-%d' % (base, n); n += 1
     seen[s] = 1
     stats['free'] += free
-    direct = [l[1] for l in links if l[0] not in ('Search', 'Open Library', 'Where to watch', 'Trailer', 'Steam') and 'search' not in l[1] and '/find/' not in l[1] and 'results?' not in l[1]]
+    direct = [l[1] for l in links if not l[0].startswith('Explainer') and l[0] not in ('Search', 'Open Library', 'Where to watch', 'Trailer', 'Steam') and 'search' not in l[1] and '/find/' not in l[1] and 'results?' not in l[1]]
     out[key] = {'id': s, 'free': free, 'canonical': direct[0] if direct else None, 'links': [dict(zip(['label', 'url', 'free', 'rel'], l)) for l in links]}
 
 out['_meta']['paid'] = stats['paid']

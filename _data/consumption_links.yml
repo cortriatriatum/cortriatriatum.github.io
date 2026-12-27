@@ -135,6 +135,9 @@ Thinking in Systems | Donella Meadows:
   - label: Open Library
     url: https://openlibrary.org/search?q=Thinking+in+Systems&author=Donella+Meadows
     free: false
+  - label: 'Explainer: LOOPY, a systems sandbox'
+    url: https://ncase.me/loopy/
+    free: false
 '"Ironies of Automation" | Lisanne Bainbridge (Automatica, 1983)':
   id: ironies-of-automation-lisanne-bainbridge
   free: false
@@ -283,6 +286,9 @@ Superforecasting | Philip E. Tetlock & Dan Gardner:
   - label: DOI
     url: https://doi.org/10.1007/s10654-016-0149-3
     free: false
+  - label: 'Explainer: P-value simulator'
+    url: https://rpsychologist.com/pvalue/
+    free: false
 '"Why Most Published Research Findings Are False" | John P.A. Ioannidis (PLOS Medicine, 2005)':
   id: why-most-published-research-findings-are-false-john-p-a-ioannidis
   free: true
@@ -304,6 +310,9 @@ The Book of Why | Judea Pearl & Dana Mackenzie:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Book+of+Why&author=Judea+Pearl+
+    free: false
+  - label: 'Explainer: Causal Inference in R (free book)'
+    url: https://www.r-causal.org/
     free: false
 The Mom Test | Rob Fitzpatrick:
   id: the-mom-test-rob-fitzpatrick
@@ -600,6 +609,9 @@ The Field Guide to Understanding 'Human Error' | Sidney Dekker:
   - label: Read free (arXiv)
     url: https://arxiv.org/abs/1706.03762
     free: true
+  - label: 'Explainer: Build a GPT in code (video course)'
+    url: https://karpathy.ai/zero-to-hero.html
+    free: false
 How the World Really Works | Vaclav Smil:
   id: how-the-world-really-works-vaclav-smil
   free: false
@@ -637,6 +649,9 @@ Nicomachean Ethics | Aristotle:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=Nicomachean+Ethics&author=Aristotle
+    free: false
+  - label: 'Explainer: Sandel''s Justice lectures (free)'
+    url: https://sandel.scholars.harvard.edu/justice
     free: false
 Middlemarch | George Eliot:
   id: middlemarch-george-eliot
@@ -928,6 +943,9 @@ Essays | Michel de Montaigne:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=Essays&author=Michel+de+Montaigne
+    free: false
+  - label: 'Explainer: How to Live, by Sarah Bakewell'
+    url: https://www.penguinrandomhouse.com/books/643848/how-to-live-by-sarah-bakewell/
     free: false
 The Autobiography of Benjamin Franklin | Benjamin Franklin:
   id: the-autobiography-of-benjamin-franklin-benjamin-franklin
@@ -1322,6 +1340,9 @@ Code | Charles Petzold:
   - label: Open Library
     url: https://openlibrary.org/search?q=Code&author=Charles+Petzold
     free: false
+  - label: 'Explainer: Interactive companion, then build it yourself'
+    url: https://www.nand2tetris.org/
+    free: false
 Today and Tomorrow | Henry Ford (1926):
   id: today-and-tomorrow-henry-ford
   free: false
@@ -1362,6 +1383,9 @@ The Rite of Spring | Igor Stravinsky:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=The+Rite+of+Spring+Igor+Stravinsky
     free: true
+  - label: 'Explainer: Keeping Score documentary (free)'
+    url: https://michaeltilsonthomas.com/keeping-score/
+    free: false
 The Idea Factory | Jon Gertner:
   id: the-idea-factory-jon-gertner
   free: false
@@ -1938,6 +1962,9 @@ Symphony No. 3 (Eroica) | Ludwig van Beethoven:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=Symphony+No.+3+%28Eroica%29+Ludwig+van+Beethoven
     free: true
+  - label: 'Explainer: Keeping Score documentary (free)'
+    url: https://michaeltilsonthomas.com/keeping-score/
+    free: false
 'Apollo 13 (1995) | ':
   id: apollo-13
   free: false
@@ -2496,6 +2523,9 @@ Groundwork of the Metaphysics of Morals | Immanuel Kant:
   - label: Open Library
     url: https://openlibrary.org/search?q=Groundwork+of+the+Metaphysics+of+Morals&author=Immanuel+Kant
     free: false
+  - label: 'Explainer: Sandel''s Justice lectures (free)'
+    url: https://sandel.scholars.harvard.edu/justice
+    free: false
 The Gardener and the Carpenter | Alison Gopnik:
   id: the-gardener-and-the-carpenter-alison-gopnik
   free: false
@@ -2575,6 +2605,9 @@ Fountain (1917) | Marcel Duchamp:
   links:
   - label: Search
     url: https://duckduckgo.com/?q=Fountain+%281917%29+Marcel+Duchamp
+    free: false
+  - label: 'Explainer: Smarthistory video'
+    url: https://smarthistory.org/marcel-duchamp-fountain/
     free: false
 'Spotlight (2015) | ':
   id: spotlight
@@ -2663,6 +2696,9 @@ The Good Life | Robert Waldinger & Marc Schulz:
   - label: DOI
     url: https://doi.org/10.1112/plms/s2-42.1.230
     free: false
+  - label: 'Explainer: The Annotated Turing (book)'
+    url: https://openlibrary.org/search?q=The+Annotated+Turing
+    free: false
 The Cartoon Guide to Statistics | Larry Gonick & Woollcott Smith:
   id: the-cartoon-guide-to-statistics-larry-gonick
   free: false
@@ -2702,6 +2738,9 @@ A Theory of Justice | John Rawls:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=A+Theory+of+Justice&author=John+Rawls
+    free: false
+  - label: 'Explainer: Sandel''s Justice lectures (free)'
+    url: https://sandel.scholars.harvard.edu/justice
     free: false
 Command and Control | Eric Schlosser:
   id: command-and-control-eric-schlosser
@@ -2872,6 +2911,9 @@ The Beginning of Infinity | David Deutsch:
   - label: DOI
     url: https://doi.org/10.1038/323533a0
     free: false
+  - label: 'Explainer: Build backpropagation in code (video course)'
+    url: https://karpathy.ai/zero-to-hero.html
+    free: false
 The Myth of Sisyphus | Albert Camus:
   id: the-myth-of-sisyphus-albert-camus
   free: false
@@ -2903,6 +2945,9 @@ Inviting Disaster | James R. Chiles:
   links:
   - label: DOI
     url: https://doi.org/10.1002/j.1538-7305.1956.tb03809.x
+    free: false
+  - label: 'Explainer: The biased-coin experiment'
+    url: https://arxiv.org/abs/1701.01427
     free: false
 Tao Te Ching | Laozi:
   id: tao-te-ching-laozi
@@ -4129,6 +4174,9 @@ Symphony No. 5 | Dmitri Shostakovich:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=Symphony+No.+5+Dmitri+Shostakovich
     free: true
+  - label: 'Explainer: Keeping Score documentary (free)'
+    url: https://michaeltilsonthomas.com/keeping-score/
+    free: false
 Nudge | Richard H. Thaler & Cass R. Sunstein:
   id: nudge-richard-h-thaler
   free: false
@@ -4172,6 +4220,9 @@ The Evolution of Cooperation | Robert Axelrod:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Evolution+of+Cooperation&author=Robert+Axelrod
+    free: false
+  - label: 'Explainer: The Evolution of Trust (playable, 30 min)'
+    url: https://ncase.me/trust/
     free: false
 The True Believer | Eric Hoffer:
   id: the-true-believer-eric-hoffer
@@ -4248,6 +4299,9 @@ Les Demoiselles d'Avignon (1907) | Pablo Picasso:
   - label: Search
     url: https://duckduckgo.com/?q=Les+Demoiselles+d%27Avignon+%281907%29+Pablo+Picasso
     free: false
+  - label: 'Explainer: Smarthistory video'
+    url: https://smarthistory.org/pablo-picasso-les-demoiselles-davignon/
+    free: false
 'The Battle of Algiers (1966) | ':
   id: the-battle-of-algiers
   free: false
@@ -4280,6 +4334,9 @@ The Alignment Problem | Brian Christian:
     free: false
   - label: DOI
     url: https://doi.org/10.1038/nrn3475
+    free: false
+  - label: 'Explainer: Statistical power simulator'
+    url: https://rpsychologist.com/d3/NHST/
     free: false
 The Köln Concert | Keith Jarrett (1975):
   id: the-koln-concert-keith-jarrett
@@ -4579,6 +4636,9 @@ On the Origin of Species | Charles Darwin:
   - label: Open Library
     url: https://openlibrary.org/search?q=On+the+Origin+of+Species&author=Charles+Darwin
     free: false
+  - label: 'Explainer: Natural selection, simulated (10 min video)'
+    url: https://flowingdata.com/2019/07/31/natural-selection-simulation/
+    free: false
 The Upanishads | Eknath Easwaran, trans.:
   id: the-upanishads-eknath-easwaran
   free: false
@@ -4681,6 +4741,9 @@ The Information | James Gleick:
   - label: DOI
     url: https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
     free: false
+  - label: 'Explainer: Information theory through Wordle (video)'
+    url: https://www.3blue1brown.com/lessons/wordle
+    free: false
 The Code Book | Simon Singh:
   id: the-code-book-simon-singh
   free: false
@@ -4707,6 +4770,9 @@ The Histories | Herodotus:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=The+Histories&author=Herodotus
+    free: false
+  - label: 'Explainer: The Landmark edition, with maps'
+    url: https://penguinrandomhouse.com/books/isbn/9781400031146
     free: false
 The Chip | T.R. Reid:
   id: the-chip-t-r-reid
@@ -4753,6 +4819,9 @@ History of the Peloponnesian War | Thucydides:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=History+of+the+Peloponnesian+War&author=Thucydides
+    free: false
+  - label: 'Explainer: The Landmark edition, with maps'
+    url: https://www.simonandschuster.com/books/The-Landmark-Thucydides/Victor-Davis-Hanson/9781416590873
     free: false
 Symphony No. 9 in D major | Gustav Mahler:
   id: symphony-no-9-in-d-major-gustav-mahler
@@ -6269,6 +6338,9 @@ On Liberty | John Stuart Mill:
     free: true
   - label: Open Library
     url: https://openlibrary.org/search?q=On+Liberty&author=John+Stuart+Mill
+    free: false
+  - label: 'Explainer: Sandel''s Justice lectures (free)'
+    url: https://sandel.scholars.harvard.edu/justice
     free: false
 Shop Class as Soulcraft | Matthew B. Crawford:
   id: shop-class-as-soulcraft-matthew-b-crawford
@@ -8060,6 +8132,9 @@ Crisis Management in Anesthesiology | David Gaba, Kevin Fish & Steven Howard:
   - label: Open Library
     url: https://openlibrary.org/search?q=Causal+Inference%3A+What+If&author=Miguel+Hern%C3%A1n+
     free: false
+  - label: 'Explainer: Causal Inference in R (free book)'
+    url: https://www.r-causal.org/
+    free: false
 Statistical Rethinking | Richard McElreath:
   id: statistical-rethinking-richard-mcelreath
   free: false
@@ -8068,6 +8143,9 @@ Statistical Rethinking | Richard McElreath:
   - label: Open Library
     url: https://openlibrary.org/search?q=Statistical+Rethinking&author=Richard+McElreath
     free: false
+  - label: 'Explainer: Tidyverse version of the code (free)'
+    url: https://solomon.quarto.pub/sr2/
+    free: false
 Regression and Other Stories | Andrew Gelman, Jennifer Hill & Aki Vehtari:
   id: regression-and-other-stories-andrew-gelman
   free: false
@@ -8075,6 +8153,9 @@ Regression and Other Stories | Andrew Gelman, Jennifer Hill & Aki Vehtari:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Regression+and+Other+Stories&author=Andrew+Gelman
+    free: false
+  - label: 'Explainer: R for Data Science (free book)'
+    url: https://r4ds.hadley.nz/
     free: false
 'Probability Theory: The Logic of Science | E.T. Jaynes':
   id: probability-theory-the-logic-of-science-e-t-jaynes
@@ -8091,6 +8172,9 @@ Nonlinear Dynamics and Chaos | Steven Strogatz:
   links:
   - label: Open Library
     url: https://openlibrary.org/search?q=Nonlinear+Dynamics+and+Chaos&author=Steven+Strogatz
+    free: false
+  - label: 'Explainer: The author''s own lectures (free)'
+    url: https://cosmolearning.org/courses/nonlinear-dynamics-chaos/
     free: false
 The Feynman Lectures on Physics, Vol. I | Feynman, Leighton & Sands:
   id: the-feynman-lectures-on-physics-vol-i-feynman
