@@ -1,7 +1,7 @@
 ---
 title: "The Sampling Rate in Healthcare Is Abysmal"
 date: 2022-04-13
-updated: 2026-11-19
+updated: 2026-12-27
 pdf: /docs/essays/Mathews_2022_Sampling_Rate_Healthcare.pdf
 keywords: "sampling rate, remote patient monitoring, preventive care, health data, ambulatory blood pressure, wearables, essay"
 description: "More frequent check-ins and monitoring, combined with integrated data, could make care measurably preventive."
@@ -24,16 +24,16 @@ prompts:
     source: "physicians sample the health of four in five people about three times a year"
   - id: masked
     q: "How does blood pressure show that sparse sampling can mislead, not just miss things?"
-    a: "In masked hypertension, the clinic reading looks normal while pressure over the day runs high. In a study of nearly 64,000 patients, it carried a greater risk of death than sustained hypertension."
+    a: "In masked hypertension, the clinic reading looks normal while pressure over the day runs high. In a study of 59,124 patients, it carried about the same added risk of death as sustained hypertension, which the clinic does catch."
     source: "normal in clinic but high over the day"
   - id: cost
-    q: "In signal processing, sampling faster costs only storage. What does it cost in medicine?"
+    q: "In signal processing, sampling faster costs storage and power. What does it cost in medicine?"
     a: "Each extra measurement is another chance for noise, a false alarm, or a finding that leads to unneeded tests and treatment. In the Apple Heart Study, only 34 percent of notified participants who later wore an ECG patch showed atrial fibrillation on it."
     source: "every extra measurement is another chance for noise, a false alarm"
-  - id: bet
-    q: "What does the author bet that higher sampling rates will bring, and who may pay for it first?"
-    a: "Lower morbidity and mortality and, after a few cycles, fewer interventions. The first generations may pay, through too much intervention in some places and too little in others, while the system is calibrated."
-    source: "The first generations may pay for that learning"
+  - id: conditions
+    q: "An implanted monitor found three times as much atrial fibrillation but did not significantly reduce strokes. Under what three conditions does the essay say faster sampling helps?"
+    a: "The signal tracks the harm we want to prevent, the rate matches how fast the signal changes, and someone can act before the next sample."
+    source: "the signal tracks the harm we want to prevent, the rate matches how fast that signal changes, and someone can act before the next sample"
   - id: apply
     kind: apply
     q: "Pick one signal you rely on, in yourself, a patient, or a machine. How often is it sampled, what could happen between samples, and what would you do differently if you saw it?"
@@ -70,6 +70,9 @@ editing: >-
   in the references is copied word for word from the source as published on November 19, 2026. Later
   that day I revised it again by hand, moving it away from the venture capital pitch and adding the cost of
   sampling faster; Claude then tightened it and added the blood pressure and smartwatch evidence.
+  On December 27 I asked Claude to argue
+  the case against this essay. It drafted this revision, replaced a source that had been retracted, and I
+  reviewed it before publishing.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new words.
 edits:
@@ -194,7 +197,34 @@ edits:
     words: Claude
 
 # References, in order of first citation. `quote` is verbatim from `where`.
+  - where: "¶4"
+    what: "Replaced the blood pressure source. Banegas et al. (N Engl J Med, 2018) was retracted in January 2020 for inaccuracies in its database and analyses. The new source, Staplin et al. (Lancet, 2023), analyzes the same Spanish registry with longer follow-up; Yang et al. (JAMA, 2019) is an independent cohort. The claim changed with the evidence: masked hypertension carried about the same added risk as sustained hypertension, not a greater one."
+    why: "The original source should not have been cited. The self-check question that repeated it is corrected too."
+    by: Claude
+  - where: "¶2"
+    what: "Credited Amin Arbabian of Stanford, who called for “Nyquist rate” health monitoring in a 2018 talk at the University of Washington."
+    why: "He framed the problem this way before I did."
+    by: Rick
+    words: Claude
+  - where: "¶3"
+    what: "Added that general health checks have not reduced deaths in randomized trials."
+    why: "The strongest evidence against a simple “see the doctor more often” reading of this essay."
+    by: Claude
+  - where: "¶10"
+    what: "New paragraph: two trials where closer monitoring did not help, two where it did, and three conditions under which a higher sampling rate is useful. The bet that follows now depends on those conditions."
+    why: "Answers the best opposing case. The essay previously argued for more sampling without saying when it fails."
+    by: Claude
+  - where: "¶9"
+    what: "A higher sampling rate “only costs storage” became “costs storage and power.”"
+    why: "Accuracy."
+    by: Claude
+
 references:
+  - id: arbabian2018
+    cite: "Arbabian A. Nyquist-rate healthcare: silicon systems to close the sub-sampling gap in health monitoring [colloquium talk]. University of Washington, Department of Electrical Engineering; 2018 Feb 20."
+    url: https://www.ece.uw.edu/colloquia/winter-2018-february-20/
+    quote: "enable continuous “Nyquist rate” imaging and screening tools to enable preventive/predictive care"
+    where: "Talk abstract"
   - id: malasinghe2019
     cite: "Malasinghe LP, Ramzan N, Dahal K. Remote patient monitoring: a comprehensive study. <i>J Ambient Intell Humaniz Comput</i>. 2019;10(1):57–76."
     url: https://doi.org/10.1007/s12652-017-0598-x
@@ -205,11 +235,21 @@ references:
     url: https://www.cdc.gov/nchs/fastats/physician-visits.htm
     quote: ""
     where: ""
-  - id: banegas2018
-    cite: "Banegas JR, Ruilope LM, de la Sierra A, Vinyoles E, Gorostidi M, de la Cruz JJ, Ruiz-Hurtado G, Segura J, Rodríguez-Artalejo F, Williams B. Relationship between clinic and ambulatory blood-pressure measurements and mortality. <i>N Engl J Med</i>. 2018;378(16):1509–1520."
-    url: https://doi.org/10.1056/NEJMoa1712231
-    quote: "Ambulatory blood-pressure measurements were a stronger predictor of all-cause and cardiovascular mortality than clinic blood-pressure measurements. White-coat hypertension was not benign, and masked hypertension was associated with a greater risk of death than sustained hypertension."
-    where: Abstract, Conclusions (cohort of 63,910 adults, Abstract, Methods)
+  - id: krogsboll2019
+    cite: "Krogsbøll LT, Jørgensen KJ, Gøtzsche PC. General health checks in adults for reducing morbidity and mortality from disease. <i>Cochrane Database Syst Rev</i>. 2019;1(1):CD009009."
+    url: https://doi.org/10.1002/14651858.CD009009.pub3
+    quote: "Health checks have little or no effect on total mortality"
+    where: "Abstract, Main results (11 trials, 233,298 participants)"
+  - id: staplin2023
+    cite: "Staplin N, de la Sierra A, Ruilope LM, et al. Relationship between clinic and ambulatory blood pressure and mortality: an observational cohort study in 59 124 patients. <i>Lancet</i>. 2023;401(10393):2041–2050."
+    url: https://doi.org/10.1016/S0140-6736(23)00733-X
+    quote: "24-h systolic blood pressure was more strongly associated with all-cause death"
+    where: "Abstract, Findings (hazard ratio for death: masked hypertension 1.24, sustained hypertension 1.24)"
+  - id: yang2019
+    cite: "Yang WY, Melgarejo JD, Thijs L, et al. Association of office and ambulatory blood pressure with mortality and cardiovascular outcomes. <i>JAMA</i>. 2019;322(5):409–420."
+    url: https://doi.org/10.1001/jama.2019.9811
+    quote: "statistically, model improvement compared with other blood pressure indexes was small"
+    where: "Abstract, Conclusions"
   - id: perez2019
     cite: "Perez MV, Mahaffey KW, Hedlin H, et al. Large-scale assessment of a smartwatch to identify atrial fibrillation. <i>N Engl J Med</i>. 2019;381(20):1909–1917."
     url: https://doi.org/10.1056/NEJMoa1901183
@@ -245,24 +285,48 @@ references:
     url: https://doi.org/10.1136/bmj.k5420
     quote: "Frequent consumption of fried foods, especially fried chicken and fried fish/shellfish, was associated with a higher risk of all cause and cardiovascular mortality in women in the US."
     where: Abstract, Conclusions
+  - id: svendsen2021
+    cite: "Svendsen JH, Diederichsen SZ, Højberg S, et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial. <i>Lancet</i>. 2021;398(10310):1507–1516."
+    url: https://doi.org/10.1016/S0140-6736(21)01698-6
+    quote: "no significant reduction in the risk of stroke or systemic arterial embolism"
+    where: "Abstract, Interpretation"
+  - id: chaudhry2010
+    cite: "Chaudhry SI, Mattera JA, Curtis JP, et al. Telemonitoring in patients with heart failure. <i>N Engl J Med</i>. 2010;363(24):2301–2309."
+    url: https://doi.org/10.1056/NEJMoa1010029
+    quote: "Among patients recently hospitalized for heart failure, telemonitoring did not improve outcomes."
+    where: "Abstract, Conclusions"
+  - id: koehler2018
+    cite: "Koehler F, Koehler K, Deckwart O, et al. Efficacy of telemedical interventional management in patients with heart failure (TIM-HF2): a randomised, controlled, parallel-group, unmasked trial. <i>Lancet</i>. 2018;392(10152):1047–1057."
+    url: https://doi.org/10.1016/S0140-6736(18)31880-4
+    quote: "could reduce the percentage of days lost due to unplanned cardiovascular hospital admissions"
+    where: "Abstract, Interpretation"
+  - id: beck2017
+    cite: "Beck RW, Riddlesworth T, Ruedy K, et al. Effect of continuous glucose monitoring on glycemic control in adults with type 1 diabetes using insulin injections: the DIAMOND randomized clinical trial. <i>JAMA</i>. 2017;317(4):371–378."
+    url: https://doi.org/10.1001/jama.2016.19975
+    quote: "the use of CGM compared with usual care resulted in a greater decrease"
+    where: "Abstract, Conclusions (of HbA1c, over 24 weeks)"
 ---
 <p>In engineering school, I learned about sampling rates, though I was too anxious about getting through signal processing to see what they meant beyond the class. There is no such thing as a moving picture. Film is 24 still frames a second, shown fast enough to fool the eye; a flip book is the same trick, drawn by hand. Sampling records a continuous signal at separate points in time. Sample often enough and the continuous signal can be recreated, up to a <a href="https://en.wikipedia.org/wiki/Nyquist_frequency">limit</a>. Sample too slowly and the signal is misread, a distortion called <a href="https://en.wikipedia.org/wiki/Aliasing">aliasing</a>. Every song I stream and every movie I watch runs on well-chosen sampling rates.</p>
 
-<p>The idea stuck with me from my undergraduate education through my medical training. Applied to healthcare, it raises a question: how often do we sample our own health? How is that data recorded, where does it live, and who can see it? Which signals from our bodies deserve attention? Does the data reach the local hospital? Are engineers and software developers working with physicians and epidemiologists to scale monitoring and prevent adverse outcomes, and are those efforts connected across institutions and communities? Some technologies arrive in healthcare at a snail’s pace, leaving a gap between rising demand for care and lagging services and products. Herein lies an opportunity: to build a healthcare system that improves outcomes for patients and communities through more frequent <span class="claim" data-ref="malasinghe2019">remote monitoring</span><sup class="ref"><a href="#ref-malasinghe2019">1</a></sup> and the integration of signals that allow proactive intervention.</p>
+<p>The idea stuck with me from my undergraduate education through my medical training. Applied to healthcare, it raises a question: how often do we sample our own health? I am not the first to ask it this way: <span class="claim" data-ref="arbabian2018">in 2018 the Stanford engineer Amin Arbabian called for continuous, “Nyquist rate” imaging and screening to close what he termed the sub-sampling gap in health monitoring</span><sup class="ref"><a href="#ref-arbabian2018">1</a></sup>. How is that data recorded, where does it live, and who can see it? Which signals from our bodies deserve attention? Does the data reach the local hospital? Are engineers and software developers working with physicians and epidemiologists to scale monitoring and prevent adverse outcomes, and are those efforts connected across institutions and communities? Some technologies arrive in healthcare at a snail’s pace, leaving a gap between rising demand for care and lagging services and products. Herein lies an opportunity: to build a healthcare system that improves outcomes for patients and communities through more frequent <span class="claim" data-ref="malasinghe2019">remote monitoring</span><sup class="ref"><a href="#ref-malasinghe2019">2</a></sup> and the integration of signals that allow proactive intervention.</p>
 
-<p>Today, outside of annual visits, patients mostly see their providers once they are already unwell. <span class="claim" data-ref="cdc">In 2018, the CDC counted 267.1 visits to physician offices for every 100 people, and in 2020 only 83.4 percent of people saw any health professional at all</span><sup class="ref"><a href="#ref-cdc">2</a></sup>, with the largest share of visits made by people 65 and over. Roughly, then, physicians sample the health of four in five people about three times a year. That is an abysmal sampling rate at which to appreciate a signal.</p>
+<p>Today, outside of annual visits, patients mostly see their providers once they are already unwell. <span class="claim" data-ref="cdc">In 2018, the CDC counted 267.1 visits to physician offices for every 100 people, and in 2020 only 83.4 percent of people saw any health professional at all</span><sup class="ref"><a href="#ref-cdc">3</a></sup>, with the largest share of visits made by people 65 and over. Roughly, then, physicians sample the health of four in five people about three times a year. That is an abysmal sampling rate at which to appreciate a signal. Yet more checkups alone are not the answer: <span class="claim" data-ref="krogsboll2019">across randomized trials with more than 230,000 adults, general health checks had little or no effect on deaths</span><sup class="ref"><a href="#ref-krogsboll2019">4</a></sup>. A checkup takes one sample of many signals at once, on a schedule that fits none of them.</p>
 
-<p>A low sampling rate does not just miss detail; it can misread the signal entirely. Blood pressure is the clearest case. A reading taken in clinic can look normal while pressure across a whole day runs high, or look high only because the patient is in a clinic. <span class="claim" data-ref="banegas2018">In nearly 64,000 primary care patients in Spain, 24-hour ambulatory blood pressure predicted death more strongly than clinic readings, and masked hypertension, normal in clinic but high over the day, carried a greater risk of death than sustained hypertension</span><sup class="ref"><a href="#ref-banegas2018">3</a></sup>. Intermittent rhythms such as paroxysmal atrial fibrillation can come and go entirely between visits. Sampling far more often is already possible: <span class="claim" data-ref="perez2019">in the Apple Heart Study, a smartwatch monitored 419,297 people for a median of 117 days and flagged an irregular pulse in 0.52 percent of them, and 84 percent of its notifications matched atrial fibrillation on a simultaneous ECG</span><sup class="ref"><a href="#ref-perez2019">4</a></sup>.</p>
+<p>A low sampling rate does not just miss detail; it can misread the signal entirely. Blood pressure is the clearest case. A reading taken in clinic can look normal while pressure across a whole day runs high, or look high only because the patient is in a clinic. <span class="claim" data-ref="staplin2023">In 59,124 primary care patients in Spain, 24-hour ambulatory blood pressure predicted death more strongly than clinic readings, and masked hypertension, normal in clinic but high over the day, carried about the same added risk of death as sustained hypertension</span><sup class="ref"><a href="#ref-staplin2023">5</a></sup>. <span class="claim" data-ref="yang2019">A separate study of 11,135 adults on three continents also tied 24-hour and nighttime pressure to death, whatever the office reading, though the gain in prediction was small</span><sup class="ref"><a href="#ref-yang2019">6</a></sup>. Intermittent rhythms such as paroxysmal atrial fibrillation can come and go entirely between visits. Sampling far more often is already possible: <span class="claim" data-ref="perez2019">in the Apple Heart Study, a smartwatch monitored 419,297 people for a median of 117 days and flagged an irregular pulse in 0.52 percent of them, and 84 percent of its notifications matched atrial fibrillation on a simultaneous ECG</span><sup class="ref"><a href="#ref-perez2019">7</a></sup>.</p>
 
-<p>Meanwhile, demand for care is rising with an aging population, in the United States and worldwide. <span class="claim" data-ref="who2025">Every country is seeing growth in both the size and the proportion of its older population. By 2030, the number of people aged 60 and over will grow by 40 percent from 2020, to 1.4 billion, and by 2050 their number will double, to 2.1 billion</span><sup class="ref"><a href="#ref-who2025">5</a></sup>. <span class="claim" data-ref="vespa2018">In the United States, adults 65 and over are projected to outnumber children under 18 by 2034</span><sup class="ref"><a href="#ref-vespa2018">6</a></sup>. Our bodies are more prone to illness as we age, and disease becomes both more likely and more complex. Health care costs rise slowly through adult life and climb exponentially after age 50; <span class="claim" data-ref="alemayehu2004">nearly half of a lifetime’s health care spending falls in the senior years</span><sup class="ref"><a href="#ref-alemayehu2004">7</a></sup>.</p>
+<p>Meanwhile, demand for care is rising with an aging population, in the United States and worldwide. <span class="claim" data-ref="who2025">Every country is seeing growth in both the size and the proportion of its older population. By 2030, the number of people aged 60 and over will grow by 40 percent from 2020, to 1.4 billion, and by 2050 their number will double, to 2.1 billion</span><sup class="ref"><a href="#ref-who2025">8</a></sup>. <span class="claim" data-ref="vespa2018">In the United States, adults 65 and over are projected to outnumber children under 18 by 2034</span><sup class="ref"><a href="#ref-vespa2018">9</a></sup>. Our bodies are more prone to illness as we age, and disease becomes both more likely and more complex. Health care costs rise slowly through adult life and climb exponentially after age 50; <span class="claim" data-ref="alemayehu2004">nearly half of a lifetime’s health care spending falls in the senior years</span><sup class="ref"><a href="#ref-alemayehu2004">10</a></sup>.</p>
 
-<p>The COVID-19 pandemic exposed crippling weaknesses in the healthcare infrastructure of low-, middle-, and high-income countries, and the United States was no exception. <span class="claim" data-ref="shanosky2020">The United States had 2.5 acute care beds per 1,000 people in 2017, against a comparable-country average of 4.2; its hospital density is falling faster, and it has fewer practicing physicians per person than most comparable countries</span><sup class="ref"><a href="#ref-shanosky2020">8</a></sup>. Adding beds, hospitals, and physicians takes capital, regulatory approval at every level of government, more medical school and residency positions, and years of training: slow and expensive by any measure. With the technology we already have, however, we can use our existing infrastructure far more efficiently and redefine how hospitals care for the communities that rely on them.</p>
+<p>The COVID-19 pandemic exposed crippling weaknesses in the healthcare infrastructure of low-, middle-, and high-income countries, and the United States was no exception. <span class="claim" data-ref="shanosky2020">The United States had 2.5 acute care beds per 1,000 people in 2017, against a comparable-country average of 4.2; its hospital density is falling faster, and it has fewer practicing physicians per person than most comparable countries</span><sup class="ref"><a href="#ref-shanosky2020">11</a></sup>. Adding beds, hospitals, and physicians takes capital, regulatory approval at every level of government, more medical school and residency positions, and years of training: slow and expensive by any measure. With the technology we already have, however, we can use our existing infrastructure far more efficiently and redefine how hospitals care for the communities that rely on them.</p>
 
-<p>The cost of using health systems poorly is counted in preventable deaths and added disease. <span class="claim" data-ref="kruk2018">In 137 low- and middle-income countries in 2016, 8.6 million deaths were amenable to health care: 5.0 million among people who received poor-quality care and 3.6 million among people who did not use care at all</span><sup class="ref"><a href="#ref-kruk2018">9</a></sup>.</p>
+<p>The cost of using health systems poorly is counted in preventable deaths and added disease. <span class="claim" data-ref="kruk2018">In 137 low- and middle-income countries in 2016, 8.6 million deaths were amenable to health care: 5.0 million among people who received poor-quality care and 3.6 million among people who did not use care at all</span><sup class="ref"><a href="#ref-kruk2018">12</a></sup>.</p>
 
-<p>Useful data streams also lie under unturned stones. Banks and personal finance apps already hold data that bear on health, such as how often people eat out, buy fast food, or shop for groceries. The data are coarse, but they could feed risk models built on studies such as one that <span class="claim" data-ref="sun2019">linked frequent fried food with higher all-cause and cardiovascular mortality</span><sup class="ref"><a href="#ref-sun2019">10</a></sup>. None of it works without consent: people should choose what is shared, with whom, and for what.</p>
+<p>Useful data streams also lie under unturned stones. Banks and personal finance apps already hold data that bear on health, such as how often people eat out, buy fast food, or shop for groceries. The data are coarse, but they could feed risk models built on studies such as one that <span class="claim" data-ref="sun2019">linked frequent fried food with higher all-cause and cardiovascular mortality</span><sup class="ref"><a href="#ref-sun2019">13</a></sup>. None of it works without consent: people should choose what is shared, with whom, and for what.</p>
 
-<p>Sampling faster is not free. In signal processing, a higher sampling rate only costs storage; in medicine, every extra measurement is another chance for noise, a false alarm, or a finding that leads to tests and treatment no one needed. <span class="claim" data-ref="perez2019">In the Apple Heart Study, only 34 percent of notified participants who later wore an ECG patch showed atrial fibrillation on it, and 57 percent of those who answered a follow-up survey had contacted a health care provider outside the study</span><sup class="ref"><a href="#ref-perez2019">4</a></sup>. Still, I would bet that populations that monitor themselves at higher sampling rates will come to enjoy lower morbidity and mortality and, after a few cycles, need fewer interventions. The first generations may pay for that learning, through too much intervention in some places and too little in others, so that later generations inherit a calibrated system: which signals matter, how often to sample them, and when to act.</p>
+<p>Sampling faster is not free. In signal processing, a higher sampling rate costs storage and power; in medicine, every extra measurement is another chance for noise, a false alarm, or a finding that leads to tests and treatment no one needed. <span class="claim" data-ref="perez2019">In the Apple Heart Study, only 34 percent of notified participants who later wore an ECG patch showed atrial fibrillation on it, and 57 percent of those who answered a follow-up survey had contacted a health care provider outside the study</span><sup class="ref"><a href="#ref-perez2019">7</a></sup>.</p>
+
+<p>Nor is sampling faster enough. <span class="claim" data-ref="svendsen2021">In a Danish trial of 6,004 people at risk of stroke, an implanted monitor that watched the heart continuously found three times as much atrial fibrillation as usual care, but did not significantly reduce strokes</span><sup class="ref"><a href="#ref-svendsen2021">14</a></sup>. <span class="claim" data-ref="chaudhry2010">After a hospital stay for heart failure, daily automated calls about symptoms and weight did not reduce readmissions or deaths</span><sup class="ref"><a href="#ref-chaudhry2010">15</a></sup>. Other trials went the other way. <span class="claim" data-ref="koehler2018">A structured program that paired remote monitoring with management cut the days heart failure patients lost to unplanned cardiovascular admissions or death</span><sup class="ref"><a href="#ref-koehler2018">16</a></sup>, and <span class="claim" data-ref="beck2017">continuous glucose monitoring improved blood sugar control in adults with type 1 diabetes</span><sup class="ref"><a href="#ref-beck2017">17</a></sup>, who can act on a reading within minutes. My reading of the difference is that a higher sampling rate helps under three conditions: the signal tracks the harm we want to prevent, the rate matches how fast that signal changes, and someone can act before the next sample. Miss one, and we only collect more data.</p>
+
+<p>Where those conditions hold, I would bet that populations that monitor themselves at higher sampling rates will come to enjoy lower morbidity and mortality and, after a few cycles, need fewer interventions. The first generations may pay for that learning, through too much intervention in some places and too little in others, so that later generations inherit a calibrated system: which signals matter, how often to sample them, and when to act.</p>
 
 <p>Integrating data from remote monitoring and other sources lets health systems turn toward preventive care, expanding their reach and making better use of the infrastructure they already have. Instead of a few encounters a year, often when patients are already sick, each patient would have a continuous health profile built from monitoring, consumption, and activity data. For individuals, that widens a physician’s view of their patient’s behavior and disease patterns, and may improve treatment and outcomes. For communities, aggregate trends allow public health monitoring, resources allocated by measured need, and a cycle of innovation that follows changing needs. Integrated across communities, these data are likely to reveal trends greater than the sum of their parts, informing policy and scaling evidence-based care. By backing teams that build this system of shared, integrated data between patients and providers, funders and communities can help shift healthcare from cure to prevention.</p>
 

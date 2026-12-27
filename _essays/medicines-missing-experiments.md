@@ -1,7 +1,7 @@
 ---
 title: "Medicine’s Missing Experiments"
 date: 2026-11-16
-updated: 2026-11-24
+updated: 2026-12-27
 pdf: /docs/essays/Mathews_2026_Medicines_Missing_Experiments.pdf
 keywords: "physician-scientist, clinical evidence, translational research, biodesign, essay"
 description: "Biomedical Research Scientists and Engineers stand to benefit from improved clinical contextual awareness."
@@ -22,10 +22,10 @@ prompts:
     q: "Why not close the gap by training more physician-scientists?"
     a: "They are essential, but training them does not scale. They were about 1.5 percent of American physicians in 2012, and the two degrees take about eight years before residency even starts."
     source: "the physician-scientist cohort is not a scalable solution"
-  - id: funded
-    q: "What does the essay say often decides research questions, ahead of what clinicians and patients need to know?"
-    a: "What can be funded. When patients and clinicians are asked what they want studied, their priorities differ from the research being done."
-    source: "than by what can be funded"
+  - id: duets
+    q: "The UK already had a public database of thousands of treatment uncertainties. What would the essay’s map add?"
+    a: "Position. The database listed what was unknown; the map would show where in a patient’s care each question arises, next to the decision it affects."
+    source: "it listed what was unknown, but not where in a patient’s care each question arises"
   - id: map
     q: "What does it mean to write out care the way programmers write code, and what would that show?"
     a: "Every step of a disease and its care is written explicitly and in order, with the evidence behind it noted. The weak spots show which decisions would benefit from a trial or an experiment."
@@ -55,6 +55,9 @@ editing: >-
   drafted edits, some on its own suggestion and some at my direction; I chose what to keep. The Markup
   view shows every change from the original. Every quote in the references is copied word for word from
   the published source. On November 18 I revised it again by hand.
+  On December 27 I asked Claude to argue
+  the case against this essay. It drafted this revision, credited earlier work and answered the strongest objections, and I
+  reviewed it before publishing.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new words.
 edits:
@@ -231,6 +234,18 @@ edits:
     why: "Every essay now has them, so readers can test what they kept and return to it."
     by: Rick
     words: Claude
+  - where: "¶5"
+    what: "Added UK DUETs, a public database of treatment uncertainties, and what a map would add to it."
+    why: "The closest earlier attempt; an informed reader would ask about it."
+    by: Claude
+  - where: "¶6"
+    what: "Added that guidelines have already been made computer-readable, chiefly for decision support."
+    why: "Credits an existing field the proposal can build on."
+    by: Claude
+  - where: "¶7"
+    what: "New paragraph answering three objections (care is not a program, not every gap needs a trial, maps go stale) and narrowing the first step to one disease."
+    why: "Answers the best opposing case and makes the proposal testable."
+    by: Claude
 
 references:
   - id: ely2007
@@ -278,6 +293,21 @@ references:
     url: https://doi.org/10.1136/bmjinnov-2014-000024
     quote: "a focus on needs-based innovation has emerged as an alternate strategy for medical product development"
     where: Article text
+  - id: chalmers2013
+    cite: "Chalmers I, Atkinson P, Fenton M, Firkins L, Crowe S, Cowan K. Tackling treatment uncertainties together: the evolution of the James Lind Initiative, 2003–2013. <i>J R Soc Med</i>. 2013;106(12):482–491."
+    url: https://doi.org/10.1177/0141076813493063
+    quote: "By the end of 2012, UK DUETs contained 4760 uncertainties"
+    where: "Article text"
+  - id: peleg2013
+    cite: "Peleg M. Computer-interpretable clinical guidelines: a methodological review. <i>J Biomed Inform</i>. 2013;46(4):744–763."
+    url: https://doi.org/10.1016/j.jbi.2013.06.009
+    quote: "formalization as computer-interpretable guidelines (CIGs) makes it possible to develop CIG-based decision-support systems"
+    where: "Abstract"
+  - id: shojania2007
+    cite: "Shojania KG, Sampson M, Ansari MT, Ji J, Doucette S, Moher D. How quickly do systematic reviews go out of date? A survival analysis. <i>Ann Intern Med</i>. 2007;147(4):224–233."
+    url: https://doi.org/10.7326/0003-4819-147-4-200708210-00179
+    quote: "Median duration of survival free of a signal for updating was 5.5 years"
+    where: "Abstract, Results"
 ---
 
 <p><span class="claim" data-ref="ely2007">Every day, physicians encounter patients in circumstances that raise questions or require clinical decisions no scientific experiment or trial has investigated</span><sup class="ref"><a href="#ref-ely2007">1</a></sup> or guidelines neatly support. Where evidence does exist, it often ranks low on the hierarchy that ranges from meta-analyses to expert opinion. <span class="claim" data-ref="fanaroff2019">Across major U.S. guidelines in several specialties, only a minority of recommendations rest on the strongest type of evidence, and in some specialties nearly half or more rest on weaker types</span><sup class="ref"><a href="#ref-fanaroff2019">2</a></sup><sup class="ref">,</sup><sup class="ref"><a href="#ref-poonacha2011">3</a></sup><sup class="ref">,</sup><sup class="ref"><a href="#ref-lee2011">4</a></sup>. Improving evidence for key clinical questions and decisions will change clinical outcomes.</p>
@@ -288,9 +318,11 @@ references:
 
 <p>Physician-scientists, trained at both the laboratory bench and the patient bedside, are the natural and publicly invested bridge. <span class="claim" data-ref="milewicz2015">Yet they made up only about 1.5 percent of American physicians in 2012</span><sup class="ref"><a href="#ref-milewicz2015">7</a></sup>, and they are resource intensive to train: <span class="claim" data-ref="brass2010">approximately eight years to earn both an MD and a PhD</span><sup class="ref"><a href="#ref-brass2010">8</a></sup>, after a four-year undergraduate degree and preceding three to seven years of residency. While essential, the physician-scientist cohort is not a scalable solution. Consequently, without insight into a treating team’s day, most of the medical research workforce is removed from the bedside.</p>
 
-<p>Bridging the bench to the bedside is the aim of translational medicine. The NIH’s <a href="https://ncats.nih.gov/ctsa">Clinical and Translational Science Awards</a> fund institutional hubs for translational research, the <a href="https://www.jla.nihr.ac.uk/">James Lind Alliance</a> brings patients and clinicians together to set research priorities<sup class="ref"><a href="#ref-crowe2015">6</a></sup>, and <a href="https://biodesign.stanford.edu/">Stanford Biodesign</a> <span class="claim" data-ref="yock2015">clinically immerses engineers to start from unmet clinical needs rather than from a technology in search of a use</span><sup class="ref"><a href="#ref-yock2015">9</a></sup>. However, none is the scalable solution that addresses the bench to bedside gap. Perhaps what is missing is a shared, standardized map of the clinical questions that need better evidence. Without one, we are sailing unknown waters blind, and many everyday clinical decisions still rely on low-quality evidence.</p>
+<p>Bridging the bench to the bedside is the aim of translational medicine. The NIH’s <a href="https://ncats.nih.gov/ctsa">Clinical and Translational Science Awards</a> fund institutional hubs for translational research, the <a href="https://www.jla.nihr.ac.uk/">James Lind Alliance</a> brings patients and clinicians together to set research priorities<sup class="ref"><a href="#ref-crowe2015">6</a></sup>, and <a href="https://biodesign.stanford.edu/">Stanford Biodesign</a> <span class="claim" data-ref="yock2015">clinically immerses engineers to start from unmet clinical needs rather than from a technology in search of a use</span><sup class="ref"><a href="#ref-yock2015">9</a></sup>. However, none is the scalable solution that addresses the bench to bedside gap. The closest attempt I have found is UK DUETs, a public database of treatment uncertainties launched in 2006. <span class="claim" data-ref="chalmers2013">By the end of 2012 it held 4,760 of them, two-thirds drawn from systematic reviews and guidelines</span><sup class="ref"><a href="#ref-chalmers2013">10</a></sup>. As far as I can tell, it listed what was unknown, but not where in a patient’s care each question arises. Perhaps what is missing is a shared, standardized map of the clinical questions that need better evidence, placed along the path of care. Without one, we are sailing unknown waters blind, and many everyday clinical decisions still rely on low-quality evidence.</p>
 
-<p>The map can and must be built today, as a collaborative platform between, by, and for patients, physicians, scientists, and engineers. Lay out the path of disease and clinical care the way programmers write code. Software cannot afford to leave anything implied: every step must be written explicitly, and chronologically, or the program fails. Disease and care pathways are rarely written at that granularity. Mapping each disease this way, every clinically relevant interaction from cradle to grave, and annotating the evidence behind each step would show which decisions would benefit from a trial or an experiment. Patients, physicians, scientists, engineers, and funders could then choose which to pursue, each tethered to a clinical decision point.</p>
+<p>The map can and must be built today, as a collaborative platform between, by, and for patients, physicians, scientists, and engineers. Lay out the path of disease and clinical care the way programmers write code. Software cannot afford to leave anything implied: every step must be written explicitly, and chronologically, or the program fails. Disease and care pathways are rarely written at that granularity. <span class="claim" data-ref="peleg2013">Guidelines have been translated into computer-readable form, chiefly to power decision support for clinicians</span><sup class="ref"><a href="#ref-peleg2013">11</a></sup>; the same structure could show researchers where the evidence runs out. Mapping each disease this way, every clinically relevant interaction from cradle to grave, and annotating the evidence behind each step would show which decisions would benefit from a trial or an experiment. Patients, physicians, scientists, engineers, and funders could then choose which to pursue, each tethered to a clinical decision point.</p>
+
+<p>There are fair objections. Care does not run like a program: patients bring several diseases at once, and clinicians deviate for good reasons. The map should therefore show each decision and its evidence, not dictate the answer. Nor does weak evidence always call for a trial; some answers are plain without one, and some trials would be unethical. The hardest objection is upkeep: <span class="claim" data-ref="shojania2007">among 100 systematic reviews, half showed signs of needing an update within about five and a half years</span><sup class="ref"><a href="#ref-shojania2007">12</a></sup>. So the place to start is one disease, small enough to keep current. Deep vein thrombosis, the subject of my PhD, would be a natural first test. If researchers do not use that map, there is no case for the next one.</p>
 
 <p>None of this argues against curiosity-driven work, which is free to wander. It argues for a scaled solution, bridging biomedical labs to the patient bedside. Research that claims clinical relevance should be able to point to its exact place on a shared map of clinical context.</p>
 

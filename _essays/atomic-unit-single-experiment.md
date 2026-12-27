@@ -1,7 +1,7 @@
 ---
 title: "The Atomic Unit of Scientific Information Is a Single Experiment"
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-27
 pdf: /docs/essays/Mathews_2026_Atomic_Unit_Single_Experiment.pdf
 keywords: "publication bias, negative results, experimental design, reproducibility, p-values, scientific publishing, essay"
 description: "Incentivizing robust design and single-experiment publication may be the antidote to publication bias."
@@ -24,12 +24,12 @@ prompts:
     source: "mostly because the null results are never written up"
   - id: design-first
     q: "What happens to the share of positive results when journals accept a study on its design, before the results are known?"
-    a: "It falls from 96 percent to 44 percent. The essay takes this as evidence that rewarding design already works."
+    a: "In psychology, it falls from 96 percent to 44 percent. The essay takes this as a sign that rewarding design works."
     source: "the share of positive results falls from 96 percent to 44 percent"
-  - id: weak-null
-    q: "Does the essay treat every null result as equally worth having? Why or why not?"
-    a: "No. A null result from a weak design teaches little, so the reward should go to the design and not to the outcome."
-    source: "A null result from a weak design teaches little"
+  - id: record
+    q: "A single small experiment is easily wrong. How can it still be the basic unit of science?"
+    a: "It is the unit of record, not of belief. Each experiment is deposited with its design and sample size, then judged alongside every other test of the same question."
+    source: "The experiment is the unit of record, not the unit of belief"
   - id: machines
     q: "Why can better AI not simply make up for experiments that were never shared?"
     a: "A model learns only from what was shared. Trained on a literature that favors positive results, it amplifies that bias. The essay does leave open whether better models will make a database of experiments unnecessary."
@@ -63,6 +63,9 @@ editing: >-
   some on its own suggestion and some at my direction; I chose what to keep. The Markup view shows every
   change from my draft. Every quote in the references is copied word for word from the published source.
   On November 18 I revised it again by hand.
+  On December 27 I asked Claude to argue
+  the case against this essay. It drafted this revision, credited earlier work and answered the strongest objection, and I
+  reviewed it before publishing.
 
 # Edit log, shown under "Edits". by: who decided it; words: who wrote the new wording.
 edits:
@@ -237,6 +240,22 @@ edits:
     why: "Every essay now has them, so readers can test what they kept and return to it."
     by: Rick
     words: Claude
+  - where: "¶6"
+    what: "“Rewarding design already works” became “appears to work,” and the 96 and 44 percent figures are now identified as psychology."
+    why: "The study compares two kinds of psychology papers; it does not prove cause or cover other fields."
+    by: Claude
+  - where: "¶7"
+    what: "New paragraph on trial registries as a working example of the single experiment as a public record, including the missed deadlines."
+    why: "The best real-world evidence for the idea, and its best warning."
+    by: Claude
+  - where: "¶9"
+    what: "Replaced “None that I know of is built around the experiment itself” with a paragraph crediting an ontology of experiments (2006), single figure publications (2015), and Octopus."
+    why: "The old claim was too strong; earlier projects come close."
+    by: Claude
+  - where: "¶11"
+    what: "New paragraph: the case that single, small experiments mislead, and the answer that the experiment is “the unit of record, not the unit of belief.”"
+    why: "Answers the best opposing case and sharpens the thesis."
+    by: Claude
 
 references:
   - id: errington2021
@@ -274,6 +293,16 @@ references:
     url: https://doi.org/10.1093/database/bay013
     quote: "results are omitted from science narratives due to publication bias where certain results are considered irrelevant for the publication."
     where: Abstract
+  - id: kaplan2015
+    cite: "Kaplan RM, Irvin VL. Likelihood of null effects of large NHLBI clinical trials has increased over time. <i>PLoS ONE</i>. 2015;10(8):e0132382."
+    url: https://doi.org/10.1371/journal.pone.0132382
+    quote: "Pre-registration in clinical trials.gov was strongly associated with the trend toward null findings."
+    where: "Abstract, Results"
+  - id: devito2020
+    cite: "DeVito NJ, Bacon S, Goldacre B. Compliance with legal requirement to report clinical trial results on ClinicalTrials.gov: a cohort study. <i>Lancet</i>. 2020;395(10221):361–369."
+    url: https://doi.org/10.1016/S0140-6736(19)33220-9
+    quote: "Compliance with the FDAAA 2007 is poor, and not improving."
+    where: "Abstract, Interpretation"
   - id: nicholson2021
     cite: "Nicholson JM, Mordaunt M, Lopez P, et al. scite: a smart citation index that displays the context of citations and classifies their intent using deep learning. <i>Quant Sci Stud</i>. 2021;2(3):882–898."
     url: https://doi.org/10.1162/qss_a_00146
@@ -289,6 +318,21 @@ references:
     url: https://doi.org/10.3897/rio.8.e94150
     quote: "Nanopublications can be used to expose quantitative and qualitative data, as well as hypotheses, claims, negative results, and opinions that are typically unavailable as structured data or go unpublished altogether."
     where: Abstract
+  - id: soldatova2006
+    cite: "Soldatova LN, King RD. An ontology of scientific experiments. <i>J R Soc Interface</i>. 2006;3(11):795–803."
+    url: https://doi.org/10.1098/rsif.2006.0134
+    quote: "formalizing the generic concepts of experimental design, methodology and results representation"
+    where: "Abstract"
+  - id: do2015
+    cite: "Do L, Mobley W. Single figure publications: towards a novel alternative format for scholarly communication. <i>F1000Res</i>. 2015;4:268."
+    url: https://doi.org/10.12688/f1000research.6742.1
+    quote: "a novel, efficient format by which to communicate scholarly advances"
+    where: "Abstract"
+  - id: octopus
+    cite: "Jisc. Octopus: creating a new primary research record for science."
+    url: https://www.jisc.ac.uk/innovation/projects/octopus-creating-a-new-primary-research-record-for-science
+    quote: "the platform breaks the research process up into eight publication types"
+    where: "Project page"
   - id: wang2024
     cite: "Wang W, Volkow ND, Berger NA, Davis PB, Kaelber DC, Xu R. Association of semaglutide with tobacco use disorder in patients with type 2 diabetes: target trial emulation using real-world data. <i>Ann Intern Med</i>. 2024;177(8):1016–1027."
     url: https://doi.org/10.7326/M23-2718
@@ -309,6 +353,21 @@ references:
     url: https://doi.org/10.1038/nrd.2018.168
     quote: "Various data-driven and experimental approaches have been suggested for the identification of repurposable drug candidates"
     where: Abstract
+  - id: bertamini2012
+    cite: "Bertamini M, Munafò MR. Bite-size science and its undesired side effects. <i>Perspect Psychol Sci</i>. 2012;7(1):67–71."
+    url: https://doi.org/10.1177/1745691611429353
+    quote: "the false positive rate remains constant, whereas the true positive rate (the power) declines"
+    where: "Abstract"
+  - id: dewinter2013
+    cite: "de Winter J, Happee R. Why selective publication of statistically significant results can be effective. <i>PLoS ONE</i>. 2013;8(6):e66463."
+    url: https://doi.org/10.1371/journal.pone.0066463
+    quote: "fewer publications are needed for obtaining an accurate meta-analytic estimation of the true effect"
+    where: "Abstract"
+  - id: vanassen2014
+    cite: "van Assen MALM, van Aert RCM, Nuijten MB, Wicherts JM. Why publishing everything is more effective than selective publishing of statistically significant results. <i>PLoS ONE</i>. 2014;9(1):e84896."
+    url: https://doi.org/10.1371/journal.pone.0084896
+    quote: "Publishing everything is more effective than only reporting significant outcomes."
+    where: "Abstract, Conclusion"
   - id: skarlinski2024
     cite: "Skarlinski MD, Cox S, Laurent JM, et al. Language agents achieve superhuman synthesis of scientific knowledge. <i>arXiv</i>. 2024:2409.13740."
     url: https://doi.org/10.48550/arXiv.2409.13740
@@ -333,13 +392,19 @@ references:
 
 <p>When we fail to share our failures, we doom ourselves to spirals of inefficiency that machine learning tools are now scaling. When large language models and other machine learning algorithms learn from the biased, published scientific corpus, they amplify our biases: they absorb what we choose to include and remain blind to what we leave out. If data today is truly as valuable as oil, we have poured a fair amount of it down the drain, and it will not be easy to retrieve.</p>
 
-<p>Rewarding design already works. <span class="claim" data-ref="scheel2021">When journals agree to publish a study on the strength of its design, before the results are known, the share of positive results falls from 96 percent to 44 percent</span><sup class="ref"><a href="#ref-scheel2021">6</a></sup>. The single experiment is already publishable: <a href="https://www.micropublication.org/">microPublication Biology</a> <span class="claim" data-ref="raciti2018">publishes individual, peer-reviewed findings, including results that would otherwise be left out of a paper’s narrative</span><sup class="ref"><a href="#ref-raciti2018">7</a></sup>. A null result from a weak design teaches little, which is exactly why we should reward design, not outcome.</p>
+<p>Rewarding design appears to work. <span class="claim" data-ref="scheel2021">In psychology, when journals agree to publish a study on the strength of its design, before the results are known, the share of positive results falls from 96 percent to 44 percent</span><sup class="ref"><a href="#ref-scheel2021">6</a></sup>. The single experiment is already publishable: <a href="https://www.micropublication.org/">microPublication Biology</a> <span class="claim" data-ref="raciti2018">publishes individual, peer-reviewed findings, including results that would otherwise be left out of a paper’s narrative</span><sup class="ref"><a href="#ref-raciti2018">7</a></sup>. A null result from a weak design teaches little, which is exactly why we should reward design, not outcome.</p>
 
-<p>Treating the experiment as the atomic unit would also change what machines can do with the literature. There are millions of papers, and more come every day; no human can read them all. What is 8,317,406 × 2,749? You would not even attempt to calculate that by hand; you would use a calculator. So why would we expect any scientist to know a vast and growing literature base that likely is beyond the capacity of any human to cover in a lifetime? We need standardized annotation of experiments, claims, and intelligent aggregation. Plenty of software already summarizes papers well, but that is not the solution. <a href="https://consensus.app/">Consensus</a> and <a href="https://elicit.com/">Elicit</a> search and summarize papers; <span class="claim" data-ref="nicholson2021"><a href="https://scite.ai/">scite</a> classifies whether each citation supports or contrasts the work it cites</span><sup class="ref"><a href="#ref-nicholson2021">8</a></sup>; <span class="claim" data-ref="kilicoglu2012">SemMedDB extracts subject–predicate–object statements from all of PubMed</span><sup class="ref"><a href="#ref-kilicoglu2012">9</a></sup>; and <span class="claim" data-ref="schultes2022">nanopublications package single assertions, negative results included, as citable units</span><sup class="ref"><a href="#ref-schultes2022">10</a></sup>. Most work from what papers chose to report, at the level of a paper or a claim. None that I know of is built around the experiment itself: its design, its protocol, and every result, whether positive, negative, or inconclusive.</p>
+<p>Medicine has already tried a version of this. A registry such as <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a> is built around the single experiment: the design is declared before the results are known, and for many trials the law requires the results, whatever they show. <span class="claim" data-ref="kaplan2015">Among 55 large NIH-funded trials of drugs or supplements for cardiovascular disease, 57 percent of those published before 2000 reported a significant benefit; after 2000, once trials were registered in advance, 8 percent did</span><sup class="ref"><a href="#ref-kaplan2015">8</a></sup>. The authors caution that they cannot show registration was the cause. The registry also shows the limits of a rule without enforcement: <span class="claim" data-ref="devito2020">only 41 percent of trials due to report did so within the one-year deadline</span><sup class="ref"><a href="#ref-devito2020">9</a></sup>. I know of no comparable requirement for most bench research.</p>
 
-<p>That level matters because discoveries hide in connections no single reader makes. <span class="claim" data-ref="wang2024">Semaglutide, sold as Ozempic, was developed for type 2 diabetes; patients’ reports of a reduced desire to smoke later prompted studies of its effect on addiction</span><sup class="ref"><a href="#ref-wang2024">11</a></sup>. The effect was always there yet not capitalized on immediately. Making such connections deliberately is not a new idea. <span class="claim" data-ref="swanson1986">In 1986, Don Swanson linked fish oil to Raynaud’s syndrome by connecting findings from separate literatures</span><sup class="ref"><a href="#ref-swanson1986">12</a></sup>, and <span class="claim" data-ref="henry2017">literature-based discovery</span><sup class="ref"><a href="#ref-henry2017">13</a></sup> and <span class="claim" data-ref="pushpakom2019">computational drug repurposing</span><sup class="ref"><a href="#ref-pushpakom2019">14</a></sup> have since been formalized as fields. But those methods can only mine the literature we have, which favors positive results and omits experimental detail. Working from a comprehensive corpus of individual experiments, negative and inconclusive ones included, will connect what no individual can.</p>
+<p>Treating the experiment as the atomic unit would also change what machines can do with the literature. There are millions of papers, and more come every day; no human can read them all. What is 8,317,406 × 2,749? You would not even attempt to calculate that by hand; you would use a calculator. So why would we expect any scientist to know a vast and growing literature base that likely is beyond the capacity of any human to cover in a lifetime? We need standardized annotation of experiments, claims, and intelligent aggregation. Plenty of software already summarizes papers well, but that is not the solution. <a href="https://consensus.app/">Consensus</a> and <a href="https://elicit.com/">Elicit</a> search and summarize papers; <span class="claim" data-ref="nicholson2021"><a href="https://scite.ai/">scite</a> classifies whether each citation supports or contrasts the work it cites</span><sup class="ref"><a href="#ref-nicholson2021">10</a></sup>; <span class="claim" data-ref="kilicoglu2012">SemMedDB extracts subject–predicate–object statements from all of PubMed</span><sup class="ref"><a href="#ref-kilicoglu2012">11</a></sup>; and <span class="claim" data-ref="schultes2022">nanopublications package single assertions, negative results included, as citable units</span><sup class="ref"><a href="#ref-schultes2022">12</a></sup>. Most work from what papers chose to report, at the level of a paper or a claim.</p>
 
-<p>Perhaps none of this architecture will matter. <span class="claim" data-ref="skarlinski2024">Language-model agents already match or exceed subject-matter experts on some literature research tasks</span><sup class="ref"><a href="#ref-skarlinski2024">15</a></sup>, <span class="claim" data-ref="asai2026">even as a leading general-purpose model fabricated most of its citations on one benchmark</span><sup class="ref"><a href="#ref-asai2026">16</a></sup>. If large language models keep improving, or general intelligence arrives, they may synthesize the literature as it is, mess and all, better than any structured alternative. Or there may be lasting value in data built from single experiments that no model can reconstruct from narrative papers. Unfortunately, I am neither the expert nor the fortune teller to judge which. Either way, a model can only learn from the experiments we share and the database it derives from.</p>
+<p>Nor is a smaller unit my idea. <span class="claim" data-ref="soldatova2006">In 2006, Soldatova and King built a formal vocabulary for describing any experiment, from its design to its results</span><sup class="ref"><a href="#ref-soldatova2006">13</a></sup>. <span class="claim" data-ref="do2015">In 2015, Do and Mobley proposed the single figure publication</span><sup class="ref"><a href="#ref-do2015">14</a></sup>. <span class="claim" data-ref="octopus"><a href="https://www.octopus.ac/">Octopus</a> now publishes methods, results, and analyses as separate, linked records</span><sup class="ref"><a href="#ref-octopus">15</a></sup>. The pieces exist. What I have not found in routine use at the bench is the whole: one machine-readable record per experiment, holding its design, its protocol, and every result, whether positive, negative, or inconclusive.</p>
+
+<p>That level matters because discoveries hide in connections no single reader makes. <span class="claim" data-ref="wang2024">Semaglutide, sold as Ozempic, was developed for type 2 diabetes; patients’ reports of a reduced desire to smoke later prompted studies of its effect on addiction</span><sup class="ref"><a href="#ref-wang2024">16</a></sup>. The effect was always there yet not capitalized on immediately. Making such connections deliberately is not a new idea. <span class="claim" data-ref="swanson1986">In 1986, Don Swanson linked fish oil to Raynaud’s syndrome by connecting findings from separate literatures</span><sup class="ref"><a href="#ref-swanson1986">17</a></sup>, and <span class="claim" data-ref="henry2017">literature-based discovery</span><sup class="ref"><a href="#ref-henry2017">18</a></sup> and <span class="claim" data-ref="pushpakom2019">computational drug repurposing</span><sup class="ref"><a href="#ref-pushpakom2019">19</a></sup> have since been formalized as fields. But those methods can only mine the literature we have, which favors positive results and omits experimental detail. Working from a comprehensive corpus of individual experiments, negative and inconclusive ones included, will connect what no individual can.</p>
+
+<p>The strongest objection is that one experiment proves little. <span class="claim" data-ref="bertamini2012">The smaller the study, the more likely a positive finding is to be false, so a flood of small papers could make the literature worse</span><sup class="ref"><a href="#ref-bertamini2012">20</a></sup>. <span class="claim" data-ref="dewinter2013">One simulation found that publishing selectively can reach an accurate answer with fewer papers</span><sup class="ref"><a href="#ref-dewinter2013">21</a></sup>; <span class="claim" data-ref="vanassen2014">a reanalysis of the same scenario concluded that publishing everything works better</span><sup class="ref"><a href="#ref-vanassen2014">22</a></sup>. I take the objection as a design rule. The experiment is the unit of record, not the unit of belief. Each one should be deposited with its design and sample size, then read alongside every other test of the same question. A paper becomes what it should have been all along: an argument built on many experiments, with all of them in view.</p>
+
+<p>Perhaps none of this architecture will matter. <span class="claim" data-ref="skarlinski2024">Language-model agents already match or exceed subject-matter experts on some literature research tasks</span><sup class="ref"><a href="#ref-skarlinski2024">23</a></sup>, <span class="claim" data-ref="asai2026">even as a leading general-purpose model fabricated most of its citations on one benchmark</span><sup class="ref"><a href="#ref-asai2026">24</a></sup>. If large language models keep improving, or general intelligence arrives, they may synthesize the literature as it is, mess and all, better than any structured alternative. Or there may be lasting value in data built from single experiments that no model can reconstruct from narrative papers. Unfortunately, I am neither the expert nor the fortune teller to judge which. Either way, a model can only learn from the experiments we share and the database it derives from.</p>
 
 <p>Rewarding robust design and incentivizing experimental publication may be an antidote to publication bias. As we begin to scale hypothesis generation and data analysis, we must attempt to avoid scaling our inefficiencies, or we will drift even further off course.</p>
 
