@@ -17,19 +17,6 @@ On Exactitude in Science | Jorge Luis Borges (1946):
   - label: Search
     url: https://duckduckgo.com/?q=On+Exactitude+in+Science+Jorge+Luis+Borges
     free: false
-I, Rose, and A Price Is a Signal Wrapped Up in an Incentive | Alex Tabarrok, Marginal Revolution University:
-  id: i-rose-and-a-price-is-a-signal-wrapped-up-in-an-incentive-alex-tabarro
-  free: true
-  canonical: https://mruniversity.com/courses/principles-economics-microeconomics/price-system-spontaneous-order
-  links:
-  - label: Watch free
-    url: https://mruniversity.com/courses/principles-economics-microeconomics/price-system-spontaneous-order
-    free: true
-  original:
-  - text: The Use of Knowledge in Society, F.A. Hayek (AER, 1945)
-    url: https://www.econlib.org/library/Essays/hykKnw.html
-  - text: I, Pencil, Leonard E. Read (1958)
-    url: https://fee.org/resources/i-pencil/
 Spiegel im Spiegel | Arvo Pärt (1978):
   id: spiegel-im-spiegel-arvo-part
   free: true
@@ -37,14 +24,6 @@ Spiegel im Spiegel | Arvo Pärt (1978):
   links:
   - label: Listen on YouTube
     url: https://www.youtube.com/results?search_query=Spiegel+im+Spiegel+Arvo+P%C3%A4rt
-    free: true
-Exponential Growth and Epidemics | 3Blue1Brown (2020):
-  id: exponential-growth-and-epidemics-3blue1brown
-  free: true
-  canonical: null
-  links:
-  - label: Watch free
-    url: https://www.youtube.com/results?search_query=Exponential+Growth+and+Epidemics+3Blue1Brown
     free: true
 The Evolution of Trust | Nicky Case:
   id: the-evolution-of-trust-nicky-case
@@ -214,14 +193,6 @@ The triangle test | three cups, two the same, tasted blind:
   links:
   - label: How to run one
     url: https://www.bjcp.org/?p=2707
-    free: true
-Simpson's Paradox | MinutePhysics (2017):
-  id: simpson-s-paradox-minutephysics
-  free: true
-  canonical: null
-  links:
-  - label: Watch free
-    url: https://www.youtube.com/results?search_query=Simpson%27s+Paradox+MinutePhysics
     free: true
 History of Ideas | David Runciman (Talking Politics, 2020-21):
   id: history-of-ideas-david-runciman
