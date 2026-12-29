@@ -6,3 +6,6 @@ Gemfile.lock
 vendor/
 .DS_Store
 tools/photo-review/
+__pycache__/
+_backups/
+tools/anki-addons/snapshots/

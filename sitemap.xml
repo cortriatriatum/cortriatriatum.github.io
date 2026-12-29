@@ -11,6 +11,7 @@ layout: null
   <url><loc>{{ '/photos/all/' | absolute_url }}</loc></url>
   <url><loc>{{ '/food/' | absolute_url }}</loc></url>
   <url><loc>{{ '/lifeinweeks/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/anki-addons/' | absolute_url }}</loc></url>
   {%- assign essays = site.essays | sort: "date" | reverse %}
   {%- for e in essays %}
   <url><loc>{{ e.url | absolute_url }}</loc><lastmod>{{ e.updated | default: e.date | date: "%Y-%m-%d" }}</lastmod></url>
