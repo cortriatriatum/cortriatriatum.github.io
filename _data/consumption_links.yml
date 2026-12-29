@@ -334,14 +334,6 @@ We Real Cool | Gwendolyn Brooks (1959):
   - label: Poetry Foundation
     url: https://www.poetryfoundation.org/search?query=We+Real+Cool
     free: false
-The Power of the Pentatonic Scale | Bobby McFerrin (World Science Festival, 2009):
-  id: the-power-of-the-pentatonic-scale-bobby-mcferrin
-  free: true
-  canonical: null
-  links:
-  - label: Watch free
-    url: https://www.youtube.com/results?search_query=The+Power+of+the+Pentatonic+Scale+Bobby+McFerrin
-    free: true
 Parable of the Polygons | Vi Hart & Nicky Case (2014):
   id: parable-of-the-polygons-vi-hart
   free: true
@@ -384,14 +376,6 @@ Zombie | Fela Kuti & Africa 70 (1976):
   links:
   - label: Watch free
     url: https://www.youtube.com/results?search_query=The+Medical+Test+Paradox+3Blue1Brown
-    free: true
-The Ingenious Design of the Aluminum Beverage Can | Bill Hammack, engineerguy (2015):
-  id: the-ingenious-design-of-the-aluminum-beverage-can-bill-hammack
-  free: true
-  canonical: null
-  links:
-  - label: Watch free
-    url: https://www.youtube.com/results?search_query=The+Ingenious+Design+of+the+Aluminum+Beverage+Can+Bill+Hammack%2C+engineerguy
     free: true
 'Rashomon (1950) | ':
   id: rashomon
