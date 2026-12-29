@@ -215,17 +215,6 @@ History of Ideas | David Runciman (Talking Politics, 2020-21):
     url: https://openlibrary.org/search?q=The+Human+Condition&author=Hannah+Arendt
   - text: The Wretched of the Earth, Frantz Fanon
     url: https://openlibrary.org/search?q=The+Wretched+of+the+Earth&author=Frantz+Fanon
-The Rules for Rulers | CGP Grey (2016):
-  id: the-rules-for-rulers-cgp-grey
-  free: true
-  canonical: null
-  links:
-  - label: Watch free
-    url: https://www.youtube.com/results?search_query=The+Rules+for+Rulers+CGP+Grey
-    free: true
-  original:
-  - text: The Dictator's Handbook, Bruce Bueno de Mesquita & Alastair Smith (2011)
-    url: https://openlibrary.org/search?q=The+Dictator+s+Handbook
 West End Blues | Louis Armstrong & His Hot Five (1928):
   id: west-end-blues-louis-armstrong
   free: true
@@ -329,20 +318,6 @@ Justice | Michael J. Sandel (Harvard):
     url: https://openlibrary.org/search?q=A+Theory+of+Justice&author=John+Rawls
   - text: Justice, Michael J. Sandel
     url: https://openlibrary.org/search?q=Justice&author=Michael+J.+Sandel
-The Good Place | Michael Schur (NBC, 2016–2020):
-  id: the-good-place
-  free: false
-  canonical: null
-  links:
-  - label: IMDb
-    url: https://www.imdb.com/find/?s=tt&q=The+Good+Place
-    free: false
-  - label: Where to watch
-    url: https://www.justwatch.com/us/search?q=The+Good+Place
-    free: false
-  - label: Trailer
-    url: https://www.youtube.com/results?search_query=The+Good+Place++trailer
-    free: false
 The jelly bean test | two minutes, nose pinched, then let go:
   id: the-jelly-bean-test-two-minutes
   free: false
