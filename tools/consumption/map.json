@@ -168,7 +168,6 @@
   "AlphaGo (2017) | ": "Deep learning plus search, and the people who had to face it.",
   "Math's Fundamental Flaw | Veritasium (2021)": "What cannot be proved, and how that question defined the computer.",
   "The Mythical Man-Month | Frederick P. Brooks Jr.": "Why software stays hard, and why adding people makes it later.",
-  "Asymmetric Information and Used Cars | Tyler Cowen & Alex Tabarrok, Marginal Revolution University": "How hidden information breaks markets.",
   "Fortune's Formula | William Poundstone": "Information theory applied to betting and investing.",
   "This Time Is Different | Carmen M. Reinhart & Kenneth S. Rogoff": "Eight centuries of financial crises as data.",
   "NUMMI | This American Life, ep. 403 (2010)": "A famous production system meets a failing factory.",
@@ -452,12 +451,6 @@
    "Fortune's Formula | William Poundstone",
    "bridge",
    "Kelly built his betting rule on Shannon's theory"
-  ],
-  [
-   "Why Markets Can't Cure Healthcare | Paul Krugman (The New York Times, 2009)",
-   "Asymmetric Information and Used Cars | Tyler Cowen & Alex Tabarrok, Marginal Revolution University",
-   "bridge",
-   "Same idea: hidden information breaks markets"
   ],
   [
    "The Undoing Project | Michael Lewis",

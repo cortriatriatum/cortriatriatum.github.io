@@ -36,7 +36,7 @@
 - { group: queue, n: 32, type: "Book", size: L, title: "Code", creator: "Charles Petzold", mode: Audio, field: computing }
 - { group: queue, n: 33, type: "Comedy", size: M, title: "Live in Concert", creator: "Richard Pryor (1979)", mode: Watch, field: comedy, added: "2026-12-27" }
 - { group: queue, n: 34, type: "Lectures", size: L, title: "Justice", creator: "Michael J. Sandel (Harvard)", mode: Watch, field: ideas, original: ["Nicomachean Ethics, Aristotle", "Groundwork of the Metaphysics of Morals, Immanuel Kant", "A Theory of Justice, John Rawls", "Justice, Michael J. Sandel"], added: "2026-12-27" }
-- { group: queue, n: 35, type: "Video", size: S, title: "Asymmetric Information and Used Cars", creator: "Tyler Cowen & Alex Tabarrok, Marginal Revolution University", mode: Watch, field: money, original: ["The Market for 'Lemons', George A. Akerlof (QJE, 1970)"], added: "2026-12-27" }
+- { group: queue, n: 35, type: "TV", size: L, title: "The Good Place", creator: "Michael Schur (NBC, 2016–2020)", mode: Watch, field: comedy, added: "2026-12-29" }
 - { group: queue, n: 36, type: "Taste", size: S, title: "The jelly bean test", creator: "two minutes, nose pinched, then let go", mode: Physical, field: body, original: ["'Taste-Smell Confusions' and the Duality of the Olfactory Sense, Paul Rozin (1982)"], added: "2026-12-27" }
 - { group: queue, n: 37, type: "Poem", size: S, title: "We Real Cool", creator: "Gwendolyn Brooks (1959)", mode: Read, field: experiences, added: "2026-12-27" }
 - { group: queue, n: 38, type: "Clip", size: S, title: "The Power of the Pentatonic Scale", creator: "Bobby McFerrin (World Science Festival, 2009)", mode: Watch, field: arts, added: "2026-12-27" }

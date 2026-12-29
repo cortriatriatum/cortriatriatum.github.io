@@ -329,17 +329,20 @@ Justice | Michael J. Sandel (Harvard):
     url: https://openlibrary.org/search?q=A+Theory+of+Justice&author=John+Rawls
   - text: Justice, Michael J. Sandel
     url: https://openlibrary.org/search?q=Justice&author=Michael+J.+Sandel
-Asymmetric Information and Used Cars | Tyler Cowen & Alex Tabarrok, Marginal Revolution University:
-  id: asymmetric-information-and-used-cars-tyler-cowen
-  free: true
-  canonical: https://mruniversity.com/courses/principles-economics-microeconomics/adverse-selection-asymmetric-information-definition
+The Good Place | Michael Schur (NBC, 2016–2020):
+  id: the-good-place
+  free: false
+  canonical: null
   links:
-  - label: Watch free
-    url: https://mruniversity.com/courses/principles-economics-microeconomics/adverse-selection-asymmetric-information-definition
-    free: true
-  original:
-  - text: The Market for 'Lemons', George A. Akerlof (QJE, 1970)
-    url: https://doi.org/10.2307/1879431
+  - label: IMDb
+    url: https://www.imdb.com/find/?s=tt&q=The+Good+Place
+    free: false
+  - label: Where to watch
+    url: https://www.justwatch.com/us/search?q=The+Good+Place
+    free: false
+  - label: Trailer
+    url: https://www.youtube.com/results?search_query=The+Good+Place++trailer
+    free: false
 The jelly bean test | two minutes, nose pinched, then let go:
   id: the-jelly-bean-test-two-minutes
   free: false
