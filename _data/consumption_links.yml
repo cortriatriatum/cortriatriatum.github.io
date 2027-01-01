@@ -4766,17 +4766,6 @@ Parallel Lives | Plutarch:
   - label: Open Library
     url: https://openlibrary.org/search?q=Parallel+Lives&author=Plutarch
     free: false
-The Prince | Niccolò Machiavelli:
-  id: the-prince-niccolo-machiavelli
-  free: true
-  canonical: null
-  links:
-  - label: Free at Gutenberg
-    url: https://www.gutenberg.org/ebooks/search/?query=The+Prince+Niccol%C3%B2+Machiavelli
-    free: true
-  - label: Open Library
-    url: https://openlibrary.org/search?q=The+Prince&author=Niccol%C3%B2+Machiavelli
-    free: false
 The Billion-Dollar Molecule | Barry Werth:
   id: the-billion-dollar-molecule-barry-werth
   free: false

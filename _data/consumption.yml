@@ -511,355 +511,354 @@
 - { group: queue, n: 507, type: "Essay", size: S, title: "\"Can Science Be a Business?\"", creator: "Gary P. Pisano (Harvard Business Review, 2006)", mode: Read, field: science, original: ["Science Business, Gary P. Pisano"], added: "2026-12-27" }
 - { group: queue, n: 508, type: "Paper", size: S, title: "\"Could a Neuroscientist Understand a Microprocessor?\"", creator: "Eric Jonas & Konrad Kording (PLOS Computational Biology, 2017)", mode: Read, field: science }
 - { group: queue, n: 509, type: "Book", size: XL, title: "Parallel Lives", creator: "Plutarch", mode: Read, field: power, added: "2026-12-27" }
-- { group: queue, n: 510, type: "Book", size: M, title: "The Prince", creator: "Niccolò Machiavelli", mode: Audio, field: power }
-- { group: queue, n: 511, type: "Book", size: L, title: "The Billion-Dollar Molecule", creator: "Barry Werth", mode: Audio, field: clinical }
-- { group: queue, n: 512, type: "Documentary", size: M, title: "Join or Die (2023)", creator: "", mode: Watch, field: society, original: ["Bowling Alone, Robert D. Putnam"], added: "2026-12-27" }
-- { group: queue, n: 513, type: "Book", size: L, title: "The Odyssey", creator: "Homer, Emily Wilson trans.", mode: Audio, field: experiences }
-- { group: queue, n: 514, type: "Book", size: XL, title: "In Search of Lost Time", creator: "Marcel Proust", mode: Audio, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 515, type: "Lecture", size: S, title: "\"The Two Cultures\"", creator: "C.P. Snow (1959)", mode: Read, field: science }
-- { group: queue, n: 516, type: "Paper", size: S, title: "\"The Matthew Effect in Science\"", creator: "Robert K. Merton (Science, 1968)", mode: Read, field: science }
-- { group: queue, n: 517, type: "Book", size: XL, title: "War and Peace", creator: "Leo Tolstoy", mode: Audio, field: experiences }
-- { group: queue, n: 518, type: "Make", size: S, title: "The French omelette", creator: "Jacques Pépin", mode: Physical, field: body, added: "2026-12-27" }
-- { group: queue, n: 519, type: "Music", size: S, title: "Illmatic", creator: "Nas (1994)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 520, type: "Poem", size: S, title: "The Love Song of J. Alfred Prufrock", creator: "T.S. Eliot (1915)", mode: Read, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 521, type: "Book", size: M, title: "What to Listen for in Music", creator: "Aaron Copland (1939)", mode: Audio, field: arts, added: "2026-12-27" }
-- { group: queue, n: 522, type: "Film", size: M, title: "Tinker Tailor Soldier Spy (2011)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 523, type: "Comedy", size: M, title: "Kid Gorgeous at Radio City", creator: "John Mulaney (2018)", mode: Watch, field: comedy, added: "2026-12-27" }
-- { group: queue, n: 524, type: "Book", size: L, title: "Infinite Powers", creator: "Steven Strogatz", mode: Audio, field: math, added: "2026-12-27" }
-- { group: queue, n: 525, type: "Book", size: L, title: "Zero to One", creator: "Peter Thiel & Blake Masters", mode: Audio, field: building }
-- { group: queue, n: 526, type: "Book", size: L, title: "The Great American Drug Deal", creator: "Peter Kolchinsky", mode: Audio, field: healthsys, added: "2026-12-27" }
-- { group: queue, n: 527, type: "Music", size: S, title: "String Quartet No. 14 in C-sharp minor, Op. 131", creator: "Ludwig van Beethoven", mode: Listen, field: arts }
-- { group: queue, n: 528, type: "Book", size: L, title: "The Antidote", creator: "Barry Werth", mode: Audio, field: clinical }
-- { group: queue, n: 529, type: "Film", size: M, title: "Macbeth (Royal Shakespeare Company, 1979)", creator: "William Shakespeare; Trevor Nunn, dir.", mode: Watch, field: experiences, original: ["Macbeth, William Shakespeare"], added: "2026-12-27" }
-- { group: queue, n: 530, type: "Book", size: M, title: "The War of the Worlds", creator: "H.G. Wells", mode: Audio, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 531, type: "Music", size: M, title: "Cello Suites", creator: "Johann Sebastian Bach, played by Pablo Casals (1936–1939)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 532, type: "Book", size: L, title: "The Innovator's Prescription", creator: "Christensen, Grossman & Hwang", mode: Audio, field: building }
-- { group: queue, n: 533, type: "Paper", size: S, title: "\"Peer Review: A Flawed Process at the Heart of Science and Journals\"", creator: "Richard Smith (J R Soc Med, 2006)", mode: Read, field: evidence, original: ["What Errors Do Peer Reviewers Detect…?, Sara Schroter et al. (J R Soc Med, 2008)"] }
-- { group: queue, n: 534, type: "Graphic novel", size: M, title: "Logicomix", creator: "Apostolos Doxiadis & Christos Papadimitriou", mode: Physical, field: math }
-- { group: queue, n: 535, type: "Book", size: L, title: "The Hard Thing About Hard Things", creator: "Ben Horowitz", mode: Audio, field: building }
-- { group: queue, n: 536, type: "Book", size: M, title: "The Problems of Philosophy", creator: "Bertrand Russell", mode: Audio, field: ideas }
-- { group: queue, n: 537, type: "Clip", size: S, title: "Feynman's O-ring ice-water demonstration", creator: "Rogers Commission hearing (Feb 1986)", mode: Watch, field: safety }
-- { group: queue, n: 538, type: "Book", size: S, title: "The Dhammapada", creator: "Eknath Easwaran, trans.", mode: Audio, field: faith, added: "2026-12-27" }
-- { group: queue, n: 539, type: "Essay", size: S, title: "\"Normalization of deviance\"", creator: "Dan Luu (danluu.com)", mode: Read, field: safety, original: ["The Challenger Launch Decision, Diane Vaughan"] }
-- { group: queue, n: 540, type: "Book", size: M, title: "Longitude", creator: "Dava Sobel", mode: Audio, field: explore, added: "2026-12-27" }
-- { group: queue, n: 541, type: "Film", size: M, title: "Persona (1966)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
-- { group: queue, n: 542, type: "Documentary", size: M, title: "Keeping Score: Shostakovich Symphony No. 5", creator: "Michael Tilson Thomas & the San Francisco Symphony", mode: Watch, field: arts, original: ["Symphony No. 5, Dmitri Shostakovich"], added: "2026-12-27" }
-- { group: queue, n: 543, type: "Music", size: S, title: "Symphony No. 5", creator: "Dmitri Shostakovich", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 544, type: "Book", size: L, title: "Nudge", creator: "Richard H. Thaler & Cass R. Sunstein", mode: Audio, field: mind }
-- { group: queue, n: 545, type: "Paper", size: S, title: "\"No Evidence for Nudging After Adjusting for Publication Bias\"", creator: "Maximilian Maier et al. (PNAS, 2022)", mode: Read, field: mind }
-- { group: queue, n: 546, type: "Book", size: L, title: "The True Believer", creator: "Eric Hoffer", mode: Audio, field: mind }
-- { group: queue, n: 547, type: "Book", size: L, title: "The Trial", creator: "Franz Kafka", mode: Audio, field: experiences }
-- { group: queue, n: 548, type: "Book", size: L, title: "The Master and Margarita", creator: "Mikhail Bulgakov", mode: Audio, field: experiences }
-- { group: queue, n: 549, type: "Music", size: S, title: "The Miseducation of Lauryn Hill", creator: "Lauryn Hill (1998)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 550, type: "Book", size: L, title: "So Good They Can't Ignore You", creator: "Cal Newport", mode: Audio, field: words }
-- { group: queue, n: 551, type: "Book", size: L, title: "An Immense World", creator: "Ed Yong", mode: Audio, field: earth, added: "2026-12-27" }
-- { group: queue, n: 552, type: "Video", size: S, title: "Smarthistory: Picasso's Les Demoiselles d'Avignon", creator: "Beth Harris & Steven Zucker", mode: Watch, field: arts, original: ["Les Demoiselles d'Avignon (1907), Pablo Picasso"], added: "2026-12-27" }
-- { group: queue, n: 553, type: "Artwork", size: S, title: "Les Demoiselles d'Avignon (1907)", creator: "Pablo Picasso", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 554, type: "Artwork", size: S, title: "Mont Sainte-Victoire", creator: "Paul Cézanne (1902-06)", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 555, type: "Film", size: M, title: "The Battle of Algiers (1966)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 556, type: "Book", size: L, title: "The Alignment Problem", creator: "Brian Christian", mode: Audio, field: computing }
-- { group: queue, n: 557, type: "Music", size: S, title: "The Köln Concert", creator: "Keith Jarrett (1975)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 558, type: "Book", size: L, title: "The House of God", creator: "Samuel Shem", mode: Audio, field: clinical }
-- { group: queue, n: 559, type: "Paper", size: S, title: "\"A Shear Gradient–Dependent Platelet Aggregation Mechanism Drives Thrombus Formation\"", creator: "Warwick S. Nesbitt et al. (Nature Medicine, 2009)", mode: Read, field: life, added: "2026-12-27" }
-- { group: queue, n: 560, type: "Lectures", size: M, title: "\"Learning to Learn\"", creator: "Richard Hamming, Naval Postgraduate School (1995)", mode: Watch, field: words, original: ["The Art of Doing Science and Engineering, Richard W. Hamming"] }
-- { group: queue, n: 561, type: "Music", size: S, title: "Music for Airports", creator: "Brian Eno", mode: Listen, field: arts }
-- { group: queue, n: 562, type: "Book", size: L, title: "Our Man in Havana", creator: "Graham Greene", mode: Audio, field: experiences }
-- { group: queue, n: 563, type: "TV", size: L, title: "The Shock of the New (1980)", creator: "Robert Hughes, BBC", mode: Watch, field: arts, original: ["The Shock of the New, Robert Hughes", "Towards a New Architecture, Le Corbusier"], added: "2026-12-27" }
-- { group: queue, n: 564, type: "Book", size: XL, title: "Gödel, Escher, Bach", creator: "Douglas R. Hofstadter", mode: Physical, field: math }
-- { group: queue, n: 565, type: "Book", size: M, title: "How to Read a Paper", creator: "Trisha Greenhalgh", mode: Physical, field: evidence, added: "2026-12-27" }
-- { group: queue, n: 566, type: "Book", size: L, title: "The Man Who Knew Infinity", creator: "Robert Kanigel", mode: Audio, field: math }
-- { group: queue, n: 567, type: "Book", size: L, title: "Creativity, Inc.", creator: "Ed Catmull & Amy Wallace", mode: Audio, field: building, added: "2026-12-27" }
-- { group: queue, n: 568, type: "Documentary", size: M, title: "Capital in the Twenty-First Century (2019)", creator: "", mode: Watch, field: money, original: ["Capital in the Twenty-First Century, Thomas Piketty"], added: "2026-12-27" }
-- { group: queue, n: 569, type: "Book", size: L, title: "Chaos: Making a New Science", creator: "James Gleick", mode: Audio, field: physical }
-- { group: queue, n: 570, type: "Book", size: XL, title: "The Silk Roads", creator: "Peter Frankopan", mode: Audio, field: power, added: "2026-12-27" }
-- { group: queue, n: 571, type: "Book", size: L, title: "The Wealth of Nations (abridged)", creator: "Adam Smith", mode: Audio, field: money }
-- { group: queue, n: 572, type: "Book", size: L, title: "The Fabric of the Cosmos", creator: "Brian Greene", mode: Audio, field: physical }
-- { group: queue, n: 573, type: "Music", size: S, title: "Highway 61 Revisited", creator: "Bob Dylan (1965)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 574, type: "Book", size: M, title: "Notes from Underground", creator: "Fyodor Dostoevsky", mode: Audio, field: experiences }
-- { group: queue, n: 575, type: "Book", size: L, title: "Helgoland", creator: "Carlo Rovelli", mode: Audio, field: physical }
-- { group: queue, n: 576, type: "Essay", size: S, title: "\"Science Is Getting Less Bang for Its Buck\"", creator: "Patrick Collison & Michael Nielsen (The Atlantic, 2018)", mode: Read, field: science, original: ["Are Ideas Getting Harder to Find?, Bloom, Jones, Van Reenen & Webb (AER, 2020)"], added: "2026-12-27" }
-- { group: queue, n: 577, type: "Music", size: S, title: "Chega de Saudade", creator: "João Gilberto (1959)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 578, type: "Book", size: M, title: "The Upanishads", creator: "Eknath Easwaran, trans.", mode: Audio, field: faith, added: "2026-12-27" }
-- { group: queue, n: 579, type: "Book", size: M, title: "A Young Doctor's Notebook", creator: "Mikhail Bulgakov", mode: Audio, field: clinical }
-- { group: queue, n: 580, type: "Book", size: XL, title: "The Origins of Totalitarianism", creator: "Hannah Arendt", mode: Audio, field: power }
-- { group: queue, n: 581, type: "Talk", size: S, title: "\"The Surprising Math of Cities and Corporations\"", creator: "Geoffrey West (TED, 2011)", mode: Watch, field: physical, original: ["Scale, Geoffrey West"], added: "2026-12-27" }
-- { group: queue, n: 582, type: "Book", size: L, title: "The Information", creator: "James Gleick", mode: Audio, field: computing }
-- { group: queue, n: 583, type: "Music", size: S, title: "Sunday at the Village Vanguard", creator: "Bill Evans Trio (1961)", mode: Listen, field: arts }
-- { group: queue, n: 584, type: "Book", size: XL, title: "The Histories", creator: "Herodotus (The Landmark edition, ed. Robert B. Strassler)", mode: Audio, field: power }
-- { group: queue, n: 585, type: "Book", size: L, title: "The Chip", creator: "T.R. Reid", mode: Audio, field: computing }
-- { group: queue, n: 586, type: "Book", size: L, title: "Calculated Risks (UK: Reckoning with Risk)", creator: "Gerd Gigerenzer", mode: Audio, field: mind, original: ["Helping Doctors and Patients Make Sense of Health Statistics, Gigerenzer et al. (Psych. Sci. in the Public Interest, 2007)"] }
-- { group: queue, n: 587, type: "Book", size: L, title: "The Peloponnesian War", creator: "Donald Kagan", mode: Audio, field: power, original: ["History of the Peloponnesian War, Thucydides"], added: "2026-12-27" }
-- { group: queue, n: 588, type: "Music", size: M, title: "Symphony No. 9 in D major", creator: "Gustav Mahler", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 589, type: "Documentary", size: M, title: "Inside Job (2010)", creator: "", mode: Watch, field: money, original: ["The Financial Crisis Inquiry Report, FCIC (2011)"] }
-- { group: queue, n: 590, type: "Book", size: L, title: "The Red Queen", creator: "Matt Ridley", mode: Audio, field: life }
-- { group: queue, n: 591, type: "Poem", size: S, title: "The Second Coming", creator: "W.B. Yeats (1920)", mode: Read, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 592, type: "Book", size: L, title: "Sustainable Energy — Without the Hot Air", creator: "David J.C. MacKay", mode: Read, field: earth }
-- { group: queue, n: 593, type: "Documentary", size: M, title: "Up series (Seven Up! 1964 – 63 Up, 2019)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 594, type: "Book", size: M, title: "The Presentation of Self in Everyday Life", creator: "Erving Goffman", mode: Audio, field: society, added: "2026-12-27" }
-- { group: queue, n: 595, type: "Book", size: L, title: "Wonderful Life", creator: "Stephen Jay Gould", mode: Audio, field: life }
-- { group: queue, n: 596, type: "Essay", size: S, title: "\"The Bitter Lesson\"", creator: "Richard Sutton (2019)", mode: Read, field: computing }
-- { group: queue, n: 597, type: "Book", size: L, title: "The Alchemy of Air", creator: "Thomas Hager", mode: Audio, field: physical }
-- { group: queue, n: 598, type: "Graphic novel", size: M, title: "Maus", creator: "Art Spiegelman", mode: Physical, field: experiences }
-- { group: queue, n: 599, type: "Book", size: L, title: "Lolita", creator: "Vladimir Nabokov", mode: Audio, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 600, type: "Book", size: L, title: "Transformer", creator: "Nick Lane", mode: Audio, field: life }
-- { group: queue, n: 601, type: "Book", size: L, title: "Other Minds", creator: "Peter Godfrey-Smith", mode: Audio, field: earth, added: "2026-12-27" }
-- { group: queue, n: 602, type: "Book", size: L, title: "Annals of the Former World", creator: "John McPhee", mode: Audio, field: earth }
-- { group: queue, n: 603, type: "Music", size: S, title: "Tango: Zero Hour", creator: "Astor Piazzolla (1986)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 604, type: "Book", size: L, title: "The Cyberiad", creator: "Stanisław Lem", mode: Audio, field: experiences }
-- { group: queue, n: 605, type: "Paper", size: M, title: "\"Microfluidics: Fluid Physics at the Nanoliter Scale\"", creator: "Todd M. Squires & Stephen R. Quake (Rev. Mod. Phys., 2005)", mode: Read, field: life, added: "2026-12-27" }
-- { group: queue, n: 606, type: "Book", size: L, title: "The Tangled Tree", creator: "David Quammen", mode: Audio, field: life }
-- { group: queue, n: 607, type: "Essay", size: S, title: "\"Beware the Man of One Study\"", creator: "Scott Alexander (Slate Star Codex, 2014)", mode: Read, field: think }
-- { group: queue, n: 608, type: "Book", size: XL, title: "The Rise and Fall of the Great Powers", creator: "Paul Kennedy", mode: Audio, field: power }
-- { group: queue, n: 609, type: "Book", size: L, title: "Time's Arrow, Time's Cycle", creator: "Stephen Jay Gould", mode: Audio, field: earth }
-- { group: queue, n: 610, type: "Music", size: S, title: "Symphony No. 9 in D Minor", creator: "Ludwig van Beethoven", mode: Listen, field: arts }
-- { group: queue, n: 611, type: "Film", size: M, title: "Das Boot (1981)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 612, type: "Music", size: S, title: "The Great Twenty-Eight", creator: "Chuck Berry (1982)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 613, type: "Essay", size: S, title: "\"You Are Not a Parrot\"", creator: "Elizabeth Weil (New York Magazine, 2023)", mode: Read, field: computing, original: ["On the Dangers of Stochastic Parrots, Emily M. Bender, Timnit Gebru et al. (FAccT, 2021)"], added: "2026-12-27" }
-- { group: queue, n: 614, type: "Book", size: L, title: "Who We Are and How We Got Here", creator: "David Reich", mode: Audio, field: life }
-- { group: queue, n: 615, type: "Book", size: L, title: "Life on a Young Planet", creator: "Andrew H. Knoll", mode: Audio, field: earth }
-- { group: queue, n: 616, type: "Artwork", size: S, title: "The Seagram Murals", creator: "Mark Rothko (1958-59)", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 617, type: "Book", size: M, title: "Heart of Darkness", creator: "Joseph Conrad", mode: Audio, field: experiences }
-- { group: queue, n: 618, type: "Book", size: L, title: "The Double Helix", creator: "James D. Watson", mode: Audio, field: science, original: ["Molecular Structure of Nucleic Acids, J.D. Watson & F.H.C. Crick (1953)"] }
-- { group: queue, n: 619, type: "Book", size: M, title: "Rosalind Franklin: The Dark Lady of DNA", creator: "Brenda Maddox", mode: Audio, field: science }
-- { group: queue, n: 620, type: "Book", size: M, title: "The Mahabharata", creator: "R.K. Narayan", mode: Audio, field: faith, added: "2026-12-27" }
-- { group: queue, n: 621, type: "Film", size: M, title: "King Lear (Royal Shakespeare Company, 2008)", creator: "William Shakespeare; Trevor Nunn, dir.", mode: Watch, field: experiences, original: ["King Lear, William Shakespeare"], added: "2026-12-27" }
-- { group: queue, n: 622, type: "Essay", size: S, title: "\"How to Do Great Work\"", creator: "Paul Graham (2023)", mode: Read, field: building }
-- { group: queue, n: 623, type: "Book", size: L, title: "The Immortal Life of Henrietta Lacks", creator: "Rebecca Skloot", mode: Audio, field: clinical }
-- { group: queue, n: 624, type: "Book", size: L, title: "Madame Bovary", creator: "Gustave Flaubert", mode: Audio, field: experiences }
-- { group: queue, n: 625, type: "Video", size: S, title: "Logical Positivism and Its Legacy", creator: "Bryan Magee & A.J. Ayer (BBC, 1978)", mode: Watch, field: ideas, original: ["Language, Truth and Logic, A.J. Ayer"], added: "2026-12-27" }
-- { group: queue, n: 626, type: "Book", size: L, title: "Delirious New York", creator: "Rem Koolhaas", mode: Physical, field: arts, added: "2026-12-27" }
-- { group: queue, n: 627, type: "TV", size: L, title: "Yes Minister", creator: "Antony Jay & Jonathan Lynn (BBC, 1980–1984)", mode: Watch, field: comedy, added: "2026-12-27" }
-- { group: queue, n: 628, type: "Book", size: XL, title: "The Second World War", creator: "Antony Beevor", mode: Audio, field: power }
-- { group: queue, n: 629, type: "Book", size: L, title: "The Demon Under the Microscope", creator: "Thomas Hager", mode: Audio, field: clinical }
-- { group: queue, n: 630, type: "Music", size: S, title: "In the Heart of the Moon", creator: "Ali Farka Touré & Toumani Diabaté (2005)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 631, type: "Film", size: M, title: "Pather Panchali (1955)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
-- { group: queue, n: 632, type: "Book", size: M, title: "How Adam Smith Can Change Your Life", creator: "Russ Roberts", mode: Audio, field: money, original: ["The Theory of Moral Sentiments, Adam Smith"], added: "2026-12-27" }
-- { group: queue, n: 633, type: "Book", size: XL, title: "And the Band Played On", creator: "Randy Shilts", mode: Audio, field: clinical, added: "2026-12-27" }
-- { group: queue, n: 634, type: "Book", size: L, title: "The Discovery of Insulin", creator: "Michael Bliss", mode: Audio, field: clinical }
-- { group: queue, n: 635, type: "TV", size: L, title: "Free to Choose", creator: "Milton Friedman (PBS, 1980)", mode: Watch, field: money, original: ["Capitalism and Freedom, Milton Friedman"], added: "2026-12-27" }
-- { group: queue, n: 636, type: "Book", size: L, title: "The Grid", creator: "Gretchen Bakke", mode: Audio, field: physical, added: "2026-12-27" }
-- { group: queue, n: 637, type: "Lectures", size: M, title: "The Real World of Technology", creator: "Ursula Franklin (CBC Massey Lectures, 1989)", mode: Listen, field: ideas }
-- { group: queue, n: 638, type: "Book", size: L, title: "Spillover", creator: "David Quammen", mode: Audio, field: clinical }
-- { group: queue, n: 639, type: "Book", size: L, title: "Children of Time", creator: "Adrian Tchaikovsky", mode: Audio, field: experiences }
-- { group: queue, n: 640, type: "Essay", size: S, title: "\"Default Alive or Default Dead?\"", creator: "Paul Graham (2015)", mode: Read, field: money }
-- { group: queue, n: 641, type: "Film", size: L, title: "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (1975)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
-- { group: queue, n: 642, type: "Book", size: L, title: "Keynes: The Return of the Master", creator: "Robert Skidelsky", mode: Audio, field: money }
-- { group: queue, n: 643, type: "Book", size: M, title: "Ward No. 6 and Other Stories", creator: "Anton Chekhov", mode: Audio, field: clinical }
-- { group: queue, n: 644, type: "Book", size: L, title: "Phantoms in the Brain", creator: "V.S. Ramachandran", mode: Audio, field: mind }
-- { group: queue, n: 645, type: "Book", size: M, title: "Roadside Picnic", creator: "Arkady & Boris Strugatsky", mode: Audio, field: experiences }
-- { group: queue, n: 646, type: "Book", size: S, title: "The Fire Next Time", creator: "James Baldwin", mode: Audio, field: society, added: "2026-12-27" }
-- { group: queue, n: 647, type: "Book", size: L, title: "In Search of Memory", creator: "Eric Kandel", mode: Audio, field: mind }
-- { group: queue, n: 648, type: "Book", size: M, title: "We've Got You Covered", creator: "Liran Einav & Amy Finkelstein", mode: Audio, field: healthsys, original: ["Oregon Health Insurance Experiment, Finkelstein et al. (QJE, 2012); Baicker et al. (NEJM, 2013)"], added: "2026-12-27" }
-- { group: queue, n: 649, type: "Book", size: XL, title: "Postwar", creator: "Tony Judt", mode: Audio, field: power }
-- { group: queue, n: 650, type: "Film", size: M, title: "Mirror (1975)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
-- { group: queue, n: 651, type: "Book", size: L, title: "We", creator: "Yevgeny Zamyatin", mode: Audio, field: experiences }
-- { group: queue, n: 652, type: "Book", size: L, title: "Being You", creator: "Anil Seth", mode: Audio, field: mind }
-- { group: queue, n: 653, type: "Paper", size: S, title: "\"Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations\"", creator: "Ziad Obermeyer et al. (Science, 2019)", mode: Read, field: healthsys }
-- { group: queue, n: 654, type: "Book", size: L, title: "Darkness at Noon", creator: "Arthur Koestler", mode: Audio, field: experiences }
-- { group: queue, n: 655, type: "Book", size: L, title: "The Blank Slate", creator: "Steven Pinker", mode: Audio, field: mind }
-- { group: queue, n: 656, type: "Music", size: M, title: "En concert à Paris", creator: "Nusrat Fateh Ali Khan (1985)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 657, type: "Book", size: L, title: "The Invention of Nature", creator: "Andrea Wulf", mode: Audio, field: earth, added: "2026-12-27" }
-- { group: queue, n: 658, type: "Podcast", size: S, title: "Placebo", creator: "Radiolab (2007)", mode: Audio, field: clinical, original: ["The Powerful Placebo, Henry K. Beecher (JAMA, 1955)"], added: "2026-12-27" }
-- { group: queue, n: 659, type: "Book", size: L, title: "The Plague", creator: "Albert Camus", mode: Audio, field: experiences }
-- { group: queue, n: 660, type: "Poem", size: S, title: "Archaic Torso of Apollo", creator: "Rainer Maria Rilke (1908)", mode: Read, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 661, type: "Essay", size: S, title: "\"Self-Reliance\"", creator: "Ralph Waldo Emerson (1841)", mode: Read, field: ideas }
-- { group: queue, n: 662, type: "Paper", size: S, title: "\"The Origins and the Future of Microfluidics\"", creator: "George M. Whitesides (Nature, 2006)", mode: Read, field: life, added: "2026-12-27" }
-- { group: queue, n: 663, type: "Book", size: L, title: "Expecting Better", creator: "Emily Oster", mode: Audio, field: clinical }
-- { group: queue, n: 664, type: "Film", size: M, title: "The Lives of Others (2006)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 665, type: "Music", size: M, title: "Symphony No. 3 in D minor", creator: "Gustav Mahler", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 666, type: "Book", size: XL, title: "The Gulag Archipelago (abridged)", creator: "Aleksandr Solzhenitsyn", mode: Audio, field: power }
-- { group: queue, n: 667, type: "Book", size: L, title: "How We Die", creator: "Sherwin B. Nuland", mode: Audio, field: clinical }
-- { group: queue, n: 668, type: "Music", size: S, title: "String Quartet No. 8", creator: "Dmitri Shostakovich", mode: Listen, field: arts }
-- { group: queue, n: 669, type: "Essay", size: S, title: "\"Death by 1,000 Clicks: Where Electronic Health Records Went Wrong\"", creator: "Fred Schulte & Erika Fry (KFF Health News & Fortune, 2019)", mode: Read, field: healthsys, added: "2026-12-27" }
-- { group: queue, n: 670, type: "Book", size: L, title: "The Logic of Collective Action", creator: "Mancur Olson", mode: Physical, field: money }
-- { group: queue, n: 671, type: "Book", size: L, title: "The Youngest Science", creator: "Lewis Thomas", mode: Audio, field: clinical }
-- { group: queue, n: 672, type: "Lectures", size: M, title: "The Future of Medicine", creator: "Atul Gawande (BBC Reith Lectures, 2014)", mode: Listen, field: healthsys }
-- { group: queue, n: 673, type: "Essay", size: S, title: "\"Why I Write\"", creator: "George Orwell (1946)", mode: Read, field: words }
-- { group: queue, n: 674, type: "Book", size: M, title: "Their Eyes Were Watching God", creator: "Zora Neale Hurston", mode: Audio, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 675, type: "Book", size: L, title: "Do No Harm", creator: "Henry Marsh", mode: Audio, field: clinical }
-- { group: queue, n: 676, type: "Video", size: S, title: "Great Art Explained", creator: "James Payne (series, about 15 minutes each)", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 677, type: "Artwork", size: S, title: "The Benin Bronzes", creator: "Edo brass casters (from the 1500s)", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 678, type: "Book", size: L, title: "The Crusades Through Arab Eyes", creator: "Amin Maalouf", mode: Audio, field: power }
-- { group: queue, n: 679, type: "Book", size: L, title: "When Breath Becomes Air", creator: "Paul Kalanithi", mode: Audio, field: clinical }
-- { group: queue, n: 680, type: "Book", size: XL, title: "Long Walk to Freedom", creator: "Nelson Mandela", mode: Audio, field: power, added: "2026-12-27" }
-- { group: queue, n: 681, type: "Book", size: L, title: "A Culture of Growth", creator: "Joel Mokyr", mode: Audio, field: money }
-- { group: queue, n: 682, type: "Book", size: XL, title: "Don Quixote", creator: "Miguel de Cervantes", mode: Audio, field: experiences }
-- { group: queue, n: 683, type: "Book", size: L, title: "Confessions", creator: "Augustine of Hippo", mode: Audio, field: faith, added: "2026-12-27" }
-- { group: queue, n: 684, type: "Book", size: L, title: "Lab Girl", creator: "Hope Jahren", mode: Audio, field: science }
-- { group: queue, n: 685, type: "Music", size: S, title: "Le Mystère des Voix Bulgares", creator: "Bulgarian State Radio & Television Female Vocal Choir (1975)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 686, type: "Book", size: L, title: "Slouching Towards Utopia", creator: "J. Bradford DeLong", mode: Audio, field: money }
-- { group: queue, n: 687, type: "Book", size: L, title: "Deep Survival", creator: "Laurence Gonzales", mode: Audio, field: explore, added: "2026-12-27" }
-- { group: queue, n: 688, type: "Book", size: L, title: "The Sixth Extinction", creator: "Elizabeth Kolbert", mode: Audio, field: earth }
-- { group: queue, n: 689, type: "Essay", size: S, title: "\"Civil Disobedience\"", creator: "Henry David Thoreau (1849)", mode: Read, field: society }
-- { group: queue, n: 690, type: "Book", size: L, title: "How Innovation Works", creator: "Matt Ridley", mode: Audio, field: building }
-- { group: queue, n: 691, type: "Paper", size: S, title: "\"Reflections on Trusting Trust\"", creator: "Ken Thompson (1984)", mode: Read, field: computing, added: "2026-12-27" }
-- { group: queue, n: 692, type: "Essay", size: S, title: "\"Columbia's Last Flight\"", creator: "William Langewiesche (The Atlantic, 2003)", mode: Read, field: safety, original: ["Columbia Accident Investigation Board Report, Vol. 1 (2003)"], added: "2026-12-27" }
-- { group: queue, n: 693, type: "Book", size: L, title: "A Sand County Almanac", creator: "Aldo Leopold", mode: Audio, field: earth }
-- { group: queue, n: 694, type: "Music", size: S, title: "Dark Side of the Moon", creator: "Pink Floyd (1973)", mode: Listen, field: arts }
-- { group: queue, n: 695, type: "Book", size: L, title: "Dealers of Lightning", creator: "Michael A. Hiltzik", mode: Audio, field: computing }
-- { group: queue, n: 696, type: "Book", size: L, title: "Silent Spring", creator: "Rachel Carson", mode: Audio, field: earth }
-- { group: queue, n: 697, type: "Book", size: L, title: "Behind the Beautiful Forevers", creator: "Katherine Boo", mode: Audio, field: society, added: "2026-12-27" }
-- { group: queue, n: 698, type: "Book", size: L, title: "The Quiet American", creator: "Graham Greene", mode: Audio, field: experiences }
-- { group: queue, n: 699, type: "Essay", size: S, title: "\"A Modest Proposal\"", creator: "Jonathan Swift (1729)", mode: Read, field: power }
-- { group: queue, n: 700, type: "Film", size: M, title: "Memories of Murder (2003)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 701, type: "Book", size: L, title: "Where Wizards Stay Up Late", creator: "Katie Hafner & Matthew Lyon", mode: Audio, field: computing }
-- { group: queue, n: 702, type: "Book", size: XL, title: "Anna Karenina", creator: "Leo Tolstoy", mode: Audio, field: experiences }
-- { group: queue, n: 703, type: "Documentary", size: M, title: "Downfall: The Case Against Boeing (2022)", creator: "", mode: Watch, field: safety }
-- { group: queue, n: 704, type: "Book", size: L, title: "Chip War", creator: "Chris Miller", mode: Audio, field: computing }
-- { group: queue, n: 705, type: "Book", size: L, title: "Cadillac Desert", creator: "Marc Reisner", mode: Audio, field: earth }
-- { group: queue, n: 706, type: "Book", size: L, title: "The Control of Nature", creator: "John McPhee", mode: Audio, field: earth }
-- { group: queue, n: 707, type: "Book", size: L, title: "His Master's Voice", creator: "Stanisław Lem", mode: Audio, field: experiences }
-- { group: queue, n: 708, type: "Letters", size: S, title: "Perfectly Reasonable Deviations from the Beaten Track", creator: "Richard P. Feynman", mode: Audio, field: science }
-- { group: queue, n: 709, type: "Essay", size: S, title: "\"The Strategy That Will Fix Health Care\"", creator: "Michael E. Porter & Thomas H. Lee (Harvard Business Review, 2013)", mode: Read, field: healthsys, original: ["Redefining Health Care, Michael E. Porter & Elizabeth Olmsted Teisberg"], added: "2026-12-27" }
-- { group: queue, n: 710, type: "Book", size: L, title: "Entangled Life", creator: "Merlin Sheldrake", mode: Audio, field: earth }
-- { group: queue, n: 711, type: "Music", size: S, title: "Music from the Morning of the World", creator: "Balinese musicians, recorded by David Lewiston (1967)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 712, type: "Letters", size: S, title: "Letters to a Young Poet", creator: "Rainer Maria Rilke", mode: Audio, field: words }
-- { group: queue, n: 713, type: "Book", size: L, title: "Dark Remedy", creator: "Trent Stephens & Rock Brynner", mode: Audio, field: clinical }
-- { group: queue, n: 714, type: "Documentary", size: M, title: "Jiro Dreams of Sushi (2011)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 715, type: "Book", size: M, title: "Stoner", creator: "John Williams", mode: Audio, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 716, type: "Book", size: XL, title: "The Dawn of Everything", creator: "David Graeber & David Wengrow", mode: Audio, field: power }
-- { group: queue, n: 717, type: "Book", size: M, title: "The Friends of Eddie Coyle", creator: "George V. Higgins", mode: Audio, field: experiences }
-- { group: queue, n: 718, type: "Book", size: L, title: "If This Is a Man (Survival in Auschwitz)", creator: "Primo Levi", mode: Audio, field: experiences }
-- { group: queue, n: 719, type: "Book", size: L, title: "A History of God", creator: "Karen Armstrong", mode: Audio, field: faith, added: "2026-12-27" }
-- { group: queue, n: 720, type: "Book", size: L, title: "Manias, Panics, and Crashes", creator: "Charles P. Kindleberger", mode: Physical, field: money }
-- { group: queue, n: 721, type: "Book", size: L, title: "Exhalation", creator: "Ted Chiang", mode: Audio, field: experiences }
-- { group: queue, n: 722, type: "Book", size: L, title: "How Music Works", creator: "David Byrne", mode: Audio, field: arts }
-- { group: queue, n: 723, type: "Book", size: L, title: "Lords of Finance", creator: "Liaquat Ahamed", mode: Audio, field: money }
-- { group: queue, n: 724, type: "Music", size: S, title: "Call of the Valley", creator: "Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia (1968)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 725, type: "Book", size: L, title: "The Rest Is Noise", creator: "Alex Ross", mode: Audio, field: arts }
-- { group: queue, n: 726, type: "Book", size: L, title: "Globalizing Capital", creator: "Barry Eichengreen", mode: Audio, field: money }
-- { group: queue, n: 727, type: "Book", size: XL, title: "Moby-Dick", creator: "Herman Melville", mode: Audio, field: experiences }
-- { group: queue, n: 728, type: "Letter", size: S, title: "Letter to the Grand Duchess Christina", creator: "Galileo Galilei (1615)", mode: Read, field: science }
-- { group: queue, n: 729, type: "Book", size: L, title: "Invisible Women", creator: "Caroline Criado Perez", mode: Audio, field: society, added: "2026-12-27" }
-- { group: queue, n: 730, type: "Make", size: M, title: "No-knead bread", creator: "Jim Lahey", mode: Physical, field: body, added: "2026-12-27" }
-- { group: queue, n: 731, type: "Poem", size: S, title: "The End and the Beginning", creator: "Wisława Szymborska (1993)", mode: Read, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 732, type: "Book", size: L, title: "The Periodic Table", creator: "Primo Levi", mode: Audio, field: experiences }
-- { group: queue, n: 733, type: "Book", size: L, title: "This Time Is Different", creator: "Carmen M. Reinhart & Kenneth S. Rogoff", mode: Physical, field: money }
-- { group: queue, n: 734, type: "Book", size: M, title: "Proofs and Refutations", creator: "Imre Lakatos", mode: Physical, field: math, added: "2026-12-27" }
-- { group: queue, n: 735, type: "Essay", size: S, title: "\"Meet the 28-Year-Old Grad Student Who Just Shook the Global Austerity Movement\"", creator: "Kevin Roose (New York Magazine, 2013)", mode: Read, field: money, original: ["Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff, Herndon, Ash & Pollin (2013)"], added: "2026-12-27" }
-- { group: queue, n: 736, type: "Book", size: XL, title: "The Magic Mountain", creator: "Thomas Mann", mode: Audio, field: experiences }
-- { group: queue, n: 737, type: "Letter", size: S, title: "Einstein–Szilárd letter to Franklin D. Roosevelt (1939)", creator: "", mode: Read, field: science }
-- { group: queue, n: 738, type: "Story", size: S, title: "\"The Ones Who Walk Away from Omelas\"", creator: "Ursula K. Le Guin (1973)", mode: Read, field: experiences }
-- { group: queue, n: 739, type: "Book", size: M, title: "The Doctors' Plague", creator: "Sherwin B. Nuland", mode: Audio, field: clinical, original: ["The Etiology, Concept, and Prophylaxis of Childbed Fever, Ignaz Semmelweis (1861)"], added: "2026-12-27" }
-- { group: queue, n: 740, type: "Music", size: S, title: "A Feather on the Breath of God", creator: "Hildegard of Bingen; Gothic Voices (1982)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 741, type: "Book", size: L, title: "Barbarians at the Gate", creator: "Bryan Burrough & John Helyar", mode: Audio, field: money }
-- { group: queue, n: 742, type: "Building", size: S, title: "The Garden at Ryōan-ji", creator: "Kyoto (about 1500)", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 743, type: "Book", size: XL, title: "The Making of the Atomic Bomb", creator: "Richard Rhodes", mode: Audio, field: science }
-- { group: queue, n: 744, type: "Book", size: L, title: "The Smartest Guys in the Room", creator: "Bethany McLean & Peter Elkind", mode: Audio, field: money }
-- { group: queue, n: 745, type: "Film", size: M, title: "Paths of Glory (1957)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 746, type: "Book", size: L, title: "Muqaddimah (abridged)", creator: "Ibn Khaldun", mode: Audio, field: power }
-- { group: queue, n: 747, type: "Book", size: L, title: "Shop Class as Soulcraft", creator: "Matthew B. Crawford", mode: Audio, field: building, added: "2026-12-27" }
-- { group: queue, n: 748, type: "Lectures", size: M, title: "The Unanswered Question", creator: "Leonard Bernstein (Harvard Norton Lectures, 1973)", mode: Watch, field: arts }
-- { group: queue, n: 749, type: "Book", size: L, title: "The Republic", creator: "Plato", mode: Audio, field: power }
-- { group: queue, n: 750, type: "Letters", size: S, title: "Kennedy–Khrushchev letters, October 1962", creator: "", mode: Read, field: power }
-- { group: queue, n: 751, type: "Podcast", size: S, title: "Popper", creator: "In Our Time, BBC Radio 4 (2007)", mode: Audio, field: power, original: ["The Open Society and Its Enemies, Karl Popper"], added: "2026-12-27" }
-- { group: queue, n: 752, type: "Book", size: L, title: "The Divine Comedy", creator: "Dante Alighieri", mode: Audio, field: experiences }
-- { group: queue, n: 753, type: "Letter", size: S, title: "\"Letter from Birmingham Jail\"", creator: "Martin Luther King Jr. (1963)", mode: Read, field: society }
-- { group: queue, n: 754, type: "Book", size: L, title: "Frankenstein", creator: "Mary Shelley", mode: Audio, field: experiences }
-- { group: queue, n: 755, type: "Music", size: S, title: "Requiem in D Minor", creator: "Wolfgang Amadeus Mozart", mode: Listen, field: arts }
-- { group: queue, n: 756, type: "Book", size: M, title: "The Machinery of Life", creator: "David S. Goodsell", mode: Physical, field: life, added: "2026-12-27" }
-- { group: queue, n: 757, type: "Book", size: L, title: "The Best and the Brightest", creator: "David Halberstam", mode: Audio, field: power }
-- { group: queue, n: 758, type: "Book", size: L, title: "Dereliction of Duty", creator: "H.R. McMaster", mode: Audio, field: power }
-- { group: queue, n: 759, type: "Book", size: L, title: "The Afghanistan Papers", creator: "Craig Whitlock", mode: Audio, field: power }
-- { group: queue, n: 760, type: "Book", size: XL, title: "Life and Fate", creator: "Vasily Grossman", mode: Audio, field: experiences }
-- { group: queue, n: 761, type: "Book", size: L, title: "The March of Folly", creator: "Barbara W. Tuchman", mode: Audio, field: power }
-- { group: queue, n: 762, type: "Speech", size: S, title: "Farewell Address", creator: "George Washington (1796)", mode: Read, field: power }
-- { group: queue, n: 763, type: "Book", size: L, title: "Crime and Punishment", creator: "Fyodor Dostoevsky", mode: Audio, field: experiences }
-- { group: queue, n: 764, type: "Book", size: L, title: "On War (abridged)", creator: "Carl von Clausewitz", mode: Audio, field: power }
-- { group: queue, n: 765, type: "Book", size: L, title: "The Face of Battle", creator: "John Keegan", mode: Audio, field: power }
-- { group: queue, n: 766, type: "Music", size: S, title: "Prélude à l'après-midi d'un faune", creator: "Claude Debussy (1894)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 767, type: "Book", size: XL, title: "The Brothers Karamazov", creator: "Fyodor Dostoevsky", mode: Audio, field: experiences }
-- { group: queue, n: 768, type: "Book", size: L, title: "Mountains Beyond Mountains", creator: "Tracy Kidder", mode: Audio, field: clinical, added: "2026-12-27" }
-- { group: queue, n: 769, type: "Film", size: M, title: "There Will Be Blood (2007)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 770, type: "Clip", size: S, title: "Powers of Ten", creator: "Charles & Ray Eames (1977)", mode: Watch, field: physical, added: "2026-12-27" }
-- { group: queue, n: 771, type: "Book", size: L, title: "A Distant Mirror", creator: "Barbara W. Tuchman", mode: Audio, field: power }
-- { group: queue, n: 772, type: "Music", size: S, title: "Quartet for the End of Time", creator: "Olivier Messiaen", mode: Listen, field: arts }
-- { group: queue, n: 773, type: "Talk", size: S, title: "\"Flow, the Secret to Happiness\"", creator: "Mihaly Csikszentmihalyi (TED, 2004)", mode: Watch, field: mind, original: ["Flow, Mihaly Csikszentmihalyi"], added: "2026-12-27" }
-- { group: queue, n: 774, type: "Speech", size: S, title: "Farewell Address", creator: "Dwight D. Eisenhower (1961)", mode: Read, field: power }
-- { group: queue, n: 775, type: "Book", size: M, title: "Amusing Ourselves to Death", creator: "Neil Postman", mode: Audio, field: society, added: "2026-12-27" }
-- { group: queue, n: 776, type: "Book", size: L, title: "Brave New World", creator: "Aldous Huxley", mode: Audio, field: experiences }
-- { group: queue, n: 777, type: "Book", size: L, title: "The Richest Man Who Ever Lived", creator: "Greg Steinmetz", mode: Audio, field: money }
-- { group: queue, n: 778, type: "Filing", size: S, title: "Declaration of John J. Ray III in Support of Chapter 11 Petitions", creator: "FTX (Nov 2022)", mode: Read, field: money }
-- { group: queue, n: 779, type: "Book", size: L, title: "SPQR", creator: "Mary Beard", mode: Audio, field: power }
-- { group: queue, n: 780, type: "Book", size: L, title: "All Quiet on the Western Front", creator: "Erich Maria Remarque", mode: Audio, field: experiences }
-- { group: queue, n: 781, type: "Book", size: L, title: "Rubicon", creator: "Tom Holland", mode: Audio, field: power }
-- { group: queue, n: 782, type: "Blog post", size: S, title: "\"[98] Evidence of Fraud in an Influential Field Experiment About Dishonesty\"", creator: "Data Colada (2021)", mode: Read, field: evidence }
-- { group: queue, n: 783, type: "Book", size: L, title: "The Coming of the Third Reich", creator: "Richard J. Evans", mode: Audio, field: power }
-- { group: queue, n: 784, type: "Book", size: L, title: "Bloodlands", creator: "Timothy Snyder", mode: Audio, field: power }
-- { group: queue, n: 785, type: "Letter", size: S, title: "1997 Letter to Shareholders", creator: "Jeff Bezos, Amazon", mode: Read, field: building }
-- { group: queue, n: 786, type: "Essay", size: S, title: "\"Everything Is Crumbling\"", creator: "Daniel Engber (Slate, 2016)", mode: Read, field: evidence, original: ["A Multilab Preregistered Replication of the Ego-Depletion Effect, Martin S. Hagger et al. (2016)"], added: "2026-12-27" }
-- { group: queue, n: 787, type: "Film", size: M, title: "Chinatown (1974)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 788, type: "Game", size: M, title: "Return of the Obra Dinn", creator: "Lucas Pope (2018)", mode: Play, field: film, added: "2026-12-27" }
-- { group: queue, n: 789, type: "Book", size: L, title: "Red Famine", creator: "Anne Applebaum", mode: Audio, field: power }
-- { group: queue, n: 790, type: "Book", size: L, title: "Mao's Great Famine", creator: "Frank Dikötter", mode: Audio, field: power }
-- { group: queue, n: 791, type: "Essay", size: S, title: "\"Democracy as a Universal Value\"", creator: "Amartya Sen (Journal of Democracy, 1999)", mode: Read, field: money, original: ["Poverty and Famines, Amartya Sen"], added: "2026-12-27" }
-- { group: queue, n: 792, type: "Music", size: M, title: "Winterreise", creator: "Franz Schubert (1828)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 793, type: "Film", size: M, title: "2001: A Space Odyssey (1968)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 794, type: "Book", size: L, title: "Blood Meridian", creator: "Cormac McCarthy", mode: Audio, field: experiences }
-- { group: queue, n: 795, type: "Book", size: L, title: "The Ghost of the Executed Engineer", creator: "Loren R. Graham", mode: Audio, field: power }
-- { group: queue, n: 796, type: "Paper", size: S, title: "\"Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition\"", creator: "Sneha Kannan et al. (JAMA, 2023)", mode: Read, field: healthsys, added: "2026-12-27" }
-- { group: queue, n: 797, type: "Book", size: L, title: "Plutopia", creator: "Kate Brown", mode: Audio, field: power }
-- { group: queue, n: 798, type: "Music", size: S, title: "OK Computer", creator: "Radiohead (1997)", mode: Listen, field: arts }
-- { group: queue, n: 799, type: "Book", size: S, title: "The Narrow Road to the Deep North", creator: "Matsuo Bashō (1694)", mode: Read, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 800, type: "Book", size: L, title: "1491", creator: "Charles C. Mann", mode: Audio, field: power }
-- { group: queue, n: 801, type: "Book", size: L, title: "Guns, Germs, and Steel", creator: "Jared Diamond", mode: Audio, field: power }
-- { group: queue, n: 802, type: "Book", size: L, title: "The Grapes of Wrath", creator: "John Steinbeck", mode: Audio, field: experiences }
-- { group: queue, n: 803, type: "Building", size: S, title: "The Pantheon", creator: "Rome (about 126)", mode: Watch, field: arts, added: "2026-12-27" }
-- { group: queue, n: 804, type: "Book", size: L, title: "The Warmth of Other Suns", creator: "Isabel Wilkerson", mode: Audio, field: society }
-- { group: queue, n: 805, type: "Book", size: L, title: "AI Snake Oil", creator: "Arvind Narayanan & Sayash Kapoor", mode: Audio, field: computing, added: "2026-12-27" }
-- { group: queue, n: 806, type: "Book", size: L, title: "The Wager", creator: "David Grann", mode: Audio, field: explore }
-- { group: queue, n: 807, type: "Book", size: L, title: "The Name of the Rose", creator: "Umberto Eco", mode: Audio, field: experiences }
-- { group: queue, n: 808, type: "Essay", size: S, title: "\"There's Plenty of Room at the Bottom\"", creator: "Richard P. Feynman (1959)", mode: Read, field: science }
-- { group: queue, n: 809, type: "Book", size: L, title: "The Looming Tower", creator: "Lawrence Wright", mode: Audio, field: power }
-- { group: queue, n: 810, type: "Documentary", size: M, title: "Challenger: The Final Flight (2020)", creator: "", mode: Watch, field: safety }
-- { group: queue, n: 811, type: "Book", size: L, title: "Ghost Wars", creator: "Steve Coll", mode: Audio, field: power }
-- { group: queue, n: 812, type: "Paper", size: S, title: "\"Failing the Public Health — Rofecoxib, Merck, and the FDA\"", creator: "Eric J. Topol (NEJM, 2004)", mode: Read, field: clinical }
-- { group: queue, n: 813, type: "Book", size: L, title: "Black Hawk Down", creator: "Mark Bowden", mode: Audio, field: power }
-- { group: queue, n: 814, type: "Book", size: L, title: "Collapse", creator: "Jared Diamond", mode: Audio, field: power }
-- { group: queue, n: 815, type: "Game", size: XL, title: "Kerbal Space Program", creator: "", mode: Play, field: computing }
-- { group: queue, n: 816, type: "Book", size: L, title: "The Cuckoo's Egg", creator: "Clifford Stoll", mode: Audio, field: computing }
-- { group: queue, n: 817, type: "Book", size: L, title: "Sandworm", creator: "Andy Greenberg", mode: Audio, field: computing }
-- { group: queue, n: 818, type: "Book", size: L, title: "The Dispossessed", creator: "Ursula K. Le Guin", mode: Audio, field: experiences }
-- { group: queue, n: 819, type: "Book", size: L, title: "Personal Memoirs of U.S. Grant", creator: "Ulysses S. Grant", mode: Audio, field: power }
-- { group: queue, n: 820, type: "Music", size: M, title: "St Matthew Passion", creator: "Johann Sebastian Bach (1727)", mode: Listen, field: arts, added: "2026-12-27" }
-- { group: queue, n: 821, type: "Report", size: S, title: "The Belmont Report", creator: "National Commission for the Protection of Human Subjects (1979)", mode: Read, field: clinical }
-- { group: queue, n: 822, type: "Report", size: S, title: "From Safety-I to Safety-II: A White Paper", creator: "Erik Hollnagel, Robert Wears & Jeffrey Braithwaite (2015)", mode: Read, field: safety, original: ["Safety-I and Safety-II, Erik Hollnagel"], added: "2026-12-27" }
-- { group: queue, n: 823, type: "Documentary", size: XL, title: "Shoah (1985)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 824, type: "Essay", size: M, title: "\"The AI Revolution: The Road to Superintelligence\"", creator: "Tim Urban (Wait But Why, 2015)", mode: Read, field: computing, original: ["Superintelligence, Nick Bostrom"], added: "2026-12-27" }
-- { group: queue, n: 825, type: "Graphic novel", size: M, title: "Persepolis", creator: "Marjane Satrapi", mode: Physical, field: experiences, added: "2026-12-27" }
-- { group: queue, n: 826, type: "Book", size: L, title: "Debt: The First 5,000 Years", creator: "David Graeber", mode: Audio, field: money }
-- { group: queue, n: 827, type: "Book", size: L, title: "Born a Crime", creator: "Trevor Noah", mode: Audio, field: comedy, added: "2026-12-27" }
-- { group: queue, n: 828, type: "Book", size: L, title: "Trade Wars Are Class Wars", creator: "Matthew C. Klein & Michael Pettis", mode: Audio, field: money }
-- { group: queue, n: 829, type: "Book", size: L, title: "The Gallic War", creator: "Julius Caesar", mode: Audio, field: power }
-- { group: queue, n: 830, type: "Book", size: L, title: "The Dark Forest", creator: "Cixin Liu", mode: Audio, field: experiences }
-- { group: queue, n: 831, type: "Book", size: L, title: "Blindsight", creator: "Peter Watts", mode: Audio, field: experiences }
-- { group: queue, n: 832, type: "Video", size: S, title: "Principles for Dealing with the Changing World Order", creator: "Ray Dalio (2022)", mode: Watch, field: money, original: ["The Changing World Order, Ray Dalio"], added: "2026-12-27" }
-- { group: queue, n: 833, type: "Book", size: L, title: "No Highway", creator: "Nevil Shute", mode: Audio, field: safety }
-- { group: queue, n: 834, type: "Book", size: L, title: "The Hound of the Baskervilles", creator: "Arthur Conan Doyle", mode: Audio, field: experiences }
-- { group: queue, n: 835, type: "Book", size: XL, title: "The Count of Monte Cristo", creator: "Alexandre Dumas", mode: Audio, field: experiences }
-- { group: queue, n: 836, type: "Book", size: XL, title: "Cryptonomicon", creator: "Neal Stephenson", mode: Audio, field: computing }
-- { group: queue, n: 837, type: "Book", size: L, title: "Project Hail Mary", creator: "Andy Weir", mode: Audio, field: experiences }
-- { group: queue, n: 838, type: "Book", size: L, title: "And Then There Were None", creator: "Agatha Christie", mode: Audio, field: experiences }
-- { group: queue, n: 839, type: "Film", size: M, title: "Heat (1995)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 840, type: "Book", size: L, title: "Cod", creator: "Mark Kurlansky", mode: Audio, field: money }
-- { group: queue, n: 841, type: "Book", size: L, title: "Dune Messiah", creator: "Frank Herbert", mode: Audio, field: experiences }
-- { group: queue, n: 842, type: "Film", size: M, title: "Master and Commander: The Far Side of the World (2003)", creator: "", mode: Watch, field: film }
-- { group: queue, n: 843, type: "Book", size: L, title: "Venice: A Maritime Republic", creator: "Frederic C. Lane", mode: Audio, field: money }
-- { group: queue, n: 844, type: "Book", size: XL, title: "Anathem", creator: "Neal Stephenson", mode: Audio, field: experiences }
-- { group: queue, n: 845, type: "Book", size: L, title: "South Pole", creator: "Roald Amundsen", mode: Audio, field: explore }
-- { group: queue, n: 846, type: "Book", size: L, title: "The Day of the Jackal", creator: "Frederick Forsyth", mode: Audio, field: experiences }
-- { group: queue, n: 847, type: "Book", size: L, title: "Hyperion", creator: "Dan Simmons", mode: Audio, field: experiences }
-- { group: queue, n: 848, type: "Book", size: L, title: "What If?", creator: "Randall Munroe", mode: Audio, field: physical }
-- { group: queue, n: 849, type: "Book", size: M, title: "The Big Clock", creator: "Kenneth Fearing", mode: Audio, field: experiences }
-- { group: queue, n: 850, type: "Book", size: L, title: "Death's End", creator: "Cixin Liu", mode: Audio, field: experiences }
-- { group: queue, n: 851, type: "Book", size: L, title: "The Sovereign Individual", creator: "James Dale Davidson & William Rees-Mogg", mode: Audio, field: money }
-- { group: queue, n: 852, type: "Book", size: L, title: "Billion Dollar Whale", creator: "Tom Wright & Bradley Hope", mode: Audio, field: money }
-- { group: queue, n: 853, type: "Book", size: L, title: "How to Plan a Crusade", creator: "Christopher Tyerman", mode: Audio, field: power }
-- { group: queue, n: 854, type: "Book", size: L, title: "John Hawkwood", creator: "William Caferro", mode: Audio, field: power }
-- { group: queue, n: 855, type: "Book", size: L, title: "The Book of Deeds of Arms and of Chivalry", creator: "Christine de Pizan", mode: Physical, field: power }
-- { group: queue, n: 856, type: "Book", size: L, title: "The Medieval Super-Companies", creator: "Edwin S. Hunt", mode: Physical, field: money }
-- { group: queue, n: 857, type: "Book", size: L, title: "The Rise and Decline of the Medici Bank", creator: "Raymond de Roover", mode: Physical, field: money }
-- { group: queue, n: 858, type: "Book", size: L, title: "Malice", creator: "Keigo Higashino", mode: Audio, field: experiences }
+- { group: queue, n: 510, type: "Book", size: L, title: "The Billion-Dollar Molecule", creator: "Barry Werth", mode: Audio, field: clinical }
+- { group: queue, n: 511, type: "Documentary", size: M, title: "Join or Die (2023)", creator: "", mode: Watch, field: society, original: ["Bowling Alone, Robert D. Putnam"], added: "2026-12-27" }
+- { group: queue, n: 512, type: "Book", size: L, title: "The Odyssey", creator: "Homer, Emily Wilson trans.", mode: Audio, field: experiences }
+- { group: queue, n: 513, type: "Book", size: XL, title: "In Search of Lost Time", creator: "Marcel Proust", mode: Audio, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 514, type: "Lecture", size: S, title: "\"The Two Cultures\"", creator: "C.P. Snow (1959)", mode: Read, field: science }
+- { group: queue, n: 515, type: "Paper", size: S, title: "\"The Matthew Effect in Science\"", creator: "Robert K. Merton (Science, 1968)", mode: Read, field: science }
+- { group: queue, n: 516, type: "Book", size: XL, title: "War and Peace", creator: "Leo Tolstoy", mode: Audio, field: experiences }
+- { group: queue, n: 517, type: "Make", size: S, title: "The French omelette", creator: "Jacques Pépin", mode: Physical, field: body, added: "2026-12-27" }
+- { group: queue, n: 518, type: "Music", size: S, title: "Illmatic", creator: "Nas (1994)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 519, type: "Poem", size: S, title: "The Love Song of J. Alfred Prufrock", creator: "T.S. Eliot (1915)", mode: Read, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 520, type: "Book", size: M, title: "What to Listen for in Music", creator: "Aaron Copland (1939)", mode: Audio, field: arts, added: "2026-12-27" }
+- { group: queue, n: 521, type: "Film", size: M, title: "Tinker Tailor Soldier Spy (2011)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 522, type: "Comedy", size: M, title: "Kid Gorgeous at Radio City", creator: "John Mulaney (2018)", mode: Watch, field: comedy, added: "2026-12-27" }
+- { group: queue, n: 523, type: "Book", size: L, title: "Infinite Powers", creator: "Steven Strogatz", mode: Audio, field: math, added: "2026-12-27" }
+- { group: queue, n: 524, type: "Book", size: L, title: "Zero to One", creator: "Peter Thiel & Blake Masters", mode: Audio, field: building }
+- { group: queue, n: 525, type: "Book", size: L, title: "The Great American Drug Deal", creator: "Peter Kolchinsky", mode: Audio, field: healthsys, added: "2026-12-27" }
+- { group: queue, n: 526, type: "Music", size: S, title: "String Quartet No. 14 in C-sharp minor, Op. 131", creator: "Ludwig van Beethoven", mode: Listen, field: arts }
+- { group: queue, n: 527, type: "Book", size: L, title: "The Antidote", creator: "Barry Werth", mode: Audio, field: clinical }
+- { group: queue, n: 528, type: "Film", size: M, title: "Macbeth (Royal Shakespeare Company, 1979)", creator: "William Shakespeare; Trevor Nunn, dir.", mode: Watch, field: experiences, original: ["Macbeth, William Shakespeare"], added: "2026-12-27" }
+- { group: queue, n: 529, type: "Book", size: M, title: "The War of the Worlds", creator: "H.G. Wells", mode: Audio, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 530, type: "Music", size: M, title: "Cello Suites", creator: "Johann Sebastian Bach, played by Pablo Casals (1936–1939)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 531, type: "Book", size: L, title: "The Innovator's Prescription", creator: "Christensen, Grossman & Hwang", mode: Audio, field: building }
+- { group: queue, n: 532, type: "Paper", size: S, title: "\"Peer Review: A Flawed Process at the Heart of Science and Journals\"", creator: "Richard Smith (J R Soc Med, 2006)", mode: Read, field: evidence, original: ["What Errors Do Peer Reviewers Detect…?, Sara Schroter et al. (J R Soc Med, 2008)"] }
+- { group: queue, n: 533, type: "Graphic novel", size: M, title: "Logicomix", creator: "Apostolos Doxiadis & Christos Papadimitriou", mode: Physical, field: math }
+- { group: queue, n: 534, type: "Book", size: L, title: "The Hard Thing About Hard Things", creator: "Ben Horowitz", mode: Audio, field: building }
+- { group: queue, n: 535, type: "Book", size: M, title: "The Problems of Philosophy", creator: "Bertrand Russell", mode: Audio, field: ideas }
+- { group: queue, n: 536, type: "Clip", size: S, title: "Feynman's O-ring ice-water demonstration", creator: "Rogers Commission hearing (Feb 1986)", mode: Watch, field: safety }
+- { group: queue, n: 537, type: "Book", size: S, title: "The Dhammapada", creator: "Eknath Easwaran, trans.", mode: Audio, field: faith, added: "2026-12-27" }
+- { group: queue, n: 538, type: "Essay", size: S, title: "\"Normalization of deviance\"", creator: "Dan Luu (danluu.com)", mode: Read, field: safety, original: ["The Challenger Launch Decision, Diane Vaughan"] }
+- { group: queue, n: 539, type: "Book", size: M, title: "Longitude", creator: "Dava Sobel", mode: Audio, field: explore, added: "2026-12-27" }
+- { group: queue, n: 540, type: "Film", size: M, title: "Persona (1966)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
+- { group: queue, n: 541, type: "Documentary", size: M, title: "Keeping Score: Shostakovich Symphony No. 5", creator: "Michael Tilson Thomas & the San Francisco Symphony", mode: Watch, field: arts, original: ["Symphony No. 5, Dmitri Shostakovich"], added: "2026-12-27" }
+- { group: queue, n: 542, type: "Music", size: S, title: "Symphony No. 5", creator: "Dmitri Shostakovich", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 543, type: "Book", size: L, title: "Nudge", creator: "Richard H. Thaler & Cass R. Sunstein", mode: Audio, field: mind }
+- { group: queue, n: 544, type: "Paper", size: S, title: "\"No Evidence for Nudging After Adjusting for Publication Bias\"", creator: "Maximilian Maier et al. (PNAS, 2022)", mode: Read, field: mind }
+- { group: queue, n: 545, type: "Book", size: L, title: "The True Believer", creator: "Eric Hoffer", mode: Audio, field: mind }
+- { group: queue, n: 546, type: "Book", size: L, title: "The Trial", creator: "Franz Kafka", mode: Audio, field: experiences }
+- { group: queue, n: 547, type: "Book", size: L, title: "The Master and Margarita", creator: "Mikhail Bulgakov", mode: Audio, field: experiences }
+- { group: queue, n: 548, type: "Music", size: S, title: "The Miseducation of Lauryn Hill", creator: "Lauryn Hill (1998)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 549, type: "Book", size: L, title: "So Good They Can't Ignore You", creator: "Cal Newport", mode: Audio, field: words }
+- { group: queue, n: 550, type: "Book", size: L, title: "An Immense World", creator: "Ed Yong", mode: Audio, field: earth, added: "2026-12-27" }
+- { group: queue, n: 551, type: "Video", size: S, title: "Smarthistory: Picasso's Les Demoiselles d'Avignon", creator: "Beth Harris & Steven Zucker", mode: Watch, field: arts, original: ["Les Demoiselles d'Avignon (1907), Pablo Picasso"], added: "2026-12-27" }
+- { group: queue, n: 552, type: "Artwork", size: S, title: "Les Demoiselles d'Avignon (1907)", creator: "Pablo Picasso", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 553, type: "Artwork", size: S, title: "Mont Sainte-Victoire", creator: "Paul Cézanne (1902-06)", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 554, type: "Film", size: M, title: "The Battle of Algiers (1966)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 555, type: "Book", size: L, title: "The Alignment Problem", creator: "Brian Christian", mode: Audio, field: computing }
+- { group: queue, n: 556, type: "Music", size: S, title: "The Köln Concert", creator: "Keith Jarrett (1975)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 557, type: "Book", size: L, title: "The House of God", creator: "Samuel Shem", mode: Audio, field: clinical }
+- { group: queue, n: 558, type: "Paper", size: S, title: "\"A Shear Gradient–Dependent Platelet Aggregation Mechanism Drives Thrombus Formation\"", creator: "Warwick S. Nesbitt et al. (Nature Medicine, 2009)", mode: Read, field: life, added: "2026-12-27" }
+- { group: queue, n: 559, type: "Lectures", size: M, title: "\"Learning to Learn\"", creator: "Richard Hamming, Naval Postgraduate School (1995)", mode: Watch, field: words, original: ["The Art of Doing Science and Engineering, Richard W. Hamming"] }
+- { group: queue, n: 560, type: "Music", size: S, title: "Music for Airports", creator: "Brian Eno", mode: Listen, field: arts }
+- { group: queue, n: 561, type: "Book", size: L, title: "Our Man in Havana", creator: "Graham Greene", mode: Audio, field: experiences }
+- { group: queue, n: 562, type: "TV", size: L, title: "The Shock of the New (1980)", creator: "Robert Hughes, BBC", mode: Watch, field: arts, original: ["The Shock of the New, Robert Hughes", "Towards a New Architecture, Le Corbusier"], added: "2026-12-27" }
+- { group: queue, n: 563, type: "Book", size: XL, title: "Gödel, Escher, Bach", creator: "Douglas R. Hofstadter", mode: Physical, field: math }
+- { group: queue, n: 564, type: "Book", size: M, title: "How to Read a Paper", creator: "Trisha Greenhalgh", mode: Physical, field: evidence, added: "2026-12-27" }
+- { group: queue, n: 565, type: "Book", size: L, title: "The Man Who Knew Infinity", creator: "Robert Kanigel", mode: Audio, field: math }
+- { group: queue, n: 566, type: "Book", size: L, title: "Creativity, Inc.", creator: "Ed Catmull & Amy Wallace", mode: Audio, field: building, added: "2026-12-27" }
+- { group: queue, n: 567, type: "Documentary", size: M, title: "Capital in the Twenty-First Century (2019)", creator: "", mode: Watch, field: money, original: ["Capital in the Twenty-First Century, Thomas Piketty"], added: "2026-12-27" }
+- { group: queue, n: 568, type: "Book", size: L, title: "Chaos: Making a New Science", creator: "James Gleick", mode: Audio, field: physical }
+- { group: queue, n: 569, type: "Book", size: XL, title: "The Silk Roads", creator: "Peter Frankopan", mode: Audio, field: power, added: "2026-12-27" }
+- { group: queue, n: 570, type: "Book", size: L, title: "The Wealth of Nations (abridged)", creator: "Adam Smith", mode: Audio, field: money }
+- { group: queue, n: 571, type: "Book", size: L, title: "The Fabric of the Cosmos", creator: "Brian Greene", mode: Audio, field: physical }
+- { group: queue, n: 572, type: "Music", size: S, title: "Highway 61 Revisited", creator: "Bob Dylan (1965)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 573, type: "Book", size: M, title: "Notes from Underground", creator: "Fyodor Dostoevsky", mode: Audio, field: experiences }
+- { group: queue, n: 574, type: "Book", size: L, title: "Helgoland", creator: "Carlo Rovelli", mode: Audio, field: physical }
+- { group: queue, n: 575, type: "Essay", size: S, title: "\"Science Is Getting Less Bang for Its Buck\"", creator: "Patrick Collison & Michael Nielsen (The Atlantic, 2018)", mode: Read, field: science, original: ["Are Ideas Getting Harder to Find?, Bloom, Jones, Van Reenen & Webb (AER, 2020)"], added: "2026-12-27" }
+- { group: queue, n: 576, type: "Music", size: S, title: "Chega de Saudade", creator: "João Gilberto (1959)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 577, type: "Book", size: M, title: "The Upanishads", creator: "Eknath Easwaran, trans.", mode: Audio, field: faith, added: "2026-12-27" }
+- { group: queue, n: 578, type: "Book", size: M, title: "A Young Doctor's Notebook", creator: "Mikhail Bulgakov", mode: Audio, field: clinical }
+- { group: queue, n: 579, type: "Book", size: XL, title: "The Origins of Totalitarianism", creator: "Hannah Arendt", mode: Audio, field: power }
+- { group: queue, n: 580, type: "Talk", size: S, title: "\"The Surprising Math of Cities and Corporations\"", creator: "Geoffrey West (TED, 2011)", mode: Watch, field: physical, original: ["Scale, Geoffrey West"], added: "2026-12-27" }
+- { group: queue, n: 581, type: "Book", size: L, title: "The Information", creator: "James Gleick", mode: Audio, field: computing }
+- { group: queue, n: 582, type: "Music", size: S, title: "Sunday at the Village Vanguard", creator: "Bill Evans Trio (1961)", mode: Listen, field: arts }
+- { group: queue, n: 583, type: "Book", size: XL, title: "The Histories", creator: "Herodotus (The Landmark edition, ed. Robert B. Strassler)", mode: Audio, field: power }
+- { group: queue, n: 584, type: "Book", size: L, title: "The Chip", creator: "T.R. Reid", mode: Audio, field: computing }
+- { group: queue, n: 585, type: "Book", size: L, title: "Calculated Risks (UK: Reckoning with Risk)", creator: "Gerd Gigerenzer", mode: Audio, field: mind, original: ["Helping Doctors and Patients Make Sense of Health Statistics, Gigerenzer et al. (Psych. Sci. in the Public Interest, 2007)"] }
+- { group: queue, n: 586, type: "Book", size: L, title: "The Peloponnesian War", creator: "Donald Kagan", mode: Audio, field: power, original: ["History of the Peloponnesian War, Thucydides"], added: "2026-12-27" }
+- { group: queue, n: 587, type: "Music", size: M, title: "Symphony No. 9 in D major", creator: "Gustav Mahler", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 588, type: "Documentary", size: M, title: "Inside Job (2010)", creator: "", mode: Watch, field: money, original: ["The Financial Crisis Inquiry Report, FCIC (2011)"] }
+- { group: queue, n: 589, type: "Book", size: L, title: "The Red Queen", creator: "Matt Ridley", mode: Audio, field: life }
+- { group: queue, n: 590, type: "Poem", size: S, title: "The Second Coming", creator: "W.B. Yeats (1920)", mode: Read, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 591, type: "Book", size: L, title: "Sustainable Energy — Without the Hot Air", creator: "David J.C. MacKay", mode: Read, field: earth }
+- { group: queue, n: 592, type: "Documentary", size: M, title: "Up series (Seven Up! 1964 – 63 Up, 2019)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 593, type: "Book", size: M, title: "The Presentation of Self in Everyday Life", creator: "Erving Goffman", mode: Audio, field: society, added: "2026-12-27" }
+- { group: queue, n: 594, type: "Book", size: L, title: "Wonderful Life", creator: "Stephen Jay Gould", mode: Audio, field: life }
+- { group: queue, n: 595, type: "Essay", size: S, title: "\"The Bitter Lesson\"", creator: "Richard Sutton (2019)", mode: Read, field: computing }
+- { group: queue, n: 596, type: "Book", size: L, title: "The Alchemy of Air", creator: "Thomas Hager", mode: Audio, field: physical }
+- { group: queue, n: 597, type: "Graphic novel", size: M, title: "Maus", creator: "Art Spiegelman", mode: Physical, field: experiences }
+- { group: queue, n: 598, type: "Book", size: L, title: "Lolita", creator: "Vladimir Nabokov", mode: Audio, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 599, type: "Book", size: L, title: "Transformer", creator: "Nick Lane", mode: Audio, field: life }
+- { group: queue, n: 600, type: "Book", size: L, title: "Other Minds", creator: "Peter Godfrey-Smith", mode: Audio, field: earth, added: "2026-12-27" }
+- { group: queue, n: 601, type: "Book", size: L, title: "Annals of the Former World", creator: "John McPhee", mode: Audio, field: earth }
+- { group: queue, n: 602, type: "Music", size: S, title: "Tango: Zero Hour", creator: "Astor Piazzolla (1986)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 603, type: "Book", size: L, title: "The Cyberiad", creator: "Stanisław Lem", mode: Audio, field: experiences }
+- { group: queue, n: 604, type: "Paper", size: M, title: "\"Microfluidics: Fluid Physics at the Nanoliter Scale\"", creator: "Todd M. Squires & Stephen R. Quake (Rev. Mod. Phys., 2005)", mode: Read, field: life, added: "2026-12-27" }
+- { group: queue, n: 605, type: "Book", size: L, title: "The Tangled Tree", creator: "David Quammen", mode: Audio, field: life }
+- { group: queue, n: 606, type: "Essay", size: S, title: "\"Beware the Man of One Study\"", creator: "Scott Alexander (Slate Star Codex, 2014)", mode: Read, field: think }
+- { group: queue, n: 607, type: "Book", size: XL, title: "The Rise and Fall of the Great Powers", creator: "Paul Kennedy", mode: Audio, field: power }
+- { group: queue, n: 608, type: "Book", size: L, title: "Time's Arrow, Time's Cycle", creator: "Stephen Jay Gould", mode: Audio, field: earth }
+- { group: queue, n: 609, type: "Music", size: S, title: "Symphony No. 9 in D Minor", creator: "Ludwig van Beethoven", mode: Listen, field: arts }
+- { group: queue, n: 610, type: "Film", size: M, title: "Das Boot (1981)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 611, type: "Music", size: S, title: "The Great Twenty-Eight", creator: "Chuck Berry (1982)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 612, type: "Essay", size: S, title: "\"You Are Not a Parrot\"", creator: "Elizabeth Weil (New York Magazine, 2023)", mode: Read, field: computing, original: ["On the Dangers of Stochastic Parrots, Emily M. Bender, Timnit Gebru et al. (FAccT, 2021)"], added: "2026-12-27" }
+- { group: queue, n: 613, type: "Book", size: L, title: "Who We Are and How We Got Here", creator: "David Reich", mode: Audio, field: life }
+- { group: queue, n: 614, type: "Book", size: L, title: "Life on a Young Planet", creator: "Andrew H. Knoll", mode: Audio, field: earth }
+- { group: queue, n: 615, type: "Artwork", size: S, title: "The Seagram Murals", creator: "Mark Rothko (1958-59)", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 616, type: "Book", size: M, title: "Heart of Darkness", creator: "Joseph Conrad", mode: Audio, field: experiences }
+- { group: queue, n: 617, type: "Book", size: L, title: "The Double Helix", creator: "James D. Watson", mode: Audio, field: science, original: ["Molecular Structure of Nucleic Acids, J.D. Watson & F.H.C. Crick (1953)"] }
+- { group: queue, n: 618, type: "Book", size: M, title: "Rosalind Franklin: The Dark Lady of DNA", creator: "Brenda Maddox", mode: Audio, field: science }
+- { group: queue, n: 619, type: "Book", size: M, title: "The Mahabharata", creator: "R.K. Narayan", mode: Audio, field: faith, added: "2026-12-27" }
+- { group: queue, n: 620, type: "Film", size: M, title: "King Lear (Royal Shakespeare Company, 2008)", creator: "William Shakespeare; Trevor Nunn, dir.", mode: Watch, field: experiences, original: ["King Lear, William Shakespeare"], added: "2026-12-27" }
+- { group: queue, n: 621, type: "Essay", size: S, title: "\"How to Do Great Work\"", creator: "Paul Graham (2023)", mode: Read, field: building }
+- { group: queue, n: 622, type: "Book", size: L, title: "The Immortal Life of Henrietta Lacks", creator: "Rebecca Skloot", mode: Audio, field: clinical }
+- { group: queue, n: 623, type: "Book", size: L, title: "Madame Bovary", creator: "Gustave Flaubert", mode: Audio, field: experiences }
+- { group: queue, n: 624, type: "Video", size: S, title: "Logical Positivism and Its Legacy", creator: "Bryan Magee & A.J. Ayer (BBC, 1978)", mode: Watch, field: ideas, original: ["Language, Truth and Logic, A.J. Ayer"], added: "2026-12-27" }
+- { group: queue, n: 625, type: "Book", size: L, title: "Delirious New York", creator: "Rem Koolhaas", mode: Physical, field: arts, added: "2026-12-27" }
+- { group: queue, n: 626, type: "TV", size: L, title: "Yes Minister", creator: "Antony Jay & Jonathan Lynn (BBC, 1980–1984)", mode: Watch, field: comedy, added: "2026-12-27" }
+- { group: queue, n: 627, type: "Book", size: XL, title: "The Second World War", creator: "Antony Beevor", mode: Audio, field: power }
+- { group: queue, n: 628, type: "Book", size: L, title: "The Demon Under the Microscope", creator: "Thomas Hager", mode: Audio, field: clinical }
+- { group: queue, n: 629, type: "Music", size: S, title: "In the Heart of the Moon", creator: "Ali Farka Touré & Toumani Diabaté (2005)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 630, type: "Film", size: M, title: "Pather Panchali (1955)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
+- { group: queue, n: 631, type: "Book", size: M, title: "How Adam Smith Can Change Your Life", creator: "Russ Roberts", mode: Audio, field: money, original: ["The Theory of Moral Sentiments, Adam Smith"], added: "2026-12-27" }
+- { group: queue, n: 632, type: "Book", size: XL, title: "And the Band Played On", creator: "Randy Shilts", mode: Audio, field: clinical, added: "2026-12-27" }
+- { group: queue, n: 633, type: "Book", size: L, title: "The Discovery of Insulin", creator: "Michael Bliss", mode: Audio, field: clinical }
+- { group: queue, n: 634, type: "TV", size: L, title: "Free to Choose", creator: "Milton Friedman (PBS, 1980)", mode: Watch, field: money, original: ["Capitalism and Freedom, Milton Friedman"], added: "2026-12-27" }
+- { group: queue, n: 635, type: "Book", size: L, title: "The Grid", creator: "Gretchen Bakke", mode: Audio, field: physical, added: "2026-12-27" }
+- { group: queue, n: 636, type: "Lectures", size: M, title: "The Real World of Technology", creator: "Ursula Franklin (CBC Massey Lectures, 1989)", mode: Listen, field: ideas }
+- { group: queue, n: 637, type: "Book", size: L, title: "Spillover", creator: "David Quammen", mode: Audio, field: clinical }
+- { group: queue, n: 638, type: "Book", size: L, title: "Children of Time", creator: "Adrian Tchaikovsky", mode: Audio, field: experiences }
+- { group: queue, n: 639, type: "Essay", size: S, title: "\"Default Alive or Default Dead?\"", creator: "Paul Graham (2015)", mode: Read, field: money }
+- { group: queue, n: 640, type: "Film", size: L, title: "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (1975)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
+- { group: queue, n: 641, type: "Book", size: L, title: "Keynes: The Return of the Master", creator: "Robert Skidelsky", mode: Audio, field: money }
+- { group: queue, n: 642, type: "Book", size: M, title: "Ward No. 6 and Other Stories", creator: "Anton Chekhov", mode: Audio, field: clinical }
+- { group: queue, n: 643, type: "Book", size: L, title: "Phantoms in the Brain", creator: "V.S. Ramachandran", mode: Audio, field: mind }
+- { group: queue, n: 644, type: "Book", size: M, title: "Roadside Picnic", creator: "Arkady & Boris Strugatsky", mode: Audio, field: experiences }
+- { group: queue, n: 645, type: "Book", size: S, title: "The Fire Next Time", creator: "James Baldwin", mode: Audio, field: society, added: "2026-12-27" }
+- { group: queue, n: 646, type: "Book", size: L, title: "In Search of Memory", creator: "Eric Kandel", mode: Audio, field: mind }
+- { group: queue, n: 647, type: "Book", size: M, title: "We've Got You Covered", creator: "Liran Einav & Amy Finkelstein", mode: Audio, field: healthsys, original: ["Oregon Health Insurance Experiment, Finkelstein et al. (QJE, 2012); Baicker et al. (NEJM, 2013)"], added: "2026-12-27" }
+- { group: queue, n: 648, type: "Book", size: XL, title: "Postwar", creator: "Tony Judt", mode: Audio, field: power }
+- { group: queue, n: 649, type: "Film", size: M, title: "Mirror (1975)", creator: "", mode: Watch, field: film, added: "2026-12-27" }
+- { group: queue, n: 650, type: "Book", size: L, title: "We", creator: "Yevgeny Zamyatin", mode: Audio, field: experiences }
+- { group: queue, n: 651, type: "Book", size: L, title: "Being You", creator: "Anil Seth", mode: Audio, field: mind }
+- { group: queue, n: 652, type: "Paper", size: S, title: "\"Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations\"", creator: "Ziad Obermeyer et al. (Science, 2019)", mode: Read, field: healthsys }
+- { group: queue, n: 653, type: "Book", size: L, title: "Darkness at Noon", creator: "Arthur Koestler", mode: Audio, field: experiences }
+- { group: queue, n: 654, type: "Book", size: L, title: "The Blank Slate", creator: "Steven Pinker", mode: Audio, field: mind }
+- { group: queue, n: 655, type: "Music", size: M, title: "En concert à Paris", creator: "Nusrat Fateh Ali Khan (1985)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 656, type: "Book", size: L, title: "The Invention of Nature", creator: "Andrea Wulf", mode: Audio, field: earth, added: "2026-12-27" }
+- { group: queue, n: 657, type: "Podcast", size: S, title: "Placebo", creator: "Radiolab (2007)", mode: Audio, field: clinical, original: ["The Powerful Placebo, Henry K. Beecher (JAMA, 1955)"], added: "2026-12-27" }
+- { group: queue, n: 658, type: "Book", size: L, title: "The Plague", creator: "Albert Camus", mode: Audio, field: experiences }
+- { group: queue, n: 659, type: "Poem", size: S, title: "Archaic Torso of Apollo", creator: "Rainer Maria Rilke (1908)", mode: Read, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 660, type: "Essay", size: S, title: "\"Self-Reliance\"", creator: "Ralph Waldo Emerson (1841)", mode: Read, field: ideas }
+- { group: queue, n: 661, type: "Paper", size: S, title: "\"The Origins and the Future of Microfluidics\"", creator: "George M. Whitesides (Nature, 2006)", mode: Read, field: life, added: "2026-12-27" }
+- { group: queue, n: 662, type: "Book", size: L, title: "Expecting Better", creator: "Emily Oster", mode: Audio, field: clinical }
+- { group: queue, n: 663, type: "Film", size: M, title: "The Lives of Others (2006)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 664, type: "Music", size: M, title: "Symphony No. 3 in D minor", creator: "Gustav Mahler", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 665, type: "Book", size: XL, title: "The Gulag Archipelago (abridged)", creator: "Aleksandr Solzhenitsyn", mode: Audio, field: power }
+- { group: queue, n: 666, type: "Book", size: L, title: "How We Die", creator: "Sherwin B. Nuland", mode: Audio, field: clinical }
+- { group: queue, n: 667, type: "Music", size: S, title: "String Quartet No. 8", creator: "Dmitri Shostakovich", mode: Listen, field: arts }
+- { group: queue, n: 668, type: "Essay", size: S, title: "\"Death by 1,000 Clicks: Where Electronic Health Records Went Wrong\"", creator: "Fred Schulte & Erika Fry (KFF Health News & Fortune, 2019)", mode: Read, field: healthsys, added: "2026-12-27" }
+- { group: queue, n: 669, type: "Book", size: L, title: "The Logic of Collective Action", creator: "Mancur Olson", mode: Physical, field: money }
+- { group: queue, n: 670, type: "Book", size: L, title: "The Youngest Science", creator: "Lewis Thomas", mode: Audio, field: clinical }
+- { group: queue, n: 671, type: "Lectures", size: M, title: "The Future of Medicine", creator: "Atul Gawande (BBC Reith Lectures, 2014)", mode: Listen, field: healthsys }
+- { group: queue, n: 672, type: "Essay", size: S, title: "\"Why I Write\"", creator: "George Orwell (1946)", mode: Read, field: words }
+- { group: queue, n: 673, type: "Book", size: M, title: "Their Eyes Were Watching God", creator: "Zora Neale Hurston", mode: Audio, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 674, type: "Book", size: L, title: "Do No Harm", creator: "Henry Marsh", mode: Audio, field: clinical }
+- { group: queue, n: 675, type: "Video", size: S, title: "Great Art Explained", creator: "James Payne (series, about 15 minutes each)", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 676, type: "Artwork", size: S, title: "The Benin Bronzes", creator: "Edo brass casters (from the 1500s)", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 677, type: "Book", size: L, title: "The Crusades Through Arab Eyes", creator: "Amin Maalouf", mode: Audio, field: power }
+- { group: queue, n: 678, type: "Book", size: L, title: "When Breath Becomes Air", creator: "Paul Kalanithi", mode: Audio, field: clinical }
+- { group: queue, n: 679, type: "Book", size: XL, title: "Long Walk to Freedom", creator: "Nelson Mandela", mode: Audio, field: power, added: "2026-12-27" }
+- { group: queue, n: 680, type: "Book", size: L, title: "A Culture of Growth", creator: "Joel Mokyr", mode: Audio, field: money }
+- { group: queue, n: 681, type: "Book", size: XL, title: "Don Quixote", creator: "Miguel de Cervantes", mode: Audio, field: experiences }
+- { group: queue, n: 682, type: "Book", size: L, title: "Confessions", creator: "Augustine of Hippo", mode: Audio, field: faith, added: "2026-12-27" }
+- { group: queue, n: 683, type: "Book", size: L, title: "Lab Girl", creator: "Hope Jahren", mode: Audio, field: science }
+- { group: queue, n: 684, type: "Music", size: S, title: "Le Mystère des Voix Bulgares", creator: "Bulgarian State Radio & Television Female Vocal Choir (1975)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 685, type: "Book", size: L, title: "Slouching Towards Utopia", creator: "J. Bradford DeLong", mode: Audio, field: money }
+- { group: queue, n: 686, type: "Book", size: L, title: "Deep Survival", creator: "Laurence Gonzales", mode: Audio, field: explore, added: "2026-12-27" }
+- { group: queue, n: 687, type: "Book", size: L, title: "The Sixth Extinction", creator: "Elizabeth Kolbert", mode: Audio, field: earth }
+- { group: queue, n: 688, type: "Essay", size: S, title: "\"Civil Disobedience\"", creator: "Henry David Thoreau (1849)", mode: Read, field: society }
+- { group: queue, n: 689, type: "Book", size: L, title: "How Innovation Works", creator: "Matt Ridley", mode: Audio, field: building }
+- { group: queue, n: 690, type: "Paper", size: S, title: "\"Reflections on Trusting Trust\"", creator: "Ken Thompson (1984)", mode: Read, field: computing, added: "2026-12-27" }
+- { group: queue, n: 691, type: "Essay", size: S, title: "\"Columbia's Last Flight\"", creator: "William Langewiesche (The Atlantic, 2003)", mode: Read, field: safety, original: ["Columbia Accident Investigation Board Report, Vol. 1 (2003)"], added: "2026-12-27" }
+- { group: queue, n: 692, type: "Book", size: L, title: "A Sand County Almanac", creator: "Aldo Leopold", mode: Audio, field: earth }
+- { group: queue, n: 693, type: "Music", size: S, title: "Dark Side of the Moon", creator: "Pink Floyd (1973)", mode: Listen, field: arts }
+- { group: queue, n: 694, type: "Book", size: L, title: "Dealers of Lightning", creator: "Michael A. Hiltzik", mode: Audio, field: computing }
+- { group: queue, n: 695, type: "Book", size: L, title: "Silent Spring", creator: "Rachel Carson", mode: Audio, field: earth }
+- { group: queue, n: 696, type: "Book", size: L, title: "Behind the Beautiful Forevers", creator: "Katherine Boo", mode: Audio, field: society, added: "2026-12-27" }
+- { group: queue, n: 697, type: "Book", size: L, title: "The Quiet American", creator: "Graham Greene", mode: Audio, field: experiences }
+- { group: queue, n: 698, type: "Essay", size: S, title: "\"A Modest Proposal\"", creator: "Jonathan Swift (1729)", mode: Read, field: power }
+- { group: queue, n: 699, type: "Film", size: M, title: "Memories of Murder (2003)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 700, type: "Book", size: L, title: "Where Wizards Stay Up Late", creator: "Katie Hafner & Matthew Lyon", mode: Audio, field: computing }
+- { group: queue, n: 701, type: "Book", size: XL, title: "Anna Karenina", creator: "Leo Tolstoy", mode: Audio, field: experiences }
+- { group: queue, n: 702, type: "Documentary", size: M, title: "Downfall: The Case Against Boeing (2022)", creator: "", mode: Watch, field: safety }
+- { group: queue, n: 703, type: "Book", size: L, title: "Chip War", creator: "Chris Miller", mode: Audio, field: computing }
+- { group: queue, n: 704, type: "Book", size: L, title: "Cadillac Desert", creator: "Marc Reisner", mode: Audio, field: earth }
+- { group: queue, n: 705, type: "Book", size: L, title: "The Control of Nature", creator: "John McPhee", mode: Audio, field: earth }
+- { group: queue, n: 706, type: "Book", size: L, title: "His Master's Voice", creator: "Stanisław Lem", mode: Audio, field: experiences }
+- { group: queue, n: 707, type: "Letters", size: S, title: "Perfectly Reasonable Deviations from the Beaten Track", creator: "Richard P. Feynman", mode: Audio, field: science }
+- { group: queue, n: 708, type: "Essay", size: S, title: "\"The Strategy That Will Fix Health Care\"", creator: "Michael E. Porter & Thomas H. Lee (Harvard Business Review, 2013)", mode: Read, field: healthsys, original: ["Redefining Health Care, Michael E. Porter & Elizabeth Olmsted Teisberg"], added: "2026-12-27" }
+- { group: queue, n: 709, type: "Book", size: L, title: "Entangled Life", creator: "Merlin Sheldrake", mode: Audio, field: earth }
+- { group: queue, n: 710, type: "Music", size: S, title: "Music from the Morning of the World", creator: "Balinese musicians, recorded by David Lewiston (1967)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 711, type: "Letters", size: S, title: "Letters to a Young Poet", creator: "Rainer Maria Rilke", mode: Audio, field: words }
+- { group: queue, n: 712, type: "Book", size: L, title: "Dark Remedy", creator: "Trent Stephens & Rock Brynner", mode: Audio, field: clinical }
+- { group: queue, n: 713, type: "Documentary", size: M, title: "Jiro Dreams of Sushi (2011)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 714, type: "Book", size: M, title: "Stoner", creator: "John Williams", mode: Audio, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 715, type: "Book", size: XL, title: "The Dawn of Everything", creator: "David Graeber & David Wengrow", mode: Audio, field: power }
+- { group: queue, n: 716, type: "Book", size: M, title: "The Friends of Eddie Coyle", creator: "George V. Higgins", mode: Audio, field: experiences }
+- { group: queue, n: 717, type: "Book", size: L, title: "If This Is a Man (Survival in Auschwitz)", creator: "Primo Levi", mode: Audio, field: experiences }
+- { group: queue, n: 718, type: "Book", size: L, title: "A History of God", creator: "Karen Armstrong", mode: Audio, field: faith, added: "2026-12-27" }
+- { group: queue, n: 719, type: "Book", size: L, title: "Manias, Panics, and Crashes", creator: "Charles P. Kindleberger", mode: Physical, field: money }
+- { group: queue, n: 720, type: "Book", size: L, title: "Exhalation", creator: "Ted Chiang", mode: Audio, field: experiences }
+- { group: queue, n: 721, type: "Book", size: L, title: "How Music Works", creator: "David Byrne", mode: Audio, field: arts }
+- { group: queue, n: 722, type: "Book", size: L, title: "Lords of Finance", creator: "Liaquat Ahamed", mode: Audio, field: money }
+- { group: queue, n: 723, type: "Music", size: S, title: "Call of the Valley", creator: "Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia (1968)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 724, type: "Book", size: L, title: "The Rest Is Noise", creator: "Alex Ross", mode: Audio, field: arts }
+- { group: queue, n: 725, type: "Book", size: L, title: "Globalizing Capital", creator: "Barry Eichengreen", mode: Audio, field: money }
+- { group: queue, n: 726, type: "Book", size: XL, title: "Moby-Dick", creator: "Herman Melville", mode: Audio, field: experiences }
+- { group: queue, n: 727, type: "Letter", size: S, title: "Letter to the Grand Duchess Christina", creator: "Galileo Galilei (1615)", mode: Read, field: science }
+- { group: queue, n: 728, type: "Book", size: L, title: "Invisible Women", creator: "Caroline Criado Perez", mode: Audio, field: society, added: "2026-12-27" }
+- { group: queue, n: 729, type: "Make", size: M, title: "No-knead bread", creator: "Jim Lahey", mode: Physical, field: body, added: "2026-12-27" }
+- { group: queue, n: 730, type: "Poem", size: S, title: "The End and the Beginning", creator: "Wisława Szymborska (1993)", mode: Read, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 731, type: "Book", size: L, title: "The Periodic Table", creator: "Primo Levi", mode: Audio, field: experiences }
+- { group: queue, n: 732, type: "Book", size: L, title: "This Time Is Different", creator: "Carmen M. Reinhart & Kenneth S. Rogoff", mode: Physical, field: money }
+- { group: queue, n: 733, type: "Book", size: M, title: "Proofs and Refutations", creator: "Imre Lakatos", mode: Physical, field: math, added: "2026-12-27" }
+- { group: queue, n: 734, type: "Essay", size: S, title: "\"Meet the 28-Year-Old Grad Student Who Just Shook the Global Austerity Movement\"", creator: "Kevin Roose (New York Magazine, 2013)", mode: Read, field: money, original: ["Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff, Herndon, Ash & Pollin (2013)"], added: "2026-12-27" }
+- { group: queue, n: 735, type: "Book", size: XL, title: "The Magic Mountain", creator: "Thomas Mann", mode: Audio, field: experiences }
+- { group: queue, n: 736, type: "Letter", size: S, title: "Einstein–Szilárd letter to Franklin D. Roosevelt (1939)", creator: "", mode: Read, field: science }
+- { group: queue, n: 737, type: "Story", size: S, title: "\"The Ones Who Walk Away from Omelas\"", creator: "Ursula K. Le Guin (1973)", mode: Read, field: experiences }
+- { group: queue, n: 738, type: "Book", size: M, title: "The Doctors' Plague", creator: "Sherwin B. Nuland", mode: Audio, field: clinical, original: ["The Etiology, Concept, and Prophylaxis of Childbed Fever, Ignaz Semmelweis (1861)"], added: "2026-12-27" }
+- { group: queue, n: 739, type: "Music", size: S, title: "A Feather on the Breath of God", creator: "Hildegard of Bingen; Gothic Voices (1982)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 740, type: "Book", size: L, title: "Barbarians at the Gate", creator: "Bryan Burrough & John Helyar", mode: Audio, field: money }
+- { group: queue, n: 741, type: "Building", size: S, title: "The Garden at Ryōan-ji", creator: "Kyoto (about 1500)", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 742, type: "Book", size: XL, title: "The Making of the Atomic Bomb", creator: "Richard Rhodes", mode: Audio, field: science }
+- { group: queue, n: 743, type: "Book", size: L, title: "The Smartest Guys in the Room", creator: "Bethany McLean & Peter Elkind", mode: Audio, field: money }
+- { group: queue, n: 744, type: "Film", size: M, title: "Paths of Glory (1957)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 745, type: "Book", size: L, title: "Muqaddimah (abridged)", creator: "Ibn Khaldun", mode: Audio, field: power }
+- { group: queue, n: 746, type: "Book", size: L, title: "Shop Class as Soulcraft", creator: "Matthew B. Crawford", mode: Audio, field: building, added: "2026-12-27" }
+- { group: queue, n: 747, type: "Lectures", size: M, title: "The Unanswered Question", creator: "Leonard Bernstein (Harvard Norton Lectures, 1973)", mode: Watch, field: arts }
+- { group: queue, n: 748, type: "Book", size: L, title: "The Republic", creator: "Plato", mode: Audio, field: power }
+- { group: queue, n: 749, type: "Letters", size: S, title: "Kennedy–Khrushchev letters, October 1962", creator: "", mode: Read, field: power }
+- { group: queue, n: 750, type: "Podcast", size: S, title: "Popper", creator: "In Our Time, BBC Radio 4 (2007)", mode: Audio, field: power, original: ["The Open Society and Its Enemies, Karl Popper"], added: "2026-12-27" }
+- { group: queue, n: 751, type: "Book", size: L, title: "The Divine Comedy", creator: "Dante Alighieri", mode: Audio, field: experiences }
+- { group: queue, n: 752, type: "Letter", size: S, title: "\"Letter from Birmingham Jail\"", creator: "Martin Luther King Jr. (1963)", mode: Read, field: society }
+- { group: queue, n: 753, type: "Book", size: L, title: "Frankenstein", creator: "Mary Shelley", mode: Audio, field: experiences }
+- { group: queue, n: 754, type: "Music", size: S, title: "Requiem in D Minor", creator: "Wolfgang Amadeus Mozart", mode: Listen, field: arts }
+- { group: queue, n: 755, type: "Book", size: M, title: "The Machinery of Life", creator: "David S. Goodsell", mode: Physical, field: life, added: "2026-12-27" }
+- { group: queue, n: 756, type: "Book", size: L, title: "The Best and the Brightest", creator: "David Halberstam", mode: Audio, field: power }
+- { group: queue, n: 757, type: "Book", size: L, title: "Dereliction of Duty", creator: "H.R. McMaster", mode: Audio, field: power }
+- { group: queue, n: 758, type: "Book", size: L, title: "The Afghanistan Papers", creator: "Craig Whitlock", mode: Audio, field: power }
+- { group: queue, n: 759, type: "Book", size: XL, title: "Life and Fate", creator: "Vasily Grossman", mode: Audio, field: experiences }
+- { group: queue, n: 760, type: "Book", size: L, title: "The March of Folly", creator: "Barbara W. Tuchman", mode: Audio, field: power }
+- { group: queue, n: 761, type: "Speech", size: S, title: "Farewell Address", creator: "George Washington (1796)", mode: Read, field: power }
+- { group: queue, n: 762, type: "Book", size: L, title: "Crime and Punishment", creator: "Fyodor Dostoevsky", mode: Audio, field: experiences }
+- { group: queue, n: 763, type: "Book", size: L, title: "On War (abridged)", creator: "Carl von Clausewitz", mode: Audio, field: power }
+- { group: queue, n: 764, type: "Book", size: L, title: "The Face of Battle", creator: "John Keegan", mode: Audio, field: power }
+- { group: queue, n: 765, type: "Music", size: S, title: "Prélude à l'après-midi d'un faune", creator: "Claude Debussy (1894)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 766, type: "Book", size: XL, title: "The Brothers Karamazov", creator: "Fyodor Dostoevsky", mode: Audio, field: experiences }
+- { group: queue, n: 767, type: "Book", size: L, title: "Mountains Beyond Mountains", creator: "Tracy Kidder", mode: Audio, field: clinical, added: "2026-12-27" }
+- { group: queue, n: 768, type: "Film", size: M, title: "There Will Be Blood (2007)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 769, type: "Clip", size: S, title: "Powers of Ten", creator: "Charles & Ray Eames (1977)", mode: Watch, field: physical, added: "2026-12-27" }
+- { group: queue, n: 770, type: "Book", size: L, title: "A Distant Mirror", creator: "Barbara W. Tuchman", mode: Audio, field: power }
+- { group: queue, n: 771, type: "Music", size: S, title: "Quartet for the End of Time", creator: "Olivier Messiaen", mode: Listen, field: arts }
+- { group: queue, n: 772, type: "Talk", size: S, title: "\"Flow, the Secret to Happiness\"", creator: "Mihaly Csikszentmihalyi (TED, 2004)", mode: Watch, field: mind, original: ["Flow, Mihaly Csikszentmihalyi"], added: "2026-12-27" }
+- { group: queue, n: 773, type: "Speech", size: S, title: "Farewell Address", creator: "Dwight D. Eisenhower (1961)", mode: Read, field: power }
+- { group: queue, n: 774, type: "Book", size: M, title: "Amusing Ourselves to Death", creator: "Neil Postman", mode: Audio, field: society, added: "2026-12-27" }
+- { group: queue, n: 775, type: "Book", size: L, title: "Brave New World", creator: "Aldous Huxley", mode: Audio, field: experiences }
+- { group: queue, n: 776, type: "Book", size: L, title: "The Richest Man Who Ever Lived", creator: "Greg Steinmetz", mode: Audio, field: money }
+- { group: queue, n: 777, type: "Filing", size: S, title: "Declaration of John J. Ray III in Support of Chapter 11 Petitions", creator: "FTX (Nov 2022)", mode: Read, field: money }
+- { group: queue, n: 778, type: "Book", size: L, title: "SPQR", creator: "Mary Beard", mode: Audio, field: power }
+- { group: queue, n: 779, type: "Book", size: L, title: "All Quiet on the Western Front", creator: "Erich Maria Remarque", mode: Audio, field: experiences }
+- { group: queue, n: 780, type: "Book", size: L, title: "Rubicon", creator: "Tom Holland", mode: Audio, field: power }
+- { group: queue, n: 781, type: "Blog post", size: S, title: "\"[98] Evidence of Fraud in an Influential Field Experiment About Dishonesty\"", creator: "Data Colada (2021)", mode: Read, field: evidence }
+- { group: queue, n: 782, type: "Book", size: L, title: "The Coming of the Third Reich", creator: "Richard J. Evans", mode: Audio, field: power }
+- { group: queue, n: 783, type: "Book", size: L, title: "Bloodlands", creator: "Timothy Snyder", mode: Audio, field: power }
+- { group: queue, n: 784, type: "Letter", size: S, title: "1997 Letter to Shareholders", creator: "Jeff Bezos, Amazon", mode: Read, field: building }
+- { group: queue, n: 785, type: "Essay", size: S, title: "\"Everything Is Crumbling\"", creator: "Daniel Engber (Slate, 2016)", mode: Read, field: evidence, original: ["A Multilab Preregistered Replication of the Ego-Depletion Effect, Martin S. Hagger et al. (2016)"], added: "2026-12-27" }
+- { group: queue, n: 786, type: "Film", size: M, title: "Chinatown (1974)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 787, type: "Game", size: M, title: "Return of the Obra Dinn", creator: "Lucas Pope (2018)", mode: Play, field: film, added: "2026-12-27" }
+- { group: queue, n: 788, type: "Book", size: L, title: "Red Famine", creator: "Anne Applebaum", mode: Audio, field: power }
+- { group: queue, n: 789, type: "Book", size: L, title: "Mao's Great Famine", creator: "Frank Dikötter", mode: Audio, field: power }
+- { group: queue, n: 790, type: "Essay", size: S, title: "\"Democracy as a Universal Value\"", creator: "Amartya Sen (Journal of Democracy, 1999)", mode: Read, field: money, original: ["Poverty and Famines, Amartya Sen"], added: "2026-12-27" }
+- { group: queue, n: 791, type: "Music", size: M, title: "Winterreise", creator: "Franz Schubert (1828)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 792, type: "Film", size: M, title: "2001: A Space Odyssey (1968)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 793, type: "Book", size: L, title: "Blood Meridian", creator: "Cormac McCarthy", mode: Audio, field: experiences }
+- { group: queue, n: 794, type: "Book", size: L, title: "The Ghost of the Executed Engineer", creator: "Loren R. Graham", mode: Audio, field: power }
+- { group: queue, n: 795, type: "Paper", size: S, title: "\"Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition\"", creator: "Sneha Kannan et al. (JAMA, 2023)", mode: Read, field: healthsys, added: "2026-12-27" }
+- { group: queue, n: 796, type: "Book", size: L, title: "Plutopia", creator: "Kate Brown", mode: Audio, field: power }
+- { group: queue, n: 797, type: "Music", size: S, title: "OK Computer", creator: "Radiohead (1997)", mode: Listen, field: arts }
+- { group: queue, n: 798, type: "Book", size: S, title: "The Narrow Road to the Deep North", creator: "Matsuo Bashō (1694)", mode: Read, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 799, type: "Book", size: L, title: "1491", creator: "Charles C. Mann", mode: Audio, field: power }
+- { group: queue, n: 800, type: "Book", size: L, title: "Guns, Germs, and Steel", creator: "Jared Diamond", mode: Audio, field: power }
+- { group: queue, n: 801, type: "Book", size: L, title: "The Grapes of Wrath", creator: "John Steinbeck", mode: Audio, field: experiences }
+- { group: queue, n: 802, type: "Building", size: S, title: "The Pantheon", creator: "Rome (about 126)", mode: Watch, field: arts, added: "2026-12-27" }
+- { group: queue, n: 803, type: "Book", size: L, title: "The Warmth of Other Suns", creator: "Isabel Wilkerson", mode: Audio, field: society }
+- { group: queue, n: 804, type: "Book", size: L, title: "AI Snake Oil", creator: "Arvind Narayanan & Sayash Kapoor", mode: Audio, field: computing, added: "2026-12-27" }
+- { group: queue, n: 805, type: "Book", size: L, title: "The Wager", creator: "David Grann", mode: Audio, field: explore }
+- { group: queue, n: 806, type: "Book", size: L, title: "The Name of the Rose", creator: "Umberto Eco", mode: Audio, field: experiences }
+- { group: queue, n: 807, type: "Essay", size: S, title: "\"There's Plenty of Room at the Bottom\"", creator: "Richard P. Feynman (1959)", mode: Read, field: science }
+- { group: queue, n: 808, type: "Book", size: L, title: "The Looming Tower", creator: "Lawrence Wright", mode: Audio, field: power }
+- { group: queue, n: 809, type: "Documentary", size: M, title: "Challenger: The Final Flight (2020)", creator: "", mode: Watch, field: safety }
+- { group: queue, n: 810, type: "Book", size: L, title: "Ghost Wars", creator: "Steve Coll", mode: Audio, field: power }
+- { group: queue, n: 811, type: "Paper", size: S, title: "\"Failing the Public Health — Rofecoxib, Merck, and the FDA\"", creator: "Eric J. Topol (NEJM, 2004)", mode: Read, field: clinical }
+- { group: queue, n: 812, type: "Book", size: L, title: "Black Hawk Down", creator: "Mark Bowden", mode: Audio, field: power }
+- { group: queue, n: 813, type: "Book", size: L, title: "Collapse", creator: "Jared Diamond", mode: Audio, field: power }
+- { group: queue, n: 814, type: "Game", size: XL, title: "Kerbal Space Program", creator: "", mode: Play, field: computing }
+- { group: queue, n: 815, type: "Book", size: L, title: "The Cuckoo's Egg", creator: "Clifford Stoll", mode: Audio, field: computing }
+- { group: queue, n: 816, type: "Book", size: L, title: "Sandworm", creator: "Andy Greenberg", mode: Audio, field: computing }
+- { group: queue, n: 817, type: "Book", size: L, title: "The Dispossessed", creator: "Ursula K. Le Guin", mode: Audio, field: experiences }
+- { group: queue, n: 818, type: "Book", size: L, title: "Personal Memoirs of U.S. Grant", creator: "Ulysses S. Grant", mode: Audio, field: power }
+- { group: queue, n: 819, type: "Music", size: M, title: "St Matthew Passion", creator: "Johann Sebastian Bach (1727)", mode: Listen, field: arts, added: "2026-12-27" }
+- { group: queue, n: 820, type: "Report", size: S, title: "The Belmont Report", creator: "National Commission for the Protection of Human Subjects (1979)", mode: Read, field: clinical }
+- { group: queue, n: 821, type: "Report", size: S, title: "From Safety-I to Safety-II: A White Paper", creator: "Erik Hollnagel, Robert Wears & Jeffrey Braithwaite (2015)", mode: Read, field: safety, original: ["Safety-I and Safety-II, Erik Hollnagel"], added: "2026-12-27" }
+- { group: queue, n: 822, type: "Documentary", size: XL, title: "Shoah (1985)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 823, type: "Essay", size: M, title: "\"The AI Revolution: The Road to Superintelligence\"", creator: "Tim Urban (Wait But Why, 2015)", mode: Read, field: computing, original: ["Superintelligence, Nick Bostrom"], added: "2026-12-27" }
+- { group: queue, n: 824, type: "Graphic novel", size: M, title: "Persepolis", creator: "Marjane Satrapi", mode: Physical, field: experiences, added: "2026-12-27" }
+- { group: queue, n: 825, type: "Book", size: L, title: "Debt: The First 5,000 Years", creator: "David Graeber", mode: Audio, field: money }
+- { group: queue, n: 826, type: "Book", size: L, title: "Born a Crime", creator: "Trevor Noah", mode: Audio, field: comedy, added: "2026-12-27" }
+- { group: queue, n: 827, type: "Book", size: L, title: "Trade Wars Are Class Wars", creator: "Matthew C. Klein & Michael Pettis", mode: Audio, field: money }
+- { group: queue, n: 828, type: "Book", size: L, title: "The Gallic War", creator: "Julius Caesar", mode: Audio, field: power }
+- { group: queue, n: 829, type: "Book", size: L, title: "The Dark Forest", creator: "Cixin Liu", mode: Audio, field: experiences }
+- { group: queue, n: 830, type: "Book", size: L, title: "Blindsight", creator: "Peter Watts", mode: Audio, field: experiences }
+- { group: queue, n: 831, type: "Video", size: S, title: "Principles for Dealing with the Changing World Order", creator: "Ray Dalio (2022)", mode: Watch, field: money, original: ["The Changing World Order, Ray Dalio"], added: "2026-12-27" }
+- { group: queue, n: 832, type: "Book", size: L, title: "No Highway", creator: "Nevil Shute", mode: Audio, field: safety }
+- { group: queue, n: 833, type: "Book", size: L, title: "The Hound of the Baskervilles", creator: "Arthur Conan Doyle", mode: Audio, field: experiences }
+- { group: queue, n: 834, type: "Book", size: XL, title: "The Count of Monte Cristo", creator: "Alexandre Dumas", mode: Audio, field: experiences }
+- { group: queue, n: 835, type: "Book", size: XL, title: "Cryptonomicon", creator: "Neal Stephenson", mode: Audio, field: computing }
+- { group: queue, n: 836, type: "Book", size: L, title: "Project Hail Mary", creator: "Andy Weir", mode: Audio, field: experiences }
+- { group: queue, n: 837, type: "Book", size: L, title: "And Then There Were None", creator: "Agatha Christie", mode: Audio, field: experiences }
+- { group: queue, n: 838, type: "Film", size: M, title: "Heat (1995)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 839, type: "Book", size: L, title: "Cod", creator: "Mark Kurlansky", mode: Audio, field: money }
+- { group: queue, n: 840, type: "Book", size: L, title: "Dune Messiah", creator: "Frank Herbert", mode: Audio, field: experiences }
+- { group: queue, n: 841, type: "Film", size: M, title: "Master and Commander: The Far Side of the World (2003)", creator: "", mode: Watch, field: film }
+- { group: queue, n: 842, type: "Book", size: L, title: "Venice: A Maritime Republic", creator: "Frederic C. Lane", mode: Audio, field: money }
+- { group: queue, n: 843, type: "Book", size: XL, title: "Anathem", creator: "Neal Stephenson", mode: Audio, field: experiences }
+- { group: queue, n: 844, type: "Book", size: L, title: "South Pole", creator: "Roald Amundsen", mode: Audio, field: explore }
+- { group: queue, n: 845, type: "Book", size: L, title: "The Day of the Jackal", creator: "Frederick Forsyth", mode: Audio, field: experiences }
+- { group: queue, n: 846, type: "Book", size: L, title: "Hyperion", creator: "Dan Simmons", mode: Audio, field: experiences }
+- { group: queue, n: 847, type: "Book", size: L, title: "What If?", creator: "Randall Munroe", mode: Audio, field: physical }
+- { group: queue, n: 848, type: "Book", size: M, title: "The Big Clock", creator: "Kenneth Fearing", mode: Audio, field: experiences }
+- { group: queue, n: 849, type: "Book", size: L, title: "Death's End", creator: "Cixin Liu", mode: Audio, field: experiences }
+- { group: queue, n: 850, type: "Book", size: L, title: "The Sovereign Individual", creator: "James Dale Davidson & William Rees-Mogg", mode: Audio, field: money }
+- { group: queue, n: 851, type: "Book", size: L, title: "Billion Dollar Whale", creator: "Tom Wright & Bradley Hope", mode: Audio, field: money }
+- { group: queue, n: 852, type: "Book", size: L, title: "How to Plan a Crusade", creator: "Christopher Tyerman", mode: Audio, field: power }
+- { group: queue, n: 853, type: "Book", size: L, title: "John Hawkwood", creator: "William Caferro", mode: Audio, field: power }
+- { group: queue, n: 854, type: "Book", size: L, title: "The Book of Deeds of Arms and of Chivalry", creator: "Christine de Pizan", mode: Physical, field: power }
+- { group: queue, n: 855, type: "Book", size: L, title: "The Medieval Super-Companies", creator: "Edwin S. Hunt", mode: Physical, field: money }
+- { group: queue, n: 856, type: "Book", size: L, title: "The Rise and Decline of the Medici Bank", creator: "Raymond de Roover", mode: Physical, field: money }
+- { group: queue, n: 857, type: "Book", size: L, title: "Malice", creator: "Keigo Higashino", mode: Audio, field: experiences }
 - { group: shelf, type: "Report", size: S, title: "Independent Review on the Care Given to Mrs Elaine Bromiley", creator: "Michael Harmer (2005)", mode: Read, field: safety }
 - { group: shelf, type: "Paper", size: S, title: "\"Congenital Coarctation of the Aorta and Its Surgical Treatment\"", creator: "C. Crafoord & G. Nylin (1945)", mode: Read, field: clinical }
 - { group: shelf, type: "Paper", size: S, title: "\"Randomized Evaluation of Pulse Oximetry in 20,802 Patients\"", creator: "J.T. Moller et al. (Anesthesiology, 1993)", mode: Read, field: safety }
